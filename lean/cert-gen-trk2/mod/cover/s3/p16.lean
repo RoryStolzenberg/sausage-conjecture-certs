@@ -1,0 +1,105 @@
+-- GENERATED-ARTIFACT (regenerate, do not edit) -- cover part s3/p16: root 35, 666 boxes inside the part box (lane leantrk2)
+-- generator: lean/cert-gen-trk2/trk2_mod.py  CONTENT-HASH sha256[:16] = ea910468145b8918 (trk2_mod.py + trk2_gen.py + trk2_parse.py + trk2_glue.py)
+-- sources: the glue modules of lean/cert-gen-trk/run/s3/{s3_249,s3_250,s3_251,s3_252,s3_253,s3_254,s3_255,s3_256,s3_257,s3_258,s3_259,s3_260,s3_261,s3_262,s3_263,s3_264,s3_265,s3_266,s3_267,s3_268,s3_269,s3_270,s3_271,s3_272,s3_273,s3_274,s3_275,s3_276,s3_277,s3_278,s3_279,s3_280,s3_281,s3_282,s3_283,s3_284,s3_285,s3_286,s3_287,s3_288,s3_289,s3_290,s3_291,s3_292,s3_293,s3_294,s3_295,s3_296,s3_297,s3_298,s3_299,s3_300,s3_301,s3_302,s3_303,s3_304,s3_305,s3_306,s3_307,s3_308,s3_309,s3_310,s3_311,s3_312,s3_313,s3_314,s3_315,s3_316,s3_317,s3_318,s3_319,s3_320,s3_321,s3_322,s3_323,s3_324,s3_325,s3_326,s3_327,s3_328,s3_329,s3_330,s3_331,s3_332,s3_333,s3_334,s3_335,s3_336,s3_337,s3_338,s3_339,s3_340}
+import glue.s3.s3_249
+import glue.s3.s3_250
+import glue.s3.s3_251
+import glue.s3.s3_252
+import glue.s3.s3_253
+import glue.s3.s3_254
+import glue.s3.s3_255
+import glue.s3.s3_256
+import glue.s3.s3_257
+import glue.s3.s3_258
+import glue.s3.s3_259
+import glue.s3.s3_260
+import glue.s3.s3_261
+import glue.s3.s3_262
+import glue.s3.s3_263
+import glue.s3.s3_264
+import glue.s3.s3_265
+import glue.s3.s3_266
+import glue.s3.s3_267
+import glue.s3.s3_268
+import glue.s3.s3_269
+import glue.s3.s3_270
+import glue.s3.s3_271
+import glue.s3.s3_272
+import glue.s3.s3_273
+import glue.s3.s3_274
+import glue.s3.s3_275
+import glue.s3.s3_276
+import glue.s3.s3_277
+import glue.s3.s3_278
+import glue.s3.s3_279
+import glue.s3.s3_280
+import glue.s3.s3_281
+import glue.s3.s3_282
+import glue.s3.s3_283
+import glue.s3.s3_284
+import glue.s3.s3_285
+import glue.s3.s3_286
+import glue.s3.s3_287
+import glue.s3.s3_288
+import glue.s3.s3_289
+import glue.s3.s3_290
+import glue.s3.s3_291
+import glue.s3.s3_292
+import glue.s3.s3_293
+import glue.s3.s3_294
+import glue.s3.s3_295
+import glue.s3.s3_296
+import glue.s3.s3_297
+import glue.s3.s3_298
+import glue.s3.s3_299
+import glue.s3.s3_300
+import glue.s3.s3_301
+import glue.s3.s3_302
+import glue.s3.s3_303
+import glue.s3.s3_304
+import glue.s3.s3_305
+import glue.s3.s3_306
+import glue.s3.s3_307
+import glue.s3.s3_308
+import glue.s3.s3_309
+import glue.s3.s3_310
+import glue.s3.s3_311
+import glue.s3.s3_312
+import glue.s3.s3_313
+import glue.s3.s3_314
+import glue.s3.s3_315
+import glue.s3.s3_316
+import glue.s3.s3_317
+import glue.s3.s3_318
+import glue.s3.s3_319
+import glue.s3.s3_320
+import glue.s3.s3_321
+import glue.s3.s3_322
+import glue.s3.s3_323
+import glue.s3.s3_324
+import glue.s3.s3_325
+import glue.s3.s3_326
+import glue.s3.s3_327
+import glue.s3.s3_328
+import glue.s3.s3_329
+import glue.s3.s3_330
+import glue.s3.s3_331
+import glue.s3.s3_332
+import glue.s3.s3_333
+import glue.s3.s3_334
+import glue.s3.s3_335
+import glue.s3.s3_336
+import glue.s3.s3_337
+import glue.s3.s3_338
+import glue.s3.s3_339
+import glue.s3.s3_340
+import SausageLean.Trk.PartDef
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+open Sausage.Cert.Trk
+namespace Sausage.Cert.Trk.Run
+noncomputable def s3_p16_box : Box := ⟨⟨281474976710656, 286189682570560⟩, [⟨140737488355328, 211106232532992⟩, ⟨0, 140737488355328⟩, ⟨0, 140737488355328⟩, ⟨0, 140737488355328⟩, ⟨140737488355328, 281474976710656⟩, ⟨140737488355328, 281474976710656⟩]⟩
+noncomputable def s3_p16_leaves : List Sausage.Trk.LeafCert := s3_249_leaves ++ (s3_250_leaves ++ (s3_251_leaves ++ (s3_252_leaves ++ (s3_253_leaves ++ (s3_254_leaves ++ (s3_255_leaves ++ (s3_256_leaves ++ (s3_257_leaves ++ (s3_258_leaves ++ (s3_259_leaves ++ (s3_260_leaves ++ (s3_261_leaves ++ (s3_262_leaves ++ (s3_263_leaves ++ (s3_264_leaves ++ (s3_265_leaves ++ (s3_266_leaves ++ (s3_267_leaves ++ (s3_268_leaves ++ (s3_269_leaves ++ (s3_270_leaves ++ (s3_271_leaves ++ (s3_272_leaves ++ (s3_273_leaves ++ (s3_274_leaves ++ (s3_275_leaves ++ (s3_276_leaves ++ (s3_277_leaves ++ (s3_278_leaves ++ (s3_279_leaves ++ (s3_280_leaves ++ (s3_281_leaves ++ (s3_282_leaves ++ (s3_283_leaves ++ (s3_284_leaves ++ (s3_285_leaves ++ (s3_286_leaves ++ (s3_287_leaves ++ (s3_288_leaves ++ (s3_289_leaves ++ (s3_290_leaves ++ (s3_291_leaves ++ (s3_292_leaves ++ (s3_293_leaves ++ (s3_294_leaves ++ (s3_295_leaves ++ (s3_296_leaves ++ (s3_297_leaves ++ (s3_298_leaves ++ (s3_299_leaves ++ (s3_300_leaves ++ (s3_301_leaves ++ (s3_302_leaves ++ (s3_303_leaves ++ (s3_304_leaves ++ (s3_305_leaves ++ (s3_306_leaves ++ (s3_307_leaves ++ (s3_308_leaves ++ (s3_309_leaves ++ (s3_310_leaves ++ (s3_311_leaves ++ (s3_312_leaves ++ (s3_313_leaves ++ (s3_314_leaves ++ (s3_315_leaves ++ (s3_316_leaves ++ (s3_317_leaves ++ (s3_318_leaves ++ (s3_319_leaves ++ (s3_320_leaves ++ (s3_321_leaves ++ (s3_322_leaves ++ (s3_323_leaves ++ (s3_324_leaves ++ (s3_325_leaves ++ (s3_326_leaves ++ (s3_327_leaves ++ (s3_328_leaves ++ (s3_329_leaves ++ (s3_330_leaves ++ (s3_331_leaves ++ (s3_332_leaves ++ (s3_333_leaves ++ (s3_334_leaves ++ (s3_335_leaves ++ (s3_336_leaves ++ (s3_337_leaves ++ (s3_338_leaves ++ (s3_339_leaves ++ (s3_340_leaves)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+theorem s3_p16_ok : Sausage.Trk.PartOK s3_p16_box s3_p16_leaves :=
+  ⟨(Sausage.Trk.holds_append s3_249_holds (Sausage.Trk.holds_append s3_250_holds (Sausage.Trk.holds_append s3_251_holds (Sausage.Trk.holds_append s3_252_holds (Sausage.Trk.holds_append s3_253_holds (Sausage.Trk.holds_append s3_254_holds (Sausage.Trk.holds_append s3_255_holds (Sausage.Trk.holds_append s3_256_holds (Sausage.Trk.holds_append s3_257_holds (Sausage.Trk.holds_append s3_258_holds (Sausage.Trk.holds_append s3_259_holds (Sausage.Trk.holds_append s3_260_holds (Sausage.Trk.holds_append s3_261_holds (Sausage.Trk.holds_append s3_262_holds (Sausage.Trk.holds_append s3_263_holds (Sausage.Trk.holds_append s3_264_holds (Sausage.Trk.holds_append s3_265_holds (Sausage.Trk.holds_append s3_266_holds (Sausage.Trk.holds_append s3_267_holds (Sausage.Trk.holds_append s3_268_holds (Sausage.Trk.holds_append s3_269_holds (Sausage.Trk.holds_append s3_270_holds (Sausage.Trk.holds_append s3_271_holds (Sausage.Trk.holds_append s3_272_holds (Sausage.Trk.holds_append s3_273_holds (Sausage.Trk.holds_append s3_274_holds (Sausage.Trk.holds_append s3_275_holds (Sausage.Trk.holds_append s3_276_holds (Sausage.Trk.holds_append s3_277_holds (Sausage.Trk.holds_append s3_278_holds (Sausage.Trk.holds_append s3_279_holds (Sausage.Trk.holds_append s3_280_holds (Sausage.Trk.holds_append s3_281_holds (Sausage.Trk.holds_append s3_282_holds (Sausage.Trk.holds_append s3_283_holds (Sausage.Trk.holds_append s3_284_holds (Sausage.Trk.holds_append s3_285_holds (Sausage.Trk.holds_append s3_286_holds (Sausage.Trk.holds_append s3_287_holds (Sausage.Trk.holds_append s3_288_holds (Sausage.Trk.holds_append s3_289_holds (Sausage.Trk.holds_append s3_290_holds (Sausage.Trk.holds_append s3_291_holds (Sausage.Trk.holds_append s3_292_holds (Sausage.Trk.holds_append s3_293_holds (Sausage.Trk.holds_append s3_294_holds (Sausage.Trk.holds_append s3_295_holds (Sausage.Trk.holds_append s3_296_holds (Sausage.Trk.holds_append s3_297_holds (Sausage.Trk.holds_append s3_298_holds (Sausage.Trk.holds_append s3_299_holds (Sausage.Trk.holds_append s3_300_holds (Sausage.Trk.holds_append s3_301_holds (Sausage.Trk.holds_append s3_302_holds (Sausage.Trk.holds_append s3_303_holds (Sausage.Trk.holds_append s3_304_holds (Sausage.Trk.holds_append s3_305_holds (Sausage.Trk.holds_append s3_306_holds (Sausage.Trk.holds_append s3_307_holds (Sausage.Trk.holds_append s3_308_holds (Sausage.Trk.holds_append s3_309_holds (Sausage.Trk.holds_append s3_310_holds (Sausage.Trk.holds_append s3_311_holds (Sausage.Trk.holds_append s3_312_holds (Sausage.Trk.holds_append s3_313_holds (Sausage.Trk.holds_append s3_314_holds (Sausage.Trk.holds_append s3_315_holds (Sausage.Trk.holds_append s3_316_holds (Sausage.Trk.holds_append s3_317_holds (Sausage.Trk.holds_append s3_318_holds (Sausage.Trk.holds_append s3_319_holds (Sausage.Trk.holds_append s3_320_holds (Sausage.Trk.holds_append s3_321_holds (Sausage.Trk.holds_append s3_322_holds (Sausage.Trk.holds_append s3_323_holds (Sausage.Trk.holds_append s3_324_holds (Sausage.Trk.holds_append s3_325_holds (Sausage.Trk.holds_append s3_326_holds (Sausage.Trk.holds_append s3_327_holds (Sausage.Trk.holds_append s3_328_holds (Sausage.Trk.holds_append s3_329_holds (Sausage.Trk.holds_append s3_330_holds (Sausage.Trk.holds_append s3_331_holds (Sausage.Trk.holds_append s3_332_holds (Sausage.Trk.holds_append s3_333_holds (Sausage.Trk.holds_append s3_334_holds (Sausage.Trk.holds_append s3_335_holds (Sausage.Trk.holds_append s3_336_holds (Sausage.Trk.holds_append s3_337_holds (Sausage.Trk.holds_append s3_338_holds (Sausage.Trk.holds_append s3_339_holds s3_340_holds))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))), by decide +kernel⟩
+end Sausage.Cert.Trk.Run

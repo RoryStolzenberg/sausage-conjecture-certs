@@ -1,0 +1,7 @@
+measured: TopBase peak 6701 MB, TopPart_s0 peak 7975 MB -> top estimate 16893 MB, memwait 25339 MB
+99 Top 21 20261012-2350
+trk2: DONE top rc 99 at 20261012-2350
+- rerun after vm.max_map_count 65530 -> 262144 by the manager 20261013-0003
+measured: TopBase peak 926 MB, TopPart_s0 peak 954 MB -> top estimate 1150 MB, memwait 24576 MB
+0 Top 161 20261013-0008
+trk2: DONE top rc 0 at 20261013-0008

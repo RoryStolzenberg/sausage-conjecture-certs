@@ -1,0 +1,100 @@
+-- GENERATED-ARTIFACT (regenerate, do not edit) -- cover part s2/p22: root 42, 868 boxes inside the part box (lane leantrk2)
+-- generator: lean/cert-gen-trk2/trk2_mod.py  CONTENT-HASH sha256[:16] = ea910468145b8918 (trk2_mod.py + trk2_gen.py + trk2_parse.py + trk2_glue.py)
+-- sources: the glue modules of lean/cert-gen-trk/run/s2/{s2_456,s2_457,s2_458,s2_459,s2_460,s2_461,s2_462,s2_463,s2_464,s2_465,s2_466,s2_467,s2_468,s2_469,s2_470,s2_471,s2_472,s2_473,s2_474,s2_475,s2_476,s2_477,s2_478,s2_479,s2_480,s2_481,s2_482,s2_483,s2_484,s2_485,s2_486,s2_487,s2_488,s2_489,s2_490,s2_491,s2_492,s2_493,s2_494,s2_495,s2_496,s2_497,s2_498,s2_499,s2_500,s2_501,s2_502,s2_503,s2_504,s2_505,s2_506,s2_507,s2_508,s2_509,s2_510,s2_511,s2_512,s2_513,s2_514,s2_515,s2_516,s2_517,s2_518,s2_519,s2_520,s2_521,s2_522,s2_523,s2_524,s2_525,s2_526,s2_527,s2_528,s2_529,s2_530,s2_531,s2_532,s2_533,s2_534,s2_535,s2_536,s2_537,s2_538,s2_539,s2_540,s2_541,s2_542}
+import glue.s2.s2_456
+import glue.s2.s2_457
+import glue.s2.s2_458
+import glue.s2.s2_459
+import glue.s2.s2_460
+import glue.s2.s2_461
+import glue.s2.s2_462
+import glue.s2.s2_463
+import glue.s2.s2_464
+import glue.s2.s2_465
+import glue.s2.s2_466
+import glue.s2.s2_467
+import glue.s2.s2_468
+import glue.s2.s2_469
+import glue.s2.s2_470
+import glue.s2.s2_471
+import glue.s2.s2_472
+import glue.s2.s2_473
+import glue.s2.s2_474
+import glue.s2.s2_475
+import glue.s2.s2_476
+import glue.s2.s2_477
+import glue.s2.s2_478
+import glue.s2.s2_479
+import glue.s2.s2_480
+import glue.s2.s2_481
+import glue.s2.s2_482
+import glue.s2.s2_483
+import glue.s2.s2_484
+import glue.s2.s2_485
+import glue.s2.s2_486
+import glue.s2.s2_487
+import glue.s2.s2_488
+import glue.s2.s2_489
+import glue.s2.s2_490
+import glue.s2.s2_491
+import glue.s2.s2_492
+import glue.s2.s2_493
+import glue.s2.s2_494
+import glue.s2.s2_495
+import glue.s2.s2_496
+import glue.s2.s2_497
+import glue.s2.s2_498
+import glue.s2.s2_499
+import glue.s2.s2_500
+import glue.s2.s2_501
+import glue.s2.s2_502
+import glue.s2.s2_503
+import glue.s2.s2_504
+import glue.s2.s2_505
+import glue.s2.s2_506
+import glue.s2.s2_507
+import glue.s2.s2_508
+import glue.s2.s2_509
+import glue.s2.s2_510
+import glue.s2.s2_511
+import glue.s2.s2_512
+import glue.s2.s2_513
+import glue.s2.s2_514
+import glue.s2.s2_515
+import glue.s2.s2_516
+import glue.s2.s2_517
+import glue.s2.s2_518
+import glue.s2.s2_519
+import glue.s2.s2_520
+import glue.s2.s2_521
+import glue.s2.s2_522
+import glue.s2.s2_523
+import glue.s2.s2_524
+import glue.s2.s2_525
+import glue.s2.s2_526
+import glue.s2.s2_527
+import glue.s2.s2_528
+import glue.s2.s2_529
+import glue.s2.s2_530
+import glue.s2.s2_531
+import glue.s2.s2_532
+import glue.s2.s2_533
+import glue.s2.s2_534
+import glue.s2.s2_535
+import glue.s2.s2_536
+import glue.s2.s2_537
+import glue.s2.s2_538
+import glue.s2.s2_539
+import glue.s2.s2_540
+import glue.s2.s2_541
+import glue.s2.s2_542
+import SausageLean.Trk.PartDef
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+open Sausage.Cert.Trk
+namespace Sausage.Cert.Trk.Run
+noncomputable def s2_p22_box : Box := ⟨⟨286189682570559, 290904388430463⟩, [⟨140737488355328, 211106232532992⟩, ⟨0, 140737488355328⟩, ⟨140737488355328, 281474976710656⟩, ⟨0, 140737488355328⟩, ⟨140737488355328, 281474976710656⟩, ⟨0, 140737488355328⟩]⟩
+noncomputable def s2_p22_leaves : List Sausage.Trk.LeafCert := s2_456_leaves ++ (s2_457_leaves ++ (s2_458_leaves ++ (s2_459_leaves ++ (s2_460_leaves ++ (s2_461_leaves ++ (s2_462_leaves ++ (s2_463_leaves ++ (s2_464_leaves ++ (s2_465_leaves ++ (s2_466_leaves ++ (s2_467_leaves ++ (s2_468_leaves ++ (s2_469_leaves ++ (s2_470_leaves ++ (s2_471_leaves ++ (s2_472_leaves ++ (s2_473_leaves ++ (s2_474_leaves ++ (s2_475_leaves ++ (s2_476_leaves ++ (s2_477_leaves ++ (s2_478_leaves ++ (s2_479_leaves ++ (s2_480_leaves ++ (s2_481_leaves ++ (s2_482_leaves ++ (s2_483_leaves ++ (s2_484_leaves ++ (s2_485_leaves ++ (s2_486_leaves ++ (s2_487_leaves ++ (s2_488_leaves ++ (s2_489_leaves ++ (s2_490_leaves ++ (s2_491_leaves ++ (s2_492_leaves ++ (s2_493_leaves ++ (s2_494_leaves ++ (s2_495_leaves ++ (s2_496_leaves ++ (s2_497_leaves ++ (s2_498_leaves ++ (s2_499_leaves ++ (s2_500_leaves ++ (s2_501_leaves ++ (s2_502_leaves ++ (s2_503_leaves ++ (s2_504_leaves ++ (s2_505_leaves ++ (s2_506_leaves ++ (s2_507_leaves ++ (s2_508_leaves ++ (s2_509_leaves ++ (s2_510_leaves ++ (s2_511_leaves ++ (s2_512_leaves ++ (s2_513_leaves ++ (s2_514_leaves ++ (s2_515_leaves ++ (s2_516_leaves ++ (s2_517_leaves ++ (s2_518_leaves ++ (s2_519_leaves ++ (s2_520_leaves ++ (s2_521_leaves ++ (s2_522_leaves ++ (s2_523_leaves ++ (s2_524_leaves ++ (s2_525_leaves ++ (s2_526_leaves ++ (s2_527_leaves ++ (s2_528_leaves ++ (s2_529_leaves ++ (s2_530_leaves ++ (s2_531_leaves ++ (s2_532_leaves ++ (s2_533_leaves ++ (s2_534_leaves ++ (s2_535_leaves ++ (s2_536_leaves ++ (s2_537_leaves ++ (s2_538_leaves ++ (s2_539_leaves ++ (s2_540_leaves ++ (s2_541_leaves ++ (s2_542_leaves))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+theorem s2_p22_ok : Sausage.Trk.PartOK s2_p22_box s2_p22_leaves :=
+  ⟨(Sausage.Trk.holds_append s2_456_holds (Sausage.Trk.holds_append s2_457_holds (Sausage.Trk.holds_append s2_458_holds (Sausage.Trk.holds_append s2_459_holds (Sausage.Trk.holds_append s2_460_holds (Sausage.Trk.holds_append s2_461_holds (Sausage.Trk.holds_append s2_462_holds (Sausage.Trk.holds_append s2_463_holds (Sausage.Trk.holds_append s2_464_holds (Sausage.Trk.holds_append s2_465_holds (Sausage.Trk.holds_append s2_466_holds (Sausage.Trk.holds_append s2_467_holds (Sausage.Trk.holds_append s2_468_holds (Sausage.Trk.holds_append s2_469_holds (Sausage.Trk.holds_append s2_470_holds (Sausage.Trk.holds_append s2_471_holds (Sausage.Trk.holds_append s2_472_holds (Sausage.Trk.holds_append s2_473_holds (Sausage.Trk.holds_append s2_474_holds (Sausage.Trk.holds_append s2_475_holds (Sausage.Trk.holds_append s2_476_holds (Sausage.Trk.holds_append s2_477_holds (Sausage.Trk.holds_append s2_478_holds (Sausage.Trk.holds_append s2_479_holds (Sausage.Trk.holds_append s2_480_holds (Sausage.Trk.holds_append s2_481_holds (Sausage.Trk.holds_append s2_482_holds (Sausage.Trk.holds_append s2_483_holds (Sausage.Trk.holds_append s2_484_holds (Sausage.Trk.holds_append s2_485_holds (Sausage.Trk.holds_append s2_486_holds (Sausage.Trk.holds_append s2_487_holds (Sausage.Trk.holds_append s2_488_holds (Sausage.Trk.holds_append s2_489_holds (Sausage.Trk.holds_append s2_490_holds (Sausage.Trk.holds_append s2_491_holds (Sausage.Trk.holds_append s2_492_holds (Sausage.Trk.holds_append s2_493_holds (Sausage.Trk.holds_append s2_494_holds (Sausage.Trk.holds_append s2_495_holds (Sausage.Trk.holds_append s2_496_holds (Sausage.Trk.holds_append s2_497_holds (Sausage.Trk.holds_append s2_498_holds (Sausage.Trk.holds_append s2_499_holds (Sausage.Trk.holds_append s2_500_holds (Sausage.Trk.holds_append s2_501_holds (Sausage.Trk.holds_append s2_502_holds (Sausage.Trk.holds_append s2_503_holds (Sausage.Trk.holds_append s2_504_holds (Sausage.Trk.holds_append s2_505_holds (Sausage.Trk.holds_append s2_506_holds (Sausage.Trk.holds_append s2_507_holds (Sausage.Trk.holds_append s2_508_holds (Sausage.Trk.holds_append s2_509_holds (Sausage.Trk.holds_append s2_510_holds (Sausage.Trk.holds_append s2_511_holds (Sausage.Trk.holds_append s2_512_holds (Sausage.Trk.holds_append s2_513_holds (Sausage.Trk.holds_append s2_514_holds (Sausage.Trk.holds_append s2_515_holds (Sausage.Trk.holds_append s2_516_holds (Sausage.Trk.holds_append s2_517_holds (Sausage.Trk.holds_append s2_518_holds (Sausage.Trk.holds_append s2_519_holds (Sausage.Trk.holds_append s2_520_holds (Sausage.Trk.holds_append s2_521_holds (Sausage.Trk.holds_append s2_522_holds (Sausage.Trk.holds_append s2_523_holds (Sausage.Trk.holds_append s2_524_holds (Sausage.Trk.holds_append s2_525_holds (Sausage.Trk.holds_append s2_526_holds (Sausage.Trk.holds_append s2_527_holds (Sausage.Trk.holds_append s2_528_holds (Sausage.Trk.holds_append s2_529_holds (Sausage.Trk.holds_append s2_530_holds (Sausage.Trk.holds_append s2_531_holds (Sausage.Trk.holds_append s2_532_holds (Sausage.Trk.holds_append s2_533_holds (Sausage.Trk.holds_append s2_534_holds (Sausage.Trk.holds_append s2_535_holds (Sausage.Trk.holds_append s2_536_holds (Sausage.Trk.holds_append s2_537_holds (Sausage.Trk.holds_append s2_538_holds (Sausage.Trk.holds_append s2_539_holds (Sausage.Trk.holds_append s2_540_holds (Sausage.Trk.holds_append s2_541_holds s2_542_holds)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))), by decide +kernel⟩
+end Sausage.Cert.Trk.Run

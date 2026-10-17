@@ -1,0 +1,97 @@
+-- GENERATED-ARTIFACT (regenerate, do not edit) -- glue for run file s5/s5_38: 14 leaves (lane leantrk2)
+-- generator: lean/cert-gen-trk2/trk2_mod.py  CONTENT-HASH sha256[:16] = 15bd9c3abfe0df5f (trk2_mod.py + trk2_gen.py + trk2_parse.py + trk2_glue.py)
+-- sources: lean/cert-gen-trk/run/s5/s5_38.lean
+import s5.s5_38
+import SausageLean.Trk.HoldsDef
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+open Sausage.Cert.Trk
+namespace Sausage.Cert.Trk.Run
+noncomputable def r13_i3251_leaf : Sausage.Trk.LeafCert := ⟨r13_i3251_box, 1, 16, false, [-259612153135045, 351908371452505, 749674531321409, 723990531484490, 741724356851000, 548626539322763, 514200862863540, 381428730842628, 455335291094250, 281583542551489, 351699314752610, 306334076159637, 213800171723143, 257790744860488, 271263790146289, 194420574578737, 143136660693100, 239767876053037, 207855132252405, 157580868733678, 114523708547054, 164291017408988, 194748999414121, 147055438418847, 112006651826127, 86989940362611, 143053318817627, 163222373426176, 125231430400363, 97320420811570, 77875097261554, 61502457787005], [73100276316385, 95877684868370, 115965868797574, 130481201701257, 129087988944877, 143959725111820, 158475058015503, 160581077298404, 168745952056725, 205034284315933, 178952045504628, 201632253166632, 252435918329523, 199072629730492, 221752837392497, 257133961345224, 308844834814595, 220331848501267, 253602329009283, 294426702800892, 330715035060100, 242151133623878, 267242853903146, 307372933397470, 354334851325245, 397880850036294, 265720034766129, 292103134958991, 338037496911264, 379704283610030, 423250282321079, 447744906596045]⟩
+theorem r13_i3251_sane : Sausage.Trk.leafSane r13_i3251_leaf = true := by decide +kernel
+theorem r13_i3251_holds : Sausage.Trk.LeafCert.Holds r13_i3251_leaf :=
+  Or.inr ⟨rfl, Or.inr (Or.inr rfl), rfl, rfl, r13_i3251_sane,
+    (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ Sausage.Trk.forall_lt_zero r13_i3251_c0) r13_i3251_c1) r13_i3251_c2) r13_i3251_c3) r13_i3251_c4) r13_i3251_c5) r13_i3251_c6) r13_i3251_c7) r13_i3251_c8) r13_i3251_c9) r13_i3251_c10) r13_i3251_c11) r13_i3251_c12) r13_i3251_c13) r13_i3251_c14) r13_i3251_c15) r13_i3251_c16) r13_i3251_c17) r13_i3251_c18) r13_i3251_c19) r13_i3251_c20) r13_i3251_c21) r13_i3251_c22) r13_i3251_c23) r13_i3251_c24) r13_i3251_c25) r13_i3251_c26) r13_i3251_c27) r13_i3251_c28) r13_i3251_c29) r13_i3251_c30) r13_i3251_c31),
+    r13_i3251_final⟩
+noncomputable def r13_i3252_leaf : Sausage.Trk.LeafCert := ⟨r13_i3252_box, 1, 8, false, [45141787069497, 265160414219945, 150854599815251, 102066355651758], [68450254751573, 155931055733592, 194422608165680, 239912624676330]⟩
+theorem r13_i3252_sane : Sausage.Trk.leafSane r13_i3252_leaf = true := by decide +kernel
+theorem r13_i3252_holds : Sausage.Trk.LeafCert.Holds r13_i3252_leaf :=
+  Or.inr ⟨rfl, Or.inr (Or.inl rfl), rfl, rfl, r13_i3252_sane,
+    (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ Sausage.Trk.forall_lt_zero r13_i3252_c0) r13_i3252_c1) r13_i3252_c2) r13_i3252_c3),
+    r13_i3252_final⟩
+noncomputable def r13_i3253_leaf : Sausage.Trk.LeafCert := ⟨r13_i3253_box, 1, 8, false, [85482152184544, 259149343977109, 148830660572874, 101459318829130], [68450254751573, 155931055733592, 194422608165680, 239912624676330]⟩
+theorem r13_i3253_sane : Sausage.Trk.leafSane r13_i3253_leaf = true := by decide +kernel
+theorem r13_i3253_holds : Sausage.Trk.LeafCert.Holds r13_i3253_leaf :=
+  Or.inr ⟨rfl, Or.inr (Or.inl rfl), rfl, rfl, r13_i3253_sane,
+    (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ Sausage.Trk.forall_lt_zero r13_i3253_c0) r13_i3253_c1) r13_i3253_c2) r13_i3253_c3),
+    r13_i3253_final⟩
+noncomputable def r13_i3254_leaf : Sausage.Trk.LeafCert := ⟨r13_i3254_box, 1, 8, false, [64300338349911, 588559467333823, 339596169107281, 206275690784952], [67497031690963, 166305558090090, 209781309705706, 261161743433253]⟩
+theorem r13_i3254_sane : Sausage.Trk.leafSane r13_i3254_leaf = true := by decide +kernel
+theorem r13_i3254_holds : Sausage.Trk.LeafCert.Holds r13_i3254_leaf :=
+  Or.inr ⟨rfl, Or.inr (Or.inl rfl), rfl, rfl, r13_i3254_sane,
+    (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ Sausage.Trk.forall_lt_zero r13_i3254_c0) r13_i3254_c1) r13_i3254_c2) r13_i3254_c3),
+    r13_i3254_final⟩
+noncomputable def r13_i3255_leaf : Sausage.Trk.LeafCert := ⟨r13_i3255_box, 1, 8, false, [94475535734833, 578243028632393, 333237615478520, 208097493427848], [67497031690963, 166305558090090, 209781309705706, 261161743433253]⟩
+theorem r13_i3255_sane : Sausage.Trk.leafSane r13_i3255_leaf = true := by decide +kernel
+theorem r13_i3255_holds : Sausage.Trk.LeafCert.Holds r13_i3255_leaf :=
+  Or.inr ⟨rfl, Or.inr (Or.inl rfl), rfl, rfl, r13_i3255_sane,
+    (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ Sausage.Trk.forall_lt_zero r13_i3255_c0) r13_i3255_c1) r13_i3255_c2) r13_i3255_c3),
+    r13_i3255_final⟩
+noncomputable def r13_i3256_leaf : Sausage.Trk.LeafCert := ⟨r13_i3256_box, 1, 8, false, [12960778078918, 532318686221402, 310158631009270, 183486052816801], [67497031690963, 166305558090090, 209781309705706, 261161743433253]⟩
+theorem r13_i3256_sane : Sausage.Trk.leafSane r13_i3256_leaf = true := by decide +kernel
+theorem r13_i3256_holds : Sausage.Trk.LeafCert.Holds r13_i3256_leaf :=
+  Or.inr ⟨rfl, Or.inr (Or.inl rfl), rfl, rfl, r13_i3256_sane,
+    (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ Sausage.Trk.forall_lt_zero r13_i3256_c0) r13_i3256_c1) r13_i3256_c2) r13_i3256_c3),
+    r13_i3256_final⟩
+noncomputable def r13_i3257_leaf : Sausage.Trk.LeafCert := ⟨r13_i3257_box, 1, 8, false, [55244831106319, 524308014829223, 309607339402070, 181938638792156], [67497031690963, 166305558090090, 209781309705706, 261161743433253]⟩
+theorem r13_i3257_sane : Sausage.Trk.leafSane r13_i3257_leaf = true := by decide +kernel
+theorem r13_i3257_holds : Sausage.Trk.LeafCert.Holds r13_i3257_leaf :=
+  Or.inr ⟨rfl, Or.inr (Or.inl rfl), rfl, rfl, r13_i3257_sane,
+    (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ Sausage.Trk.forall_lt_zero r13_i3257_c0) r13_i3257_c1) r13_i3257_c2) r13_i3257_c3),
+    r13_i3257_final⟩
+noncomputable def r13_i3258_leaf : Sausage.Trk.LeafCert := ⟨r13_i3258_box, 1, 8, false, [265221839299959, 607221276690389, 349441394331809, 190880974284885], [58057260510039, 149166894717979, 212910675914664, 287580962049528]⟩
+theorem r13_i3258_sane : Sausage.Trk.leafSane r13_i3258_leaf = true := by decide +kernel
+theorem r13_i3258_holds : Sausage.Trk.LeafCert.Holds r13_i3258_leaf :=
+  Or.inr ⟨rfl, Or.inr (Or.inl rfl), rfl, rfl, r13_i3258_sane,
+    (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ Sausage.Trk.forall_lt_zero r13_i3258_c0) r13_i3258_c1) r13_i3258_c2) r13_i3258_c3),
+    r13_i3258_final⟩
+noncomputable def r13_i3259_leaf : Sausage.Trk.LeafCert := ⟨r13_i3259_box, 1, 8, false, [299710030357873, 591486475016256, 344405812080612, 189286198092382], [58057260510039, 149166894717979, 216308077708156, 287580962049528]⟩
+theorem r13_i3259_sane : Sausage.Trk.leafSane r13_i3259_leaf = true := by decide +kernel
+theorem r13_i3259_holds : Sausage.Trk.LeafCert.Holds r13_i3259_leaf :=
+  Or.inr ⟨rfl, Or.inr (Or.inl rfl), rfl, rfl, r13_i3259_sane,
+    (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ Sausage.Trk.forall_lt_zero r13_i3259_c0) r13_i3259_c1) r13_i3259_c2) r13_i3259_c3),
+    r13_i3259_final⟩
+noncomputable def r13_i3260_leaf : Sausage.Trk.LeafCert := ⟨r13_i3260_box, 1, 8, false, [225112003925077, 553850847970866, 324887743051781, 166598008073844], [58057260510039, 149166894717979, 212910675914664, 287580962049528]⟩
+theorem r13_i3260_sane : Sausage.Trk.leafSane r13_i3260_leaf = true := by decide +kernel
+theorem r13_i3260_holds : Sausage.Trk.LeafCert.Holds r13_i3260_leaf :=
+  Or.inr ⟨rfl, Or.inr (Or.inl rfl), rfl, rfl, r13_i3260_sane,
+    (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ Sausage.Trk.forall_lt_zero r13_i3260_c0) r13_i3260_c1) r13_i3260_c2) r13_i3260_c3),
+    r13_i3260_final⟩
+noncomputable def r13_i3261_leaf : Sausage.Trk.LeafCert := ⟨r13_i3261_box, 1, 8, false, [257615977937409, 539070658480729, 319954551169060, 165283986346704], [58057260510039, 149166894717979, 216308077708156, 287580962049528]⟩
+theorem r13_i3261_sane : Sausage.Trk.leafSane r13_i3261_leaf = true := by decide +kernel
+theorem r13_i3261_holds : Sausage.Trk.LeafCert.Holds r13_i3261_leaf :=
+  Or.inr ⟨rfl, Or.inr (Or.inl rfl), rfl, rfl, r13_i3261_sane,
+    (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ Sausage.Trk.forall_lt_zero r13_i3261_c0) r13_i3261_c1) r13_i3261_c2) r13_i3261_c3),
+    r13_i3261_final⟩
+noncomputable def r13_i3262_leaf : Sausage.Trk.LeafCert := ⟨r13_i3262_box, 1, 16, false, [214521224909945, 1202552758383566, 1245004349374446, 895899707258428, 831573267954236, 609358214728427, 608610530938394, 435145150940954, 509246001672900, 339367555096826, 365582437881754, 341039619124459, 244469414183202, 262454582521344, 285731365678332, 207473351811359, 159804844922545, 234889117832803, 208036864919655, 161820563991272, 126322889164159, 159103675607629, 179017830490791, 144164848299163, 116349880047724, 96009574789285, 129191726160115, 143316123720638, 120184973545576, 98341374126816, 82615794288233, 67980393574504], [80827786527706, 131793315606904, 179453334174243, 215238749710939, 209514191502721, 240356202711275, 266561988141813, 275223746476830, 286950132795693, 402038831431863, 314116822799386, 374591643466230, 479412974086372, 357035431678944, 391320213068291, 520200906308031, 624342372094823, 403979573115504, 488448604678312, 612080234415247, 723723620682167, 453175571324091, 505449382413585, 613339944359362, 723897892853825, 843556623663862, 504795762348694, 558435342471700, 662622068914723, 819506676103946, 911493541000805, 1029089164039372]⟩
+theorem r13_i3262_sane : Sausage.Trk.leafSane r13_i3262_leaf = true := by decide +kernel
+theorem r13_i3262_holds : Sausage.Trk.LeafCert.Holds r13_i3262_leaf :=
+  Or.inr ⟨rfl, Or.inr (Or.inr rfl), rfl, rfl, r13_i3262_sane,
+    (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ Sausage.Trk.forall_lt_zero r13_i3262_c0) r13_i3262_c1) r13_i3262_c2) r13_i3262_c3) r13_i3262_c4) r13_i3262_c5) r13_i3262_c6) r13_i3262_c7) r13_i3262_c8) r13_i3262_c9) r13_i3262_c10) r13_i3262_c11) r13_i3262_c12) r13_i3262_c13) r13_i3262_c14) r13_i3262_c15) r13_i3262_c16) r13_i3262_c17) r13_i3262_c18) r13_i3262_c19) r13_i3262_c20) r13_i3262_c21) r13_i3262_c22) r13_i3262_c23) r13_i3262_c24) r13_i3262_c25) r13_i3262_c26) r13_i3262_c27) r13_i3262_c28) r13_i3262_c29) r13_i3262_c30) r13_i3262_c31),
+    r13_i3262_final⟩
+noncomputable def r13_i3263_leaf : Sausage.Trk.LeafCert := ⟨r13_i3263_box, 1, 16, false, [406815881461280, 1226356364401061, 1161295165175574, 836063047876388, 811893118792477, 576151082939264, 588860458459132, 413920717528661, 491887254524374, 324978739371014, 355439067066818, 331095522968222, 236091331306080, 256703886628941, 279417810030278, 202643314607836, 155354918985536, 232210119780099, 204958734814538, 158819649518837, 124199718985601, 157706310964276, 177663625447118, 142854149454512, 115123215179770, 94894739778311, 128775742050984, 142982431162383, 119827075161257, 98017632447262, 82301288811953, 67768489915500], [80827786527706, 131793315606904, 179453334174243, 218829861629174, 209644828351754, 243861855086266, 278858160315926, 280493534551450, 297489708944933, 407308619506483, 318508312861570, 380459981745320, 488195954210739, 360548623728691, 398346597167785, 527227290407524, 634881948244063, 406614467152814, 493718392752932, 617350022489868, 729047709395714, 456688763373838, 510678721549868, 617366560472099, 730924276953318, 850583007763355, 506552358373568, 561070236509010, 665256962952033, 822141570141256, 915885031062988, 1031724058076682]⟩
+theorem r13_i3263_sane : Sausage.Trk.leafSane r13_i3263_leaf = true := by decide +kernel
+theorem r13_i3263_holds : Sausage.Trk.LeafCert.Holds r13_i3263_leaf :=
+  Or.inr ⟨rfl, Or.inr (Or.inr rfl), rfl, rfl, r13_i3263_sane,
+    (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ Sausage.Trk.forall_lt_zero r13_i3263_c0) r13_i3263_c1) r13_i3263_c2) r13_i3263_c3) r13_i3263_c4) r13_i3263_c5) r13_i3263_c6) r13_i3263_c7) r13_i3263_c8) r13_i3263_c9) r13_i3263_c10) r13_i3263_c11) r13_i3263_c12) r13_i3263_c13) r13_i3263_c14) r13_i3263_c15) r13_i3263_c16) r13_i3263_c17) r13_i3263_c18) r13_i3263_c19) r13_i3263_c20) r13_i3263_c21) r13_i3263_c22) r13_i3263_c23) r13_i3263_c24) r13_i3263_c25) r13_i3263_c26) r13_i3263_c27) r13_i3263_c28) r13_i3263_c29) r13_i3263_c30) r13_i3263_c31),
+    r13_i3263_final⟩
+noncomputable def r13_i3264_leaf : Sausage.Trk.LeafCert := ⟨r13_i3264_box, 1, 16, false, [210423051302404, 1229994659453021, 1158890377610458, 843984742282607, 763044928059821, 570863750773262, 554823951107405, 414379516560842, 452376406051822, 317250368809428, 336762423258089, 302484903205198, 229934912450030, 243065336907482, 253665715314016, 188777867093583, 154551032459676, 212019539458709, 182629345819313, 148703246867859, 120574354110187, 147430889873000, 156548997878567, 128111462726965, 108249781429187, 92910272235671, 118851151119178, 124722369060009, 106392605195200, 90195086513288, 78741825978442, 66674838931403], [80827786527706, 134135443640069, 179453334174243, 217580877744103, 209514191502721, 240356202711275, 270075180191559, 275223746476830, 286950132795693, 410845180734466, 314116822799386, 385131219615470, 489952550235612, 357035431678944, 400688725200949, 534253674507017, 632539820210898, 403979573115504, 504843500910463, 628160889917466, 733092132814824, 453175571324091, 505449382413585, 630905904608095, 737950661052811, 852925135796519, 504795762348694, 570145982637522, 683115689204911, 838243700369262, 923789713174918, 1035530016130574]⟩
+theorem r13_i3264_sane : Sausage.Trk.leafSane r13_i3264_leaf = true := by decide +kernel
+theorem r13_i3264_holds : Sausage.Trk.LeafCert.Holds r13_i3264_leaf :=
+  Or.inr ⟨rfl, Or.inr (Or.inr rfl), rfl, rfl, r13_i3264_sane,
+    (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ (Sausage.Trk.forall_lt_succ Sausage.Trk.forall_lt_zero r13_i3264_c0) r13_i3264_c1) r13_i3264_c2) r13_i3264_c3) r13_i3264_c4) r13_i3264_c5) r13_i3264_c6) r13_i3264_c7) r13_i3264_c8) r13_i3264_c9) r13_i3264_c10) r13_i3264_c11) r13_i3264_c12) r13_i3264_c13) r13_i3264_c14) r13_i3264_c15) r13_i3264_c16) r13_i3264_c17) r13_i3264_c18) r13_i3264_c19) r13_i3264_c20) r13_i3264_c21) r13_i3264_c22) r13_i3264_c23) r13_i3264_c24) r13_i3264_c25) r13_i3264_c26) r13_i3264_c27) r13_i3264_c28) r13_i3264_c29) r13_i3264_c30) r13_i3264_c31),
+    r13_i3264_final⟩
+noncomputable def s5_38_leaves : List Sausage.Trk.LeafCert := [r13_i3251_leaf, r13_i3252_leaf, r13_i3253_leaf, r13_i3254_leaf, r13_i3255_leaf, r13_i3256_leaf, r13_i3257_leaf, r13_i3258_leaf, r13_i3259_leaf, r13_i3260_leaf, r13_i3261_leaf, r13_i3262_leaf, r13_i3263_leaf, r13_i3264_leaf]
+theorem s5_38_holds : ∀ L ∈ s5_38_leaves, Sausage.Trk.LeafCert.Holds L :=
+  (Sausage.Trk.holds_cons r13_i3251_holds (Sausage.Trk.holds_cons r13_i3252_holds (Sausage.Trk.holds_cons r13_i3253_holds (Sausage.Trk.holds_cons r13_i3254_holds (Sausage.Trk.holds_cons r13_i3255_holds (Sausage.Trk.holds_cons r13_i3256_holds (Sausage.Trk.holds_cons r13_i3257_holds (Sausage.Trk.holds_cons r13_i3258_holds (Sausage.Trk.holds_cons r13_i3259_holds (Sausage.Trk.holds_cons r13_i3260_holds (Sausage.Trk.holds_cons r13_i3261_holds (Sausage.Trk.holds_cons r13_i3262_holds (Sausage.Trk.holds_cons r13_i3263_holds (Sausage.Trk.holds_cons r13_i3264_holds Sausage.Trk.holds_nil))))))))))))))
+end Sausage.Cert.Trk.Run
