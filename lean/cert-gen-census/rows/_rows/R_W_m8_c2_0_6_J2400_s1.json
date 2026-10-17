@@ -1,0 +1,43 @@
+{
+ "J": 2400,
+ "K": 3,
+ "cells": 2220925,
+ "charge": 82470926460,
+ "class": "W_m8_c2-0-6",
+ "data_modules": [
+  "lean/cert-gen-census/rows/Gen5Data/R_W_m8_c2_0_6_J2400_s1/D0.lean",
+  "lean/cert-gen-census/rows/Gen5Data/R_W_m8_c2_0_6_J2400_s1/D1.lean",
+  "lean/cert-gen-census/rows/Gen5Data/R_W_m8_c2_0_6_J2400_s1/D2.lean",
+  "lean/cert-gen-census/rows/Gen5Data/R_W_m8_c2_0_6_J2400_s1/D3.lean",
+  "lean/cert-gen-census/rows/Gen5Data/R_W_m8_c2_0_6_J2400_s1.lean"
+ ],
+ "emitter_hash": "03d8c92019749eb9",
+ "engine_hash": "a072e6d9dcd2b963",
+ "fam": "CbarJ2400_e00f36f7",
+ "fam_module": "lean/cert-gen-census/rows/Gen5Fam/CbarJ2400_e00f36f7.lean",
+ "fam_sha256_table": "e00f36f74078c865d04497f2d5d0304333a3a0130ffe32ffa0e9a52bcb06b694",
+ "floor_cert": "lean/cert-gen-census/rows/Gen5Data/R_W_m8_c2_0_6_J2400_s1.floor_cert.json",
+ "floor_type": "general",
+ "generator": "chain/gen5_census.py",
+ "grid": "J2400_s1",
+ "groups": 4,
+ "ints_PS": 4439449,
+ "kernel": "L0=11/5 R=2 a=532,640 mu=1,0 tau=1,1",
+ "lean_bytes": 67200787,
+ "margin_T": 0.0015063911909237505,
+ "mp_dps": 40,
+ "n": 925,
+ "name": "R_W_m8_c2_0_6_J2400_s1",
+ "sidecar": "chain/gen5_out/rows/R_W_m8_c2-0-6_J2400_s1.json",
+ "sidecar_sha256": "340a553f7c8cb3405213a761f7dab28154387ac5d66a37081fe49f70d7ffd643",
+ "source": "gen5",
+ "target": 2144158307757,
+ "thm_modules": [
+  "lean/cert-gen-census/rows/Gen5Thm/R_W_m8_c2_0_6_J2400_s1/T0.lean",
+  "lean/cert-gen-census/rows/Gen5Thm/R_W_m8_c2_0_6_J2400_s1/T1.lean",
+  "lean/cert-gen-census/rows/Gen5Thm/R_W_m8_c2_0_6_J2400_s1/T2.lean",
+  "lean/cert-gen-census/rows/Gen5Thm/R_W_m8_c2_0_6_J2400_s1/T3.lean",
+  "lean/cert-gen-census/rows/Gen5Thm/R_W_m8_c2_0_6_J2400_s1.lean"
+ ],
+ "value": 2147160780972
+}

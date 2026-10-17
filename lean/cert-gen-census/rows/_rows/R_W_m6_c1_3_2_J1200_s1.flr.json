@@ -1,0 +1,76 @@
+{
+ "row": "R_W_m6_c1_3_2_J1200_s1",
+ "cls": "W_m6_c1-3-2",
+ "src": "v2",
+ "module": "Gen5Flr.R_W_m6_c1_3_2_J1200_s1",
+ "emitter_hash": "1b0d21abbaa5e136",
+ "fw_family": "J1200_s1_2s2_2s2",
+ "fw_module": "Gen5Fam.FW.J1200_s1_2s2_2s2",
+ "lens_modules": [
+  "Gen5Lens.F_J1200_11d5_11d5",
+  "Gen5Lens.F_J1200_11d5_2s2",
+  "Gen5Lens.F_J1200_2s2_2s2",
+  "Gen5Lens.F_J1200_51d25_11d5",
+  "Gen5Lens.F_J1200_51d25_2s2"
+ ],
+ "reg_module": null,
+ "gen": [
+  {
+   "m": 304,
+   "node": 166,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m6_c1_3_2_J1200_s1.N166",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m6_c1_3_2_J1200_s1.N166.Pts",
+    "Gen5Leaf.R_W_m6_c1_3_2_J1200_s1.N166.Glue"
+   ]
+  },
+  {
+   "m": 368,
+   "node": 230,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m6_c1_3_2_J1200_s1.N230",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m6_c1_3_2_J1200_s1.N230.Pts",
+    "Gen5Leaf.R_W_m6_c1_3_2_J1200_s1.N230.Glue"
+   ]
+  },
+  {
+   "m": 432,
+   "node": 294,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m6_c1_3_2_J1200_s1.N294",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m6_c1_3_2_J1200_s1.N294.Pts",
+    "Gen5Leaf.R_W_m6_c1_3_2_J1200_s1.N294.Glue"
+   ]
+  },
+  {
+   "m": 496,
+   "node": 358,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m6_c1_3_2_J1200_s1.N358",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m6_c1_3_2_J1200_s1.N358.Pts",
+    "Gen5Leaf.R_W_m6_c1_3_2_J1200_s1.N358.Glue"
+   ]
+  },
+  {
+   "m": 560,
+   "node": 422,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m6_c1_3_2_J1200_s1.N422",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m6_c1_3_2_J1200_s1.N422.Pts",
+    "Gen5Leaf.R_W_m6_c1_3_2_J1200_s1.N422.Glue"
+   ]
+  },
+  {
+   "m": 600,
+   "node": 462,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m6_c1_3_2_J1200_s1.N462",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m6_c1_3_2_J1200_s1.N462.Pts",
+    "Gen5Leaf.R_W_m6_c1_3_2_J1200_s1.N462.Glue"
+   ]
+  }
+ ],
+ "aux": 193,
+ "sidecar": "lean/cert-gen-census/v2_bulk/sidecars/R_W_m6_c1-3-2_J1200_s1.json",
+ "sidecar_sha256": "740f2f543fb5fe27567435b1ae960c4bd41253912bec9263c1d7a1183701ad61"
+}

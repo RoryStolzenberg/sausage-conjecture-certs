@@ -1,0 +1,4028 @@
+{
+ "row": "R_W_m6_c1-0-5_J1200_s1",
+ "module_root": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1",
+ "emitter": "cert-gen-census/gen5leaf_emit.py",
+ "emitter_hash": "5e50e7ee8d7a8714",
+ "sidecar": "R_W_m6_c1-0-5_J1200_s1",
+ "sidecar_sha256": "ae5ef6862b904d9b8bc0749a849c03a6794395e8de379940a4258e364f88afa0",
+ "sidecar_generator_hash": "327e2e2939188442",
+ "checker_blob": "712efa20e8225944",
+ "chunk_panels": 400,
+ "mem_model": {
+  "base": 81.0,
+  "panel": 9.8,
+  "value": -7.0,
+  "B": 18.8,
+  "pair": 7.07,
+  "cap3": -3.3
+ },
+ "mem_budget_mb": 3000.0,
+ "pack": 4,
+ "bad_cover_panels": 0,
+ "nodes": [
+  {
+   "node": 78,
+   "m": 216,
+   "J": 1200,
+   "target": "3",
+   "G_lo": 76970053843,
+   "panels": 1296,
+   "claimed_total": 19704333784628,
+   "cover_panels": 7,
+   "bad_cover_panels": 0,
+   "modules": [
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N78.Pts",
+     "kind": "pts",
+     "bytes": 1358,
+     "sha256": "cb479150dcc1b6cb8826e6077ebf43c4eb880daf242442dcd80b4bc8ea5997a7"
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N78.C0",
+     "kind": "chunks",
+     "bytes": 69830,
+     "sha256": "c69a722cf947c84273039d59f2de9e97844d9f77ea8c59e022116e95abd529df",
+     "chunks": [
+      {
+       "chunk": 0,
+       "box": [
+        0,
+        8,
+        0,
+        1
+       ],
+       "panels": 89,
+       "ints": 1631,
+       "claimed": 1188387210838,
+       "value": 5,
+       "B": 0,
+       "tri": 5,
+       "caps3": 18,
+       "pairs": 67,
+       "pred_mb": 1332
+      },
+      {
+       "chunk": 1,
+       "box": [
+        2,
+        16,
+        0,
+        4
+       ],
+       "panels": 11,
+       "ints": 408,
+       "claimed": 405240579452,
+       "value": 3,
+       "B": 0,
+       "tri": 3,
+       "caps3": 4,
+       "pairs": 31,
+       "pred_mb": 374
+      },
+      {
+       "chunk": 2,
+       "box": [
+        4,
+        32,
+        1,
+        4
+       ],
+       "panels": 18,
+       "ints": 2471,
+       "claimed": 658224890124,
+       "value": 17,
+       "B": 0,
+       "tri": 17,
+       "caps3": 50,
+       "pairs": 214,
+       "pred_mb": 1486
+      },
+      {
+       "chunk": 3,
+       "box": [
+        5,
+        32,
+        1,
+        4
+       ],
+       "panels": 24,
+       "ints": 2618,
+       "claimed": 1136659830757,
+       "value": 24,
+       "B": 0,
+       "tri": 8,
+       "caps3": 21,
+       "pairs": 255,
+       "pred_mb": 1882
+      }
+     ],
+     "ints": 7128
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N78.C4",
+     "kind": "chunks",
+     "bytes": 63356,
+     "sha256": "af65a04d7a3ffb6ff2a48bdac0c3ef294d2321309100ff319de1f695006a4f13",
+     "chunks": [
+      {
+       "chunk": 4,
+       "box": [
+        4,
+        32,
+        2,
+        4
+       ],
+       "panels": 24,
+       "ints": 1585,
+       "claimed": 650334076622,
+       "value": 22,
+       "B": 0,
+       "tri": 4,
+       "caps3": 7,
+       "pairs": 146,
+       "pred_mb": 1171
+      },
+      {
+       "chunk": 5,
+       "box": [
+        5,
+        32,
+        2,
+        4
+       ],
+       "panels": 66,
+       "ints": 3413,
+       "claimed": 1020191331006,
+       "value": 66,
+       "B": 24,
+       "tri": 1,
+       "caps3": 1,
+       "pairs": 304,
+       "pred_mb": 2863
+      },
+      {
+       "chunk": 6,
+       "box": [
+        2,
+        16,
+        3,
+        4
+       ],
+       "panels": 28,
+       "ints": 387,
+       "claimed": 390468128929,
+       "value": 17,
+       "B": 12,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 9,
+       "pred_mb": 526
+      },
+      {
+       "chunk": 7,
+       "box": [
+        6,
+        32,
+        0,
+        4
+       ],
+       "panels": 16,
+       "ints": 1126,
+       "claimed": 392389627072,
+       "value": 11,
+       "B": 0,
+       "tri": 7,
+       "caps3": 15,
+       "pairs": 96,
+       "pred_mb": 790
+      }
+     ],
+     "ints": 6511
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N78.C8",
+     "kind": "chunks",
+     "bytes": 81690,
+     "sha256": "3e7ddbd1448d70ea6c2b8c259410e4fc0a12dfa2274202e21435afac106cf55b",
+     "chunks": [
+      {
+       "chunk": 8,
+       "box": [
+        6,
+        32,
+        1,
+        4
+       ],
+       "panels": 51,
+       "ints": 3859,
+       "claimed": 1714500388602,
+       "value": 51,
+       "B": 1,
+       "tri": 2,
+       "caps3": 2,
+       "pairs": 381,
+       "pred_mb": 2930
+      },
+      {
+       "chunk": 9,
+       "box": [
+        12,
+        64,
+        2,
+        4
+       ],
+       "panels": 46,
+       "ints": 2175,
+       "claimed": 601129931195,
+       "value": 46,
+       "B": 31,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 186,
+       "pred_mb": 2108
+      },
+      {
+       "chunk": 10,
+       "box": [
+        13,
+        64,
+        2,
+        4
+       ],
+       "panels": 51,
+       "ints": 2133,
+       "claimed": 609060882541,
+       "value": 51,
+       "B": 45,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 172,
+       "pred_mb": 2286
+      },
+      {
+       "chunk": 11,
+       "box": [
+        6,
+        32,
+        3,
+        4
+       ],
+       "panels": 19,
+       "ints": 216,
+       "claimed": 305581242662,
+       "value": 16,
+       "B": 14,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 1,
+       "pred_mb": 425
+      }
+     ],
+     "ints": 8383
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N78.C12",
+     "kind": "chunks",
+     "bytes": 91109,
+     "sha256": "59bfe4190c78a29eeab958d2067fb9ea2221781db914ac74d780da7ad471ebdc",
+     "chunks": [
+      {
+       "chunk": 12,
+       "box": [
+        7,
+        32,
+        0,
+        4
+       ],
+       "panels": 35,
+       "ints": 1966,
+       "claimed": 522486058209,
+       "value": 33,
+       "B": 0,
+       "tri": 13,
+       "caps3": 16,
+       "pairs": 164,
+       "pred_mb": 1300
+      },
+      {
+       "chunk": 13,
+       "box": [
+        14,
+        64,
+        1,
+        4
+       ],
+       "panels": 47,
+       "ints": 2925,
+       "claimed": 1041826429091,
+       "value": 47,
+       "B": 18,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 276,
+       "pred_mb": 2502
+      },
+      {
+       "chunk": 14,
+       "box": [
+        15,
+        64,
+        1,
+        4
+       ],
+       "panels": 57,
+       "ints": 2992,
+       "claimed": 1102427127282,
+       "value": 57,
+       "B": 24,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 267,
+       "pred_mb": 2579
+      },
+      {
+       "chunk": 15,
+       "box": [
+        7,
+        32,
+        1,
+        2
+       ],
+       "panels": 74,
+       "ints": 1821,
+       "claimed": 1353368836291,
+       "value": 74,
+       "B": 72,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 102,
+       "pred_mb": 2363
+      }
+     ],
+     "ints": 9704
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N78.C16",
+     "kind": "chunks",
+     "bytes": 65474,
+     "sha256": "12e5f048859fcb36f9aa883619d62891cd6f2fd595be1ba0c5fc5eadecf0445c",
+     "chunks": [
+      {
+       "chunk": 16,
+       "box": [
+        16,
+        64,
+        0,
+        4
+       ],
+       "panels": 38,
+       "ints": 1509,
+       "claimed": 276456457282,
+       "value": 37,
+       "B": 9,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 122,
+       "pred_mb": 1226
+      },
+      {
+       "chunk": 17,
+       "box": [
+        16,
+        64,
+        1,
+        4
+       ],
+       "panels": 54,
+       "ints": 2561,
+       "claimed": 1093473713151,
+       "value": 54,
+       "B": 32,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 219,
+       "pred_mb": 2382
+      },
+      {
+       "chunk": 18,
+       "box": [
+        17,
+        64,
+        0,
+        4
+       ],
+       "panels": 32,
+       "ints": 1136,
+       "claimed": 254990349323,
+       "value": 32,
+       "B": 32,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 86,
+       "pred_mb": 1380
+      },
+      {
+       "chunk": 19,
+       "box": [
+        17,
+        64,
+        1,
+        4
+       ],
+       "panels": 46,
+       "ints": 1895,
+       "claimed": 1010212322646,
+       "value": 46,
+       "B": 46,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 151,
+       "pred_mb": 2142
+      }
+     ],
+     "ints": 7101
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N78.C20",
+     "kind": "chunks",
+     "bytes": 19331,
+     "sha256": "cfd403977388d709c22a57bd086005bed719db6e3bcfa26775a26b2f26902595",
+     "chunks": [
+      {
+       "chunk": 20,
+       "box": [
+        8,
+        32,
+        1,
+        2
+       ],
+       "panels": 71,
+       "ints": 848,
+       "claimed": 781158209665,
+       "value": 58,
+       "B": 53,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 0,
+       "pred_mb": 1367
+      },
+      {
+       "chunk": 21,
+       "box": [
+        9,
+        32,
+        0,
+        4
+       ],
+       "panels": 46,
+       "ints": 1021,
+       "claimed": 358148445525,
+       "value": 44,
+       "B": 44,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 52,
+       "pred_mb": 1419
+      },
+      {
+       "chunk": 22,
+       "box": [
+        9,
+        32,
+        1,
+        4
+       ],
+       "panels": 64,
+       "ints": 1311,
+       "claimed": 1468157532906,
+       "value": 64,
+       "B": 64,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 49,
+       "pred_mb": 1810
+      },
+      {
+       "chunk": 23,
+       "box": [
+        9,
+        32,
+        1,
+        2
+       ],
+       "panels": 57,
+       "ints": 631,
+       "claimed": 230935192360,
+       "value": 39,
+       "B": 39,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 0,
+       "pred_mb": 1100
+      }
+     ],
+     "ints": 3811
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N78.C24",
+     "kind": "chunks",
+     "bytes": 7660,
+     "sha256": "efe3cc6c737654c84084e70fd20be6e7647326ee7484a21e22ed6261be61169a",
+     "chunks": [
+      {
+       "chunk": 24,
+       "box": [
+        5,
+        16,
+        0,
+        1
+       ],
+       "panels": 152,
+       "ints": 1753,
+       "claimed": 1138525073017,
+       "value": 114,
+       "B": 114,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 0,
+       "pred_mb": 2916
+      },
+      {
+       "chunk": 25,
+       "box": [
+        3,
+        8,
+        0,
+        1
+       ],
+       "panels": 16,
+       "ints": 160,
+       "claimed": -16384,
+       "value": 0,
+       "B": 0,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 0,
+       "pred_mb": 238
+      },
+      {
+       "chunk": 26,
+       "box": [
+        1,
+        2,
+        0,
+        1
+       ],
+       "panels": 64,
+       "ints": 640,
+       "claimed": -65536,
+       "value": 0,
+       "B": 0,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 0,
+       "pred_mb": 708
+      }
+     ],
+     "ints": 2553
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N78.Node",
+     "kind": "node",
+     "bytes": 2119,
+     "sha256": "8e3f8428b1a92227e797bfa562b891d17dc6e9df59b1253941e1e1ed0ffe683e",
+     "chunks": 27
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N78.Glue",
+     "kind": "glue",
+     "bytes": 3110,
+     "sha256": "43e1ff1917a3bd0a9387e346c449a97361b0dc437d060a2bf704d695e78394ad"
+    }
+   ]
+  },
+  {
+   "node": 142,
+   "m": 280,
+   "J": 1200,
+   "target": "3",
+   "G_lo": 156381854556,
+   "panels": 1296,
+   "claimed_total": 40033754767088,
+   "cover_panels": 14,
+   "bad_cover_panels": 0,
+   "modules": [
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N142.Pts",
+     "kind": "pts",
+     "bytes": 1361,
+     "sha256": "58b8d2fdf6f149b879a6f55fed31dcba638965dcd98276b6e9c1372bf0a09bd0"
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N142.C0",
+     "kind": "chunks",
+     "bytes": 76855,
+     "sha256": "caab576448289e721a1bb138fc093f7d280048ead4ff6f020ea1a12b70be76ae",
+     "chunks": [
+      {
+       "chunk": 0,
+       "box": [
+        0,
+        8,
+        0,
+        1
+       ],
+       "panels": 90,
+       "ints": 900,
+       "claimed": 1192180834315,
+       "value": 0,
+       "B": 0,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 0,
+       "pred_mb": 963
+      },
+      {
+       "chunk": 1,
+       "box": [
+        2,
+        16,
+        0,
+        1
+       ],
+       "panels": 79,
+       "ints": 1678,
+       "claimed": 4459341278284,
+       "value": 6,
+       "B": 0,
+       "tri": 4,
+       "caps3": 13,
+       "pairs": 91,
+       "pred_mb": 1414
+      },
+      {
+       "chunk": 2,
+       "box": [
+        3,
+        16,
+        0,
+        2
+       ],
+       "panels": 40,
+       "ints": 3787,
+       "claimed": 5277509547407,
+       "value": 28,
+       "B": 0,
+       "tri": 24,
+       "caps3": 71,
+       "pairs": 319,
+       "pred_mb": 2298
+      },
+      {
+       "chunk": 3,
+       "box": [
+        6,
+        32,
+        2,
+        4
+       ],
+       "panels": 27,
+       "ints": 2152,
+       "claimed": 1777684874254,
+       "value": 22,
+       "B": 0,
+       "tri": 6,
+       "caps3": 18,
+       "pairs": 198,
+       "pred_mb": 1532
+      }
+     ],
+     "ints": 8517
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N142.C4",
+     "kind": "chunks",
+     "bytes": 92297,
+     "sha256": "a807d1d9591830f65f0a1641481571cc5bb86a381b39c1391a6301c58b0839d3",
+     "chunks": [
+      {
+       "chunk": 4,
+       "box": [
+        14,
+        64,
+        2,
+        4
+       ],
+       "panels": 26,
+       "ints": 1735,
+       "claimed": 1131292575761,
+       "value": 26,
+       "B": 0,
+       "tri": 6,
+       "caps3": 7,
+       "pairs": 160,
+       "pred_mb": 1262
+      },
+      {
+       "chunk": 5,
+       "box": [
+        15,
+        64,
+        2,
+        4
+       ],
+       "panels": 44,
+       "ints": 2716,
+       "claimed": 1247009639022,
+       "value": 44,
+       "B": 11,
+       "tri": 8,
+       "caps3": 10,
+       "pairs": 245,
+       "pred_mb": 2110
+      },
+      {
+       "chunk": 6,
+       "box": [
+        3,
+        16,
+        3,
+        4
+       ],
+       "panels": 31,
+       "ints": 433,
+       "claimed": 943768810398,
+       "value": 13,
+       "B": 7,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 11,
+       "pred_mb": 503
+      },
+      {
+       "chunk": 7,
+       "box": [
+        8,
+        32,
+        0,
+        2
+       ],
+       "panels": 51,
+       "ints": 4256,
+       "claimed": 4117281431841,
+       "value": 45,
+       "B": 0,
+       "tri": 13,
+       "caps3": 31,
+       "pairs": 400,
+       "pred_mb": 2992
+      }
+     ],
+     "ints": 9140
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N142.C8",
+     "kind": "chunks",
+     "bytes": 75921,
+     "sha256": "7d8afae6963b98beb52163a5cbecf397bff8c0c55fc17031ff7dff6d3473466d",
+     "chunks": [
+      {
+       "chunk": 8,
+       "box": [
+        16,
+        64,
+        2,
+        4
+       ],
+       "panels": 47,
+       "ints": 2534,
+       "claimed": 1286184511725,
+       "value": 47,
+       "B": 25,
+       "tri": 3,
+       "caps3": 3,
+       "pairs": 225,
+       "pred_mb": 2263
+      },
+      {
+       "chunk": 9,
+       "box": [
+        17,
+        64,
+        2,
+        4
+       ],
+       "panels": 60,
+       "ints": 2889,
+       "claimed": 1238000556032,
+       "value": 60,
+       "B": 40,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 249,
+       "pred_mb": 2761
+      },
+      {
+       "chunk": 10,
+       "box": [
+        8,
+        32,
+        3,
+        4
+       ],
+       "panels": 21,
+       "ints": 258,
+       "claimed": 592526820094,
+       "value": 18,
+       "B": 15,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 3,
+       "pred_mb": 464
+      },
+      {
+       "chunk": 11,
+       "box": [
+        9,
+        32,
+        0,
+        4
+       ],
+       "panels": 34,
+       "ints": 2187,
+       "claimed": 913238355374,
+       "value": 32,
+       "B": 0,
+       "tri": 14,
+       "caps3": 15,
+       "pairs": 195,
+       "pred_mb": 1519
+      }
+     ],
+     "ints": 7868
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N142.C12",
+     "kind": "chunks",
+     "bytes": 84009,
+     "sha256": "630afb66f0911327ff8c811b09c5c080433dfaa2ecdf88fb6ac00a07f0566a07",
+     "chunks": [
+      {
+       "chunk": 12,
+       "box": [
+        18,
+        64,
+        1,
+        4
+       ],
+       "panels": 41,
+       "ints": 2918,
+       "claimed": 1915775571996,
+       "value": 41,
+       "B": 9,
+       "tri": 3,
+       "caps3": 3,
+       "pairs": 283,
+       "pred_mb": 2356
+      },
+      {
+       "chunk": 13,
+       "box": [
+        19,
+        64,
+        1,
+        4
+       ],
+       "panels": 55,
+       "ints": 3113,
+       "claimed": 1938223755193,
+       "value": 55,
+       "B": 20,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 286,
+       "pred_mb": 2633
+      },
+      {
+       "chunk": 14,
+       "box": [
+        18,
+        64,
+        2,
+        4
+       ],
+       "panels": 48,
+       "ints": 1869,
+       "claimed": 1099410409035,
+       "value": 48,
+       "B": 47,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 146,
+       "pred_mb": 2131
+      },
+      {
+       "chunk": 15,
+       "box": [
+        19,
+        64,
+        2,
+        4
+       ],
+       "panels": 29,
+       "ints": 772,
+       "claimed": 876247673932,
+       "value": 29,
+       "B": 29,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 45,
+       "pred_mb": 1026
+      }
+     ],
+     "ints": 8672
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N142.C16",
+     "kind": "chunks",
+     "bytes": 53092,
+     "sha256": "157f6b7df0fafb054d0ca8f1026002aa5b43a92ae9464dcd98ba200a1503f8ea",
+     "chunks": [
+      {
+       "chunk": 16,
+       "box": [
+        9,
+        32,
+        3,
+        4
+       ],
+       "panels": 15,
+       "ints": 174,
+       "claimed": 486327229920,
+       "value": 15,
+       "B": 14,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 1,
+       "pred_mb": 393
+      },
+      {
+       "chunk": 17,
+       "box": [
+        20,
+        64,
+        0,
+        4
+       ],
+       "panels": 35,
+       "ints": 1451,
+       "claimed": 458437588746,
+       "value": 35,
+       "B": 4,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 120,
+       "pred_mb": 1103
+      },
+      {
+       "chunk": 18,
+       "box": [
+        20,
+        64,
+        1,
+        4
+       ],
+       "panels": 55,
+       "ints": 2760,
+       "claimed": 1817659182248,
+       "value": 55,
+       "B": 26,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 242,
+       "pred_mb": 2435
+      },
+      {
+       "chunk": 19,
+       "box": [
+        21,
+        64,
+        0,
+        4
+       ],
+       "panels": 31,
+       "ints": 1257,
+       "claimed": 396632005256,
+       "value": 30,
+       "B": 27,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 103,
+       "pred_mb": 1411
+      }
+     ],
+     "ints": 5642
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N142.C20",
+     "kind": "chunks",
+     "bytes": 33335,
+     "sha256": "a152c10e0c234a81b14d7db7217534a481fad22776818232c3e522c62c31b64d",
+     "chunks": [
+      {
+       "chunk": 20,
+       "box": [
+        21,
+        64,
+        1,
+        4
+       ],
+       "panels": 43,
+       "ints": 1944,
+       "claimed": 1571074562285,
+       "value": 43,
+       "B": 39,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 163,
+       "pred_mb": 2087
+      },
+      {
+       "chunk": 21,
+       "box": [
+        10,
+        32,
+        1,
+        2
+       ],
+       "panels": 71,
+       "ints": 879,
+       "claimed": 1171837150849,
+       "value": 58,
+       "B": 55,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 4,
+       "pred_mb": 1433
+      },
+      {
+       "chunk": 22,
+       "box": [
+        11,
+        32,
+        0,
+        2
+       ],
+       "panels": 80,
+       "ints": 1676,
+       "claimed": 2585042709331,
+       "value": 78,
+       "B": 78,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 73,
+       "pred_mb": 2302
+      },
+      {
+       "chunk": 23,
+       "box": [
+        11,
+        32,
+        1,
+        2
+       ],
+       "panels": 46,
+       "ints": 496,
+       "claimed": 319846087849,
+       "value": 22,
+       "B": 22,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 0,
+       "pred_mb": 791
+      }
+     ],
+     "ints": 4995
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N142.C24",
+     "kind": "chunks",
+     "bytes": 6426,
+     "sha256": "f76763ac6ef2fb1ecf5af4f0428472c8e931377e557b401fdf06a9a93ac18356",
+     "chunks": [
+      {
+       "chunk": 24,
+       "box": [
+        3,
+        8,
+        0,
+        1
+       ],
+       "panels": 133,
+       "ints": 1523,
+       "claimed": 1221221671477,
+       "value": 92,
+       "B": 92,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 0,
+       "pred_mb": 2470
+      },
+      {
+       "chunk": 25,
+       "box": [
+        1,
+        2,
+        0,
+        1
+       ],
+       "panels": 64,
+       "ints": 640,
+       "claimed": -65536,
+       "value": 0,
+       "B": 0,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 0,
+       "pred_mb": 708
+      }
+     ],
+     "ints": 2163
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N142.Node",
+     "kind": "node",
+     "bytes": 2104,
+     "sha256": "f95284d2b7d2a5505f680aba9b9e921418f16760232951ea7ef4d463d4150e35",
+     "chunks": 26
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N142.Glue",
+     "kind": "glue",
+     "bytes": 3057,
+     "sha256": "3b567e2dd81dd069ebe2e14b4bdd51d854f0decf1506e68e38b59b1008721ddf"
+    }
+   ]
+  },
+  {
+   "node": 206,
+   "m": 344,
+   "J": 1200,
+   "target": "3",
+   "G_lo": 263975629418,
+   "panels": 1296,
+   "claimed_total": 67577761131828,
+   "cover_panels": 21,
+   "bad_cover_panels": 0,
+   "modules": [
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N206.Pts",
+     "kind": "pts",
+     "bytes": 1361,
+     "sha256": "012d3c60e973b53a3195901d75723dbebc1aa78f910728b26934770f50cae6d7"
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N206.C0",
+     "kind": "chunks",
+     "bytes": 100898,
+     "sha256": "d4a9c93c4f3ee5141fe5d62409bbccbc568c26d8f97f3d8c6e115c3a1fd74ff8",
+     "chunks": [
+      {
+       "chunk": 0,
+       "box": [
+        0,
+        4,
+        0,
+        1
+       ],
+       "panels": 195,
+       "ints": 2560,
+       "claimed": 16337107962645,
+       "value": 4,
+       "B": 0,
+       "tri": 2,
+       "caps3": 6,
+       "pairs": 66,
+       "pred_mb": 2411
+      },
+      {
+       "chunk": 1,
+       "box": [
+        4,
+        16,
+        0,
+        2
+       ],
+       "panels": 44,
+       "ints": 3830,
+       "claimed": 9504659159419,
+       "value": 27,
+       "B": 0,
+       "tri": 25,
+       "caps3": 77,
+       "pairs": 312,
+       "pred_mb": 2275
+      },
+      {
+       "chunk": 2,
+       "box": [
+        8,
+        32,
+        2,
+        4
+       ],
+       "panels": 32,
+       "ints": 2822,
+       "claimed": 3417090519681,
+       "value": 26,
+       "B": 0,
+       "tri": 5,
+       "caps3": 14,
+       "pairs": 277,
+       "pred_mb": 2125
+      },
+      {
+       "chunk": 3,
+       "box": [
+        18,
+        64,
+        2,
+        4
+       ],
+       "panels": 26,
+       "ints": 1892,
+       "claimed": 2000448103986,
+       "value": 26,
+       "B": 0,
+       "tri": 8,
+       "caps3": 10,
+       "pairs": 176,
+       "pred_mb": 1365
+      }
+     ],
+     "ints": 11104
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N206.C4",
+     "kind": "chunks",
+     "bytes": 107095,
+     "sha256": "beb9a865c6be738f5259e18659b177f0ea34f0cf853964aff135246cd87e5812",
+     "chunks": [
+      {
+       "chunk": 4,
+       "box": [
+        19,
+        64,
+        2,
+        4
+       ],
+       "panels": 51,
+       "ints": 3044,
+       "claimed": 2098780593421,
+       "value": 51,
+       "B": 15,
+       "tri": 13,
+       "caps3": 14,
+       "pairs": 269,
+       "pred_mb": 2361
+      },
+      {
+       "chunk": 5,
+       "box": [
+        4,
+        16,
+        3,
+        4
+       ],
+       "panels": 36,
+       "ints": 534,
+       "claimed": 1694883308077,
+       "value": 17,
+       "B": 11,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 16,
+       "pred_mb": 635
+      },
+      {
+       "chunk": 6,
+       "box": [
+        10,
+        32,
+        0,
+        2
+       ],
+       "panels": 50,
+       "ints": 4118,
+       "claimed": 6383681682572,
+       "value": 43,
+       "B": 0,
+       "tri": 18,
+       "caps3": 31,
+       "pairs": 387,
+       "pred_mb": 2904
+      },
+      {
+       "chunk": 7,
+       "box": [
+        20,
+        64,
+        2,
+        4
+       ],
+       "panels": 52,
+       "ints": 3084,
+       "claimed": 2058547716181,
+       "value": 52,
+       "B": 23,
+       "tri": 14,
+       "caps3": 14,
+       "pairs": 270,
+       "pred_mb": 2522
+      }
+     ],
+     "ints": 10780
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N206.C8",
+     "kind": "chunks",
+     "bytes": 54965,
+     "sha256": "482096db1265aea6097617e8b023a965fd4688c6b339e20478754e6c50c610c4",
+     "chunks": [
+      {
+       "chunk": 8,
+       "box": [
+        42,
+        128,
+        2,
+        4
+       ],
+       "panels": 30,
+       "ints": 1576,
+       "claimed": 973202751170,
+       "value": 30,
+       "B": 16,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 141,
+       "pred_mb": 1463
+      },
+      {
+       "chunk": 9,
+       "box": [
+        43,
+        128,
+        2,
+        4
+       ],
+       "panels": 35,
+       "ints": 1779,
+       "claimed": 917943909167,
+       "value": 35,
+       "B": 26,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 157,
+       "pred_mb": 1778
+      },
+      {
+       "chunk": 10,
+       "box": [
+        10,
+        32,
+        3,
+        4
+       ],
+       "panels": 26,
+       "ints": 342,
+       "claimed": 892608540468,
+       "value": 23,
+       "B": 20,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 6,
+       "pred_mb": 593
+      },
+      {
+       "chunk": 11,
+       "box": [
+        11,
+        32,
+        0,
+        4
+       ],
+       "panels": 31,
+       "ints": 1978,
+       "claimed": 1300699877885,
+       "value": 29,
+       "B": 0,
+       "tri": 9,
+       "caps3": 13,
+       "pairs": 177,
+       "pred_mb": 1390
+      }
+     ],
+     "ints": 5675
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N206.C12",
+     "kind": "chunks",
+     "bytes": 84052,
+     "sha256": "33deb1141b695a40b554cbd53e5286112020dd1415402a8dc8766e20f041e9f0",
+     "chunks": [
+      {
+       "chunk": 12,
+       "box": [
+        22,
+        64,
+        1,
+        4
+       ],
+       "panels": 40,
+       "ints": 2871,
+       "claimed": 2803716040681,
+       "value": 40,
+       "B": 8,
+       "tri": 5,
+       "caps3": 5,
+       "pairs": 277,
+       "pred_mb": 2285
+      },
+      {
+       "chunk": 13,
+       "box": [
+        23,
+        64,
+        1,
+        4
+       ],
+       "panels": 54,
+       "ints": 3088,
+       "claimed": 2708372136651,
+       "value": 54,
+       "B": 18,
+       "tri": 3,
+       "caps3": 3,
+       "pairs": 281,
+       "pred_mb": 2547
+      },
+      {
+       "chunk": 14,
+       "box": [
+        22,
+        64,
+        2,
+        4
+       ],
+       "panels": 49,
+       "ints": 2020,
+       "claimed": 1592283747050,
+       "value": 49,
+       "B": 47,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 163,
+       "pred_mb": 2254
+      },
+      {
+       "chunk": 15,
+       "box": [
+        23,
+        64,
+        2,
+        4
+       ],
+       "panels": 25,
+       "ints": 647,
+       "claimed": 1184083544821,
+       "value": 25,
+       "B": 25,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 37,
+       "pred_mb": 883
+      }
+     ],
+     "ints": 8626
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N206.C16",
+     "kind": "chunks",
+     "bytes": 49414,
+     "sha256": "56e96d6634c76272e410c1bd2e9c165421dfc5f4cf8952c2888d72326c67ab0e",
+     "chunks": [
+      {
+       "chunk": 16,
+       "box": [
+        11,
+        32,
+        3,
+        4
+       ],
+       "panels": 34,
+       "ints": 371,
+       "claimed": 624536961750,
+       "value": 22,
+       "B": 19,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 1,
+       "pred_mb": 624
+      },
+      {
+       "chunk": 17,
+       "box": [
+        24,
+        64,
+        0,
+        4
+       ],
+       "panels": 32,
+       "ints": 1310,
+       "claimed": 604540401048,
+       "value": 32,
+       "B": 5,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 108,
+       "pred_mb": 1028
+      },
+      {
+       "chunk": 18,
+       "box": [
+        24,
+        64,
+        1,
+        4
+       ],
+       "panels": 51,
+       "ints": 2603,
+       "claimed": 2400352481718,
+       "value": 51,
+       "B": 24,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 230,
+       "pred_mb": 2301
+      },
+      {
+       "chunk": 19,
+       "box": [
+        25,
+        64,
+        0,
+        4
+       ],
+       "panels": 29,
+       "ints": 1093,
+       "claimed": 492689193593,
+       "value": 28,
+       "B": 25,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 87,
+       "pred_mb": 1254
+      }
+     ],
+     "ints": 5377
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N206.C20",
+     "kind": "chunks",
+     "bytes": 30596,
+     "sha256": "747bfe19961e4b2cbae492c8461c93c11f7c81c0d632eb77c8a7d0002754d533",
+     "chunks": [
+      {
+       "chunk": 20,
+       "box": [
+        25,
+        64,
+        1,
+        4
+       ],
+       "panels": 40,
+       "ints": 1713,
+       "claimed": 1931794608184,
+       "value": 40,
+       "B": 40,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 140,
+       "pred_mb": 1935
+      },
+      {
+       "chunk": 21,
+       "box": [
+        12,
+        32,
+        1,
+        2
+       ],
+       "panels": 72,
+       "ints": 885,
+       "claimed": 1330156365581,
+       "value": 66,
+       "B": 66,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 3,
+       "pred_mb": 1587
+      },
+      {
+       "chunk": 22,
+       "box": [
+        13,
+        32,
+        0,
+        1
+       ],
+       "panels": 90,
+       "ints": 1559,
+       "claimed": 3337918281864,
+       "value": 78,
+       "B": 78,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 53,
+       "pred_mb": 2258
+      },
+      {
+       "chunk": 23,
+       "box": [
+        7,
+        16,
+        0,
+        1
+       ],
+       "panels": 108,
+       "ints": 1223,
+       "claimed": 987663309751,
+       "value": 67,
+       "B": 67,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 0,
+       "pred_mb": 1930
+      }
+     ],
+     "ints": 5380
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N206.C24",
+     "kind": "chunks",
+     "bytes": 2515,
+     "sha256": "0e3843c2b46bb98baa39a7eb23ca32b0f52d9d088cabc594b570143fddc1a889",
+     "chunks": [
+      {
+       "chunk": 24,
+       "box": [
+        1,
+        2,
+        0,
+        1
+       ],
+       "panels": 64,
+       "ints": 640,
+       "claimed": -65536,
+       "value": 0,
+       "B": 0,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 0,
+       "pred_mb": 708
+      }
+     ],
+     "ints": 640
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N206.Node",
+     "kind": "node",
+     "bytes": 2073,
+     "sha256": "68bc9169a2f1b3a891a08f4f35e77e2a49a215b04d7c223134c2810f67de648e",
+     "chunks": 25
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N206.Glue",
+     "kind": "glue",
+     "bytes": 2994,
+     "sha256": "e3eb28787500748351a5fdcd9acd45a93c331631f1e636c22d92471e480f093e"
+    }
+   ]
+  },
+  {
+   "node": 270,
+   "m": 408,
+   "J": 1200,
+   "target": "3",
+   "G_lo": 394234801363,
+   "panels": 1296,
+   "claimed_total": 100924109149825,
+   "cover_panels": 25,
+   "bad_cover_panels": 0,
+   "modules": [
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N270.Pts",
+     "kind": "pts",
+     "bytes": 1361,
+     "sha256": "23184577edf78cfe95122c576a5d2e380712786a4ef0739aaa243c3134f29893"
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N270.C0",
+     "kind": "chunks",
+     "bytes": 86155,
+     "sha256": "6edea38a6684683708b43a68876cd959273397b18ab48937d2c64dcb785f41bc",
+     "chunks": [
+      {
+       "chunk": 0,
+       "box": [
+        0,
+        4,
+        0,
+        1
+       ],
+       "panels": 126,
+       "ints": 1268,
+       "claimed": 16341947747232,
+       "value": 0,
+       "B": 0,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 1,
+       "pred_mb": 1323
+      },
+      {
+       "chunk": 1,
+       "box": [
+        4,
+        16,
+        0,
+        1
+       ],
+       "panels": 97,
+       "ints": 1743,
+       "claimed": 19169155205984,
+       "value": 5,
+       "B": 0,
+       "tri": 3,
+       "caps3": 9,
+       "pairs": 82,
+       "pred_mb": 1547
+      },
+      {
+       "chunk": 2,
+       "box": [
+        5,
+        16,
+        0,
+        2
+       ],
+       "panels": 46,
+       "ints": 3741,
+       "claimed": 14069374340829,
+       "value": 27,
+       "B": 0,
+       "tri": 25,
+       "caps3": 76,
+       "pairs": 300,
+       "pred_mb": 2213
+      },
+      {
+       "chunk": 3,
+       "box": [
+        10,
+        32,
+        2,
+        4
+       ],
+       "panels": 35,
+       "ints": 3136,
+       "claimed": 5289464133175,
+       "value": 29,
+       "B": 0,
+       "tri": 5,
+       "caps3": 13,
+       "pairs": 312,
+       "pred_mb": 2384
+      }
+     ],
+     "ints": 9888
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N270.C4",
+     "kind": "chunks",
+     "bytes": 69926,
+     "sha256": "4432414b30b74f7196d60ddd178b0f94294e7a716e12f2b617e1e013a9ee51ed",
+     "chunks": [
+      {
+       "chunk": 4,
+       "box": [
+        22,
+        64,
+        2,
+        4
+       ],
+       "panels": 30,
+       "ints": 2161,
+       "claimed": 2899529719297,
+       "value": 30,
+       "B": 0,
+       "tri": 7,
+       "caps3": 9,
+       "pairs": 203,
+       "pred_mb": 1571
+      },
+      {
+       "chunk": 5,
+       "box": [
+        23,
+        64,
+        2,
+        4
+       ],
+       "panels": 48,
+       "ints": 3211,
+       "claimed": 2901840238799,
+       "value": 48,
+       "B": 18,
+       "tri": 20,
+       "caps3": 22,
+       "pairs": 284,
+       "pred_mb": 2489
+      },
+      {
+       "chunk": 6,
+       "box": [
+        5,
+        16,
+        3,
+        4
+       ],
+       "panels": 41,
+       "ints": 618,
+       "claimed": 2488495842771,
+       "value": 20,
+       "B": 13,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 19,
+       "pred_mb": 722
+      },
+      {
+       "chunk": 7,
+       "box": [
+        12,
+        32,
+        0,
+        4
+       ],
+       "panels": 15,
+       "ints": 1112,
+       "claimed": 1559996129599,
+       "value": 9,
+       "B": 0,
+       "tri": 9,
+       "caps3": 23,
+       "pairs": 87,
+       "pred_mb": 704
+      }
+     ],
+     "ints": 7102
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N270.C8",
+     "kind": "chunks",
+     "bytes": 109402,
+     "sha256": "748261c24a5fff90503ee09bb4abf4c5a4038d94842df5b1c861385d39d2372c",
+     "chunks": [
+      {
+       "chunk": 8,
+       "box": [
+        12,
+        32,
+        1,
+        4
+       ],
+       "panels": 40,
+       "ints": 3525,
+       "claimed": 6881353560147,
+       "value": 40,
+       "B": 0,
+       "tri": 11,
+       "caps3": 17,
+       "pairs": 344,
+       "pred_mb": 2569
+      },
+      {
+       "chunk": 9,
+       "box": [
+        24,
+        64,
+        2,
+        4
+       ],
+       "panels": 57,
+       "ints": 3511,
+       "claimed": 2721265420528,
+       "value": 57,
+       "B": 23,
+       "tri": 17,
+       "caps3": 18,
+       "pairs": 309,
+       "pred_mb": 2798
+      },
+      {
+       "chunk": 10,
+       "box": [
+        50,
+        128,
+        2,
+        4
+       ],
+       "panels": 35,
+       "ints": 1809,
+       "claimed": 1246134031828,
+       "value": 35,
+       "B": 15,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 161,
+       "pred_mb": 1599
+      },
+      {
+       "chunk": 11,
+       "box": [
+        51,
+        128,
+        2,
+        4
+       ],
+       "panels": 39,
+       "ints": 1956,
+       "claimed": 1146057269113,
+       "value": 39,
+       "B": 31,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 172,
+       "pred_mb": 1989
+      }
+     ],
+     "ints": 10801
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N270.C12",
+     "kind": "chunks",
+     "bytes": 56498,
+     "sha256": "0d9f50fa8c6b5c3673143941af1cf37120bc6972b8fbf67e708283d60d5e9893",
+     "chunks": [
+      {
+       "chunk": 12,
+       "box": [
+        12,
+        32,
+        3,
+        4
+       ],
+       "panels": 29,
+       "ints": 392,
+       "claimed": 1119444552678,
+       "value": 26,
+       "B": 23,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 8,
+       "pred_mb": 672
+      },
+      {
+       "chunk": 13,
+       "box": [
+        26,
+        64,
+        0,
+        4
+       ],
+       "panels": 16,
+       "ints": 1214,
+       "claimed": 807137800261,
+       "value": 14,
+       "B": 0,
+       "tri": 9,
+       "caps3": 13,
+       "pairs": 108,
+       "pred_mb": 860
+      },
+      {
+       "chunk": 14,
+       "box": [
+        26,
+        64,
+        1,
+        4
+       ],
+       "panels": 45,
+       "ints": 3137,
+       "claimed": 3492392688687,
+       "value": 45,
+       "B": 11,
+       "tri": 6,
+       "caps3": 6,
+       "pairs": 300,
+       "pred_mb": 2515
+      },
+      {
+       "chunk": 15,
+       "box": [
+        27,
+        64,
+        0,
+        4
+       ],
+       "panels": 18,
+       "ints": 903,
+       "claimed": 781414187298,
+       "value": 17,
+       "B": 0,
+       "tri": 1,
+       "caps3": 1,
+       "pairs": 80,
+       "pred_mb": 701
+      }
+     ],
+     "ints": 5646
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N270.C16",
+     "kind": "chunks",
+     "bytes": 73927,
+     "sha256": "7cb87d458db1e021c2d10ac473bb8a0b96fd3ec7f09efc4da2f0dda2716b264a",
+     "chunks": [
+      {
+       "chunk": 16,
+       "box": [
+        27,
+        64,
+        1,
+        4
+       ],
+       "panels": 62,
+       "ints": 3432,
+       "claimed": 3206144095447,
+       "value": 62,
+       "B": 21,
+       "tri": 4,
+       "caps3": 4,
+       "pairs": 308,
+       "pred_mb": 2814
+      },
+      {
+       "chunk": 17,
+       "box": [
+        13,
+        32,
+        2,
+        4
+       ],
+       "panels": 70,
+       "ints": 2247,
+       "claimed": 3203418768106,
+       "value": 70,
+       "B": 70,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 157,
+       "pred_mb": 2703
+      },
+      {
+       "chunk": 18,
+       "box": [
+        13,
+        32,
+        3,
+        4
+       ],
+       "panels": 34,
+       "ints": 378,
+       "claimed": 652398434022,
+       "value": 19,
+       "B": 16,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 2,
+       "pred_mb": 596
+      },
+      {
+       "chunk": 19,
+       "box": [
+        14,
+        32,
+        0,
+        4
+       ],
+       "panels": 56,
+       "ints": 2177,
+       "claimed": 1188327190517,
+       "value": 55,
+       "B": 30,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 176,
+       "pred_mb": 2053
+      }
+     ],
+     "ints": 8234
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N270.C20",
+     "kind": "chunks",
+     "bytes": 42427,
+     "sha256": "6bafead2cbc4fcc5386640fb6e359e0b3c35d8010efa5f2bec3bd653ad5e8320",
+     "chunks": [
+      {
+       "chunk": 20,
+       "box": [
+        28,
+        64,
+        1,
+        4
+       ],
+       "panels": 51,
+       "ints": 2519,
+       "claimed": 2667042982141,
+       "value": 51,
+       "B": 37,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 220,
+       "pred_mb": 2475
+      },
+      {
+       "chunk": 21,
+       "box": [
+        29,
+        64,
+        1,
+        4
+       ],
+       "panels": 38,
+       "ints": 1310,
+       "claimed": 1997391677302,
+       "value": 38,
+       "B": 38,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 95,
+       "pred_mb": 1573
+      },
+      {
+       "chunk": 22,
+       "box": [
+        15,
+        32,
+        0,
+        2
+       ],
+       "panels": 43,
+       "ints": 691,
+       "claimed": 2854546677828,
+       "value": 41,
+       "B": 41,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 18,
+       "pred_mb": 1113
+      },
+      {
+       "chunk": 23,
+       "box": [
+        7,
+        16,
+        1,
+        2
+       ],
+       "panels": 86,
+       "ints": 1024,
+       "claimed": 1641978517280,
+       "value": 66,
+       "B": 66,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 4,
+       "pred_mb": 1731
+      }
+     ],
+     "ints": 5544
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N270.C24",
+     "kind": "chunks",
+     "bytes": 4608,
+     "sha256": "4f05a853885e56c30ff694aedde7eb32e0dde290489b24c19f0ac18d500403ea",
+     "chunks": [
+      {
+       "chunk": 24,
+       "box": [
+        1,
+        2,
+        0,
+        1
+       ],
+       "panels": 139,
+       "ints": 1513,
+       "claimed": 597857938956,
+       "value": 60,
+       "B": 60,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 0,
+       "pred_mb": 2151
+      }
+     ],
+     "ints": 1513
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N270.Node",
+     "kind": "node",
+     "bytes": 2085,
+     "sha256": "811b272d3fee563028f78af1e3600e80915059e56b8dbbcc3462302f9e3d7c1b",
+     "chunks": 25
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N270.Glue",
+     "kind": "glue",
+     "bytes": 2994,
+     "sha256": "254ff14a9d2ae65ee78bec4ec34abec913d69cf55a93aaf72cdb02edda8d74bb"
+    }
+   ]
+  },
+  {
+   "node": 334,
+   "m": 472,
+   "J": 1200,
+   "target": "4",
+   "G_lo": 537762511539,
+   "panels": 1296,
+   "claimed_total": 137667202954726,
+   "cover_panels": 50,
+   "bad_cover_panels": 0,
+   "modules": [
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N334.Pts",
+     "kind": "pts",
+     "bytes": 1363,
+     "sha256": "7dd6ec6e4644efce9107bed3f488542284851448920e960562d559a697c5453f"
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N334.C0",
+     "kind": "chunks",
+     "bytes": 38516,
+     "sha256": "56fc692e35f8bfd18092ba6cda483588ed3e6ec7962c168bdecb9d04c44024ee",
+     "chunks": [
+      {
+       "chunk": 0,
+       "box": [
+        0,
+        4,
+        0,
+        1
+       ],
+       "panels": 80,
+       "ints": 800,
+       "claimed": 16341947794353,
+       "value": 0,
+       "B": 0,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 0,
+       "pred_mb": 865
+      },
+      {
+       "chunk": 1,
+       "box": [
+        2,
+        8,
+        0,
+        1
+       ],
+       "panels": 125,
+       "ints": 1840,
+       "claimed": 47549986924545,
+       "value": 4,
+       "B": 0,
+       "tri": 4,
+       "caps3": 10,
+       "pairs": 59,
+       "pred_mb": 1662
+      },
+      {
+       "chunk": 2,
+       "box": [
+        6,
+        16,
+        0,
+        4
+       ],
+       "panels": 42,
+       "ints": 492,
+       "claimed": 3286857856853,
+       "value": 0,
+       "B": 0,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 9,
+       "pred_mb": 556
+      },
+      {
+       "chunk": 3,
+       "box": [
+        6,
+        16,
+        2,
+        8
+       ],
+       "panels": 29,
+       "ints": 2407,
+       "claimed": 6169678429020,
+       "value": 18,
+       "B": 0,
+       "tri": 12,
+       "caps3": 30,
+       "pairs": 216,
+       "pred_mb": 1667
+      }
+     ],
+     "ints": 5539
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N334.C4",
+     "kind": "chunks",
+     "bytes": 83324,
+     "sha256": "cee9345d572a331c6c7f1b1784ac429a8e31fb930aa47f274cda51201fd514fd",
+     "chunks": [
+      {
+       "chunk": 4,
+       "box": [
+        6,
+        16,
+        3,
+        8
+       ],
+       "panels": 17,
+       "ints": 2299,
+       "claimed": 8443782749148,
+       "value": 17,
+       "B": 0,
+       "tri": 16,
+       "caps3": 30,
+       "pairs": 218,
+       "pred_mb": 1571
+      },
+      {
+       "chunk": 5,
+       "box": [
+        24,
+        64,
+        2,
+        4
+       ],
+       "panels": 17,
+       "ints": 1817,
+       "claimed": 3422597654241,
+       "value": 17,
+       "B": 0,
+       "tri": 11,
+       "caps3": 16,
+       "pairs": 176,
+       "pred_mb": 1320
+      },
+      {
+       "chunk": 6,
+       "box": [
+        25,
+        64,
+        2,
+        4
+       ],
+       "panels": 29,
+       "ints": 2665,
+       "claimed": 3492218491232,
+       "value": 29,
+       "B": 0,
+       "tri": 16,
+       "caps3": 23,
+       "pairs": 251,
+       "pred_mb": 1861
+      },
+      {
+       "chunk": 7,
+       "box": [
+        12,
+        32,
+        3,
+        4
+       ],
+       "panels": 37,
+       "ints": 1113,
+       "claimed": 1445179926464,
+       "value": 34,
+       "B": 0,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 79,
+       "pred_mb": 764
+      }
+     ],
+     "ints": 7894
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N334.C8",
+     "kind": "chunks",
+     "bytes": 102657,
+     "sha256": "083446234d04e60e1c1f0540cf208882f5123fb1995646f428b89e5f59ef81c2",
+     "chunks": [
+      {
+       "chunk": 8,
+       "box": [
+        13,
+        32,
+        4,
+        8
+       ],
+       "panels": 29,
+       "ints": 2409,
+       "claimed": 4311808393546,
+       "value": 29,
+       "B": 0,
+       "tri": 7,
+       "caps3": 10,
+       "pairs": 231,
+       "pred_mb": 1762
+      },
+      {
+       "chunk": 9,
+       "box": [
+        13,
+        32,
+        5,
+        8
+       ],
+       "panels": 64,
+       "ints": 2837,
+       "claimed": 2555739790711,
+       "value": 64,
+       "B": 11,
+       "tri": 3,
+       "caps3": 4,
+       "pairs": 236,
+       "pred_mb": 2122
+      },
+      {
+       "chunk": 10,
+       "box": [
+        13,
+        32,
+        3,
+        4
+       ],
+       "panels": 92,
+       "ints": 1930,
+       "claimed": 907290459606,
+       "value": 62,
+       "B": 40,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 104,
+       "pred_mb": 2036
+      },
+      {
+       "chunk": 11,
+       "box": [
+        14,
+        32,
+        0,
+        2
+       ],
+       "panels": 61,
+       "ints": 3675,
+       "claimed": 9792666725393,
+       "value": 45,
+       "B": 0,
+       "tri": 9,
+       "caps3": 14,
+       "pairs": 339,
+       "pred_mb": 2714
+      }
+     ],
+     "ints": 10851
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N334.C12",
+     "kind": "chunks",
+     "bytes": 84217,
+     "sha256": "82f62302c060c5419316d6fc660cbda3b0ee0dd43f417c973ee827897f6fe96d",
+     "chunks": [
+      {
+       "chunk": 12,
+       "box": [
+        15,
+        32,
+        0,
+        4
+       ],
+       "panels": 17,
+       "ints": 540,
+       "claimed": 1859158869111,
+       "value": 7,
+       "B": 0,
+       "tri": 3,
+       "caps3": 4,
+       "pairs": 38,
+       "pred_mb": 454
+      },
+      {
+       "chunk": 13,
+       "box": [
+        30,
+        64,
+        1,
+        4
+       ],
+       "panels": 48,
+       "ints": 3069,
+       "claimed": 3884029506542,
+       "value": 48,
+       "B": 15,
+       "tri": 2,
+       "caps3": 3,
+       "pairs": 291,
+       "pred_mb": 2545
+      },
+      {
+       "chunk": 14,
+       "box": [
+        31,
+        64,
+        1,
+        4
+       ],
+       "panels": 47,
+       "ints": 2404,
+       "claimed": 3487128238579,
+       "value": 47,
+       "B": 26,
+       "tri": 4,
+       "caps3": 4,
+       "pairs": 211,
+       "pred_mb": 2180
+      },
+      {
+       "chunk": 15,
+       "box": [
+        56,
+        128,
+        2,
+        4
+       ],
+       "panels": 40,
+       "ints": 2444,
+       "claimed": 1522457503126,
+       "value": 40,
+       "B": 22,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 229,
+       "pred_mb": 2226
+      }
+     ],
+     "ints": 8457
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N334.C16",
+     "kind": "chunks",
+     "bytes": 44016,
+     "sha256": "4e91569122ddc9f719727f559ea525e1354ca3448b981939f232ce129a8b5231",
+     "chunks": [
+      {
+       "chunk": 16,
+       "box": [
+        57,
+        128,
+        2,
+        4
+       ],
+       "panels": 31,
+       "ints": 1720,
+       "claimed": 1346259483728,
+       "value": 31,
+       "B": 22,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 156,
+       "pred_mb": 1684
+      },
+      {
+       "chunk": 17,
+       "box": [
+        29,
+        64,
+        2,
+        4
+       ],
+       "panels": 41,
+       "ints": 1922,
+       "claimed": 2210316028128,
+       "value": 41,
+       "B": 33,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 166,
+       "pred_mb": 1990
+      },
+      {
+       "chunk": 18,
+       "box": [
+        15,
+        32,
+        2,
+        4
+       ],
+       "panels": 52,
+       "ints": 1037,
+       "claimed": 2252347293620,
+       "value": 47,
+       "B": 47,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 43,
+       "pred_mb": 1449
+      },
+      {
+       "chunk": 19,
+       "box": [
+        7,
+        16,
+        3,
+        4
+       ],
+       "panels": 30,
+       "ints": 391,
+       "claimed": 250361706330,
+       "value": 20,
+       "B": 20,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 7,
+       "pred_mb": 660
+      }
+     ],
+     "ints": 5070
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N334.C20",
+     "kind": "chunks",
+     "bytes": 46425,
+     "sha256": "7c51255db2111113c26b14024f786d67aaaf3ebd3d1fcf67ca883a80fffc842d",
+     "chunks": [
+      {
+       "chunk": 20,
+       "box": [
+        16,
+        32,
+        0,
+        4
+       ],
+       "panels": 30,
+       "ints": 999,
+       "claimed": 1767936961195,
+       "value": 24,
+       "B": 0,
+       "tri": 7,
+       "caps3": 7,
+       "pairs": 70,
+       "pred_mb": 679
+      },
+      {
+       "chunk": 21,
+       "box": [
+        16,
+        32,
+        1,
+        4
+       ],
+       "panels": 77,
+       "ints": 2747,
+       "claimed": 5101828942217,
+       "value": 77,
+       "B": 54,
+       "tri": 1,
+       "caps3": 1,
+       "pairs": 210,
+       "pred_mb": 2793
+      },
+      {
+       "chunk": 22,
+       "box": [
+        17,
+        32,
+        0,
+        2
+       ],
+       "panels": 85,
+       "ints": 1795,
+       "claimed": 4032758231048,
+       "value": 82,
+       "B": 65,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 92,
+       "pred_mb": 2212
+      },
+      {
+       "chunk": 23,
+       "box": [
+        8,
+        16,
+        1,
+        2
+       ],
+       "panels": 45,
+       "ints": 520,
+       "claimed": 426981444996,
+       "value": 29,
+       "B": 29,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 0,
+       "pred_mb": 864
+      }
+     ],
+     "ints": 6061
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N334.C24",
+     "kind": "chunks",
+     "bytes": 5608,
+     "sha256": "30b3e6b8d4a1add2a45c7f03a063aeef14d0de061a4790d3829526a388bd5474",
+     "chunks": [
+      {
+       "chunk": 24,
+       "box": [
+        9,
+        16,
+        0,
+        1
+       ],
+       "panels": 82,
+       "ints": 978,
+       "claimed": 1805883601170,
+       "value": 61,
+       "B": 61,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 6,
+       "pred_mb": 1647
+      },
+      {
+       "chunk": 25,
+       "box": [
+        5,
+        8,
+        0,
+        1
+       ],
+       "panels": 17,
+       "ints": 170,
+       "claimed": -17408,
+       "value": 0,
+       "B": 0,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 0,
+       "pred_mb": 248
+      },
+      {
+       "chunk": 26,
+       "box": [
+        3,
+        4,
+        0,
+        1
+       ],
+       "panels": 32,
+       "ints": 320,
+       "claimed": -32768,
+       "value": 0,
+       "B": 0,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 0,
+       "pred_mb": 395
+      }
+     ],
+     "ints": 1468
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N334.Node",
+     "kind": "node",
+     "bytes": 2147,
+     "sha256": "de05986f6bbc7dc449a93a7a0842f72748448f6ce575bdde07c65ac339756a55",
+     "chunks": 27
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N334.Glue",
+     "kind": "glue",
+     "bytes": 3121,
+     "sha256": "1e681ab0eda663f8bc31c2ca40cda556bde473f7d8300fe778b91336f815fe75"
+    }
+   ]
+  },
+  {
+   "node": 398,
+   "m": 536,
+   "J": 1200,
+   "target": "4",
+   "G_lo": 680700219706,
+   "panels": 1296,
+   "claimed_total": 174259256245683,
+   "cover_panels": 54,
+   "bad_cover_panels": 0,
+   "modules": [
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N398.Pts",
+     "kind": "pts",
+     "bytes": 1363,
+     "sha256": "50aea328bc2b84f1c74e1fb4193f6bdff8a647b4f7ba616b36b28c486e3b1d9e"
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N398.C0",
+     "kind": "chunks",
+     "bytes": 55166,
+     "sha256": "7ac3613660983b480892542893bfd3812ae0fdb06e960bd214d7e75c379be203",
+     "chunks": [
+      {
+       "chunk": 0,
+       "box": [
+        0,
+        4,
+        0,
+        1
+       ],
+       "panels": 54,
+       "ints": 540,
+       "claimed": 16341947820987,
+       "value": 0,
+       "B": 0,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 0,
+       "pred_mb": 610
+      },
+      {
+       "chunk": 1,
+       "box": [
+        2,
+        8,
+        0,
+        1
+       ],
+       "panels": 96,
+       "ints": 960,
+       "claimed": 47552336517565,
+       "value": 0,
+       "B": 0,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 0,
+       "pred_mb": 1022
+      },
+      {
+       "chunk": 2,
+       "box": [
+        6,
+        16,
+        0,
+        1
+       ],
+       "panels": 80,
+       "ints": 1941,
+       "claimed": 36168289178578,
+       "value": 11,
+       "B": 0,
+       "tri": 7,
+       "caps3": 18,
+       "pairs": 114,
+       "pred_mb": 1535
+      },
+      {
+       "chunk": 3,
+       "box": [
+        14,
+        32,
+        0,
+        2
+       ],
+       "panels": 55,
+       "ints": 3485,
+       "claimed": 9942228070675,
+       "value": 22,
+       "B": 0,
+       "tri": 17,
+       "caps3": 31,
+       "pairs": 314,
+       "pred_mb": 2584
+      }
+     ],
+     "ints": 6926
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N398.C4",
+     "kind": "chunks",
+     "bytes": 111081,
+     "sha256": "936535d95452b89d6fc87f0c92d7f49e18320ff5fcd192e1cc4b34d62ff2893e",
+     "chunks": [
+      {
+       "chunk": 4,
+       "box": [
+        14,
+        32,
+        4,
+        8
+       ],
+       "panels": 16,
+       "ints": 2235,
+       "claimed": 4666055628033,
+       "value": 16,
+       "B": 0,
+       "tri": 13,
+       "caps3": 28,
+       "pairs": 214,
+       "pred_mb": 1546
+      },
+      {
+       "chunk": 5,
+       "box": [
+        14,
+        32,
+        5,
+        8
+       ],
+       "panels": 38,
+       "ints": 2825,
+       "claimed": 3283227921089,
+       "value": 38,
+       "B": 0,
+       "tri": 13,
+       "caps3": 20,
+       "pairs": 259,
+       "pred_mb": 1953
+      },
+      {
+       "chunk": 6,
+       "box": [
+        14,
+        32,
+        3,
+        4
+       ],
+       "panels": 86,
+       "ints": 2042,
+       "claimed": 1589461672436,
+       "value": 62,
+       "B": 10,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 125,
+       "pred_mb": 1562
+      },
+      {
+       "chunk": 7,
+       "box": [
+        15,
+        32,
+        0,
+        2
+       ],
+       "panels": 63,
+       "ints": 4174,
+       "claimed": 10144183874701,
+       "value": 34,
+       "B": 0,
+       "tri": 19,
+       "caps3": 40,
+       "pairs": 372,
+       "pred_mb": 2958
+      }
+     ],
+     "ints": 11276
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N398.C8",
+     "kind": "chunks",
+     "bytes": 80585,
+     "sha256": "ca14cf12d1d78be0980bc1dfde2bc5a9ad883df918bbd274db4f508794151979",
+     "chunks": [
+      {
+       "chunk": 8,
+       "box": [
+        30,
+        64,
+        2,
+        4
+       ],
+       "panels": 40,
+       "ints": 2466,
+       "claimed": 3835097434194,
+       "value": 40,
+       "B": 0,
+       "tri": 8,
+       "caps3": 14,
+       "pairs": 217,
+       "pred_mb": 1681
+      },
+      {
+       "chunk": 9,
+       "box": [
+        62,
+        128,
+        2,
+        4
+       ],
+       "panels": 33,
+       "ints": 2100,
+       "claimed": 1810939926760,
+       "value": 33,
+       "B": 8,
+       "tri": 3,
+       "caps3": 5,
+       "pairs": 194,
+       "pred_mb": 1679
+      },
+      {
+       "chunk": 10,
+       "box": [
+        63,
+        128,
+        2,
+        4
+       ],
+       "panels": 37,
+       "ints": 2320,
+       "claimed": 1671312520104,
+       "value": 37,
+       "B": 20,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 219,
+       "pred_mb": 2109
+      },
+      {
+       "chunk": 11,
+       "box": [
+        15,
+        32,
+        3,
+        4
+       ],
+       "panels": 50,
+       "ints": 1333,
+       "claimed": 799476914030,
+       "value": 48,
+       "B": 41,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 86,
+       "pred_mb": 1614
+      }
+     ],
+     "ints": 8219
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N398.C12",
+     "kind": "chunks",
+     "bytes": 84128,
+     "sha256": "ea388667a8b1e9fcdfb98f4ccb4bd48be5c61b41f56185491c4956cfb742e8e1",
+     "chunks": [
+      {
+       "chunk": 12,
+       "box": [
+        16,
+        32,
+        0,
+        2
+       ],
+       "panels": 62,
+       "ints": 3425,
+       "claimed": 10064043761475,
+       "value": 44,
+       "B": 1,
+       "tri": 6,
+       "caps3": 8,
+       "pairs": 315,
+       "pred_mb": 2600
+      },
+      {
+       "chunk": 13,
+       "box": [
+        17,
+        32,
+        0,
+        4
+       ],
+       "panels": 20,
+       "ints": 590,
+       "claimed": 1807528993054,
+       "value": 8,
+       "B": 0,
+       "tri": 4,
+       "caps3": 5,
+       "pairs": 39,
+       "pred_mb": 480
+      },
+      {
+       "chunk": 14,
+       "box": [
+        34,
+        64,
+        1,
+        4
+       ],
+       "panels": 43,
+       "ints": 2538,
+       "claimed": 3766032827352,
+       "value": 43,
+       "B": 17,
+       "tri": 2,
+       "caps3": 2,
+       "pairs": 236,
+       "pred_mb": 2183
+      },
+      {
+       "chunk": 15,
+       "box": [
+        35,
+        64,
+        1,
+        4
+       ],
+       "panels": 44,
+       "ints": 2071,
+       "claimed": 3248284337717,
+       "value": 44,
+       "B": 23,
+       "tri": 5,
+       "caps3": 5,
+       "pairs": 175,
+       "pred_mb": 1857
+      }
+     ],
+     "ints": 8624
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N398.C16",
+     "kind": "chunks",
+     "bytes": 47637,
+     "sha256": "5e1c14bdd0fee6aca5340b99f0f63b2ed7bbed8f35b33eceea2a6d67ca230d37",
+     "chunks": [
+      {
+       "chunk": 16,
+       "box": [
+        32,
+        64,
+        2,
+        4
+       ],
+       "panels": 48,
+       "ints": 2661,
+       "claimed": 2807739112872,
+       "value": 48,
+       "B": 30,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 243,
+       "pred_mb": 2497
+      },
+      {
+       "chunk": 17,
+       "box": [
+        33,
+        64,
+        2,
+        4
+       ],
+       "panels": 37,
+       "ints": 1590,
+       "claimed": 2061385384387,
+       "value": 37,
+       "B": 31,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 132,
+       "pred_mb": 1701
+      },
+      {
+       "chunk": 18,
+       "box": [
+        17,
+        32,
+        2,
+        4
+       ],
+       "panels": 51,
+       "ints": 926,
+       "claimed": 1794901051944,
+       "value": 47,
+       "B": 47,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 31,
+       "pred_mb": 1355
+      },
+      {
+       "chunk": 19,
+       "box": [
+        8,
+        16,
+        3,
+        4
+       ],
+       "panels": 23,
+       "ints": 244,
+       "claimed": 161233236657,
+       "value": 11,
+       "B": 11,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 0,
+       "pred_mb": 436
+      }
+     ],
+     "ints": 5421
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N398.C20",
+     "kind": "chunks",
+     "bytes": 38840,
+     "sha256": "d86007a8abfa5e2be216411889080677ee9af7dd419e1091b2b119375aab638e",
+     "chunks": [
+      {
+       "chunk": 20,
+       "box": [
+        18,
+        32,
+        0,
+        2
+       ],
+       "panels": 96,
+       "ints": 3077,
+       "claimed": 6108213488129,
+       "value": 91,
+       "B": 51,
+       "tri": 6,
+       "caps3": 6,
+       "pairs": 220,
+       "pred_mb": 2879
+      },
+      {
+       "chunk": 21,
+       "box": [
+        19,
+        32,
+        0,
+        2
+       ],
+       "panels": 72,
+       "ints": 1387,
+       "claimed": 3200910006286,
+       "value": 69,
+       "B": 54,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 62,
+       "pred_mb": 1757
+      },
+      {
+       "chunk": 22,
+       "box": [
+        9,
+        16,
+        1,
+        2
+       ],
+       "panels": 38,
+       "ints": 428,
+       "claimed": 303926207916,
+       "value": 23,
+       "B": 23,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 0,
+       "pred_mb": 725
+      },
+      {
+       "chunk": 23,
+       "box": [
+        5,
+        8,
+        0,
+        1
+       ],
+       "panels": 82,
+       "ints": 931,
+       "claimed": 1130500391510,
+       "value": 49,
+       "B": 49,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 4,
+       "pred_mb": 1491
+      }
+     ],
+     "ints": 5823
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N398.C24",
+     "kind": "chunks",
+     "bytes": 1827,
+     "sha256": "c9f89e79ae1ec552369a31fc2e5c36d63f5adbbb5411c6e290d1697e6d3101f3",
+     "chunks": [
+      {
+       "chunk": 24,
+       "box": [
+        3,
+        4,
+        0,
+        1
+       ],
+       "panels": 32,
+       "ints": 320,
+       "claimed": -32768,
+       "value": 0,
+       "B": 0,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 0,
+       "pred_mb": 395
+      }
+     ],
+     "ints": 320
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N398.Node",
+     "kind": "node",
+     "bytes": 2078,
+     "sha256": "550530e840555f2a6d55ae29553fbd9c6ef167db8a99395bd3f723f706e907f0",
+     "chunks": 25
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N398.Glue",
+     "kind": "glue",
+     "bytes": 2992,
+     "sha256": "0d3fed88e35dd12d42050c08fc5d9440df23f246de81964ac1eea9993087c9fe"
+    }
+   ]
+  },
+  {
+   "node": 462,
+   "m": 600,
+   "J": 1200,
+   "target": "3",
+   "G_lo": 784636575066,
+   "panels": 1296,
+   "claimed_total": 200866963217670,
+   "cover_panels": 11,
+   "bad_cover_panels": 0,
+   "modules": [
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N462.Pts",
+     "kind": "pts",
+     "bytes": 1361,
+     "sha256": "0da492f4e9077d4a2b875bb63c2cc470c0c98cbb428c838c555991c58fe50870"
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N462.C0",
+     "kind": "chunks",
+     "bytes": 121255,
+     "sha256": "88dbf4716673e4f0aae5160584588e3926f203d24724257e23409c5dc12cc0d9",
+     "chunks": [
+      {
+       "chunk": 0,
+       "box": [
+        0,
+        4,
+        0,
+        1
+       ],
+       "panels": 32,
+       "ints": 2895,
+       "claimed": 15611841333476,
+       "value": 32,
+       "B": 3,
+       "tri": 16,
+       "caps3": 32,
+       "pairs": 264,
+       "pred_mb": 1988
+      },
+      {
+       "chunk": 1,
+       "box": [
+        2,
+        8,
+        0,
+        1
+       ],
+       "panels": 39,
+       "ints": 1738,
+       "claimed": 45427848675610,
+       "value": 39,
+       "B": 9,
+       "tri": 8,
+       "caps3": 16,
+       "pairs": 132,
+       "pred_mb": 1240
+      },
+      {
+       "chunk": 2,
+       "box": [
+        6,
+        16,
+        0,
+        1
+       ],
+       "panels": 73,
+       "ints": 3114,
+       "claimed": 35207231962376,
+       "value": 73,
+       "B": 29,
+       "tri": 15,
+       "caps3": 26,
+       "pairs": 234,
+       "pred_mb": 2399
+      },
+      {
+       "chunk": 3,
+       "box": [
+        7,
+        16,
+        0,
+        2
+       ],
+       "panels": 37,
+       "ints": 4303,
+       "claimed": 20330336942828,
+       "value": 37,
+       "B": 0,
+       "tri": 37,
+       "caps3": 75,
+       "pairs": 379,
+       "pred_mb": 2617
+      }
+     ],
+     "ints": 12050
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N462.C4",
+     "kind": "chunks",
+     "bytes": 97886,
+     "sha256": "f3c0be3fdbdd75fbdc37d159968e03392bf31c95f1f0230432daaaa3de50f74f",
+     "chunks": [
+      {
+       "chunk": 4,
+       "box": [
+        14,
+        32,
+        1,
+        2
+       ],
+       "panels": 61,
+       "ints": 1806,
+       "claimed": 9574739875773,
+       "value": 61,
+       "B": 22,
+       "tri": 1,
+       "caps3": 2,
+       "pairs": 126,
+       "pred_mb": 1550
+      },
+      {
+       "chunk": 5,
+       "box": [
+        15,
+        32,
+        1,
+        2
+       ],
+       "panels": 46,
+       "ints": 3130,
+       "claimed": 9829965678519,
+       "value": 46,
+       "B": 5,
+       "tri": 3,
+       "caps3": 6,
+       "pairs": 302,
+       "pred_mb": 2419
+      },
+      {
+       "chunk": 6,
+       "box": [
+        8,
+        16,
+        0,
+        4
+       ],
+       "panels": 12,
+       "ints": 496,
+       "claimed": 3689414652165,
+       "value": 3,
+       "B": 0,
+       "tri": 3,
+       "caps3": 10,
+       "pairs": 33,
+       "pred_mb": 378
+      },
+      {
+       "chunk": 7,
+       "box": [
+        16,
+        32,
+        1,
+        4
+       ],
+       "panels": 35,
+       "ints": 4302,
+       "claimed": 8362431227663,
+       "value": 29,
+       "B": 0,
+       "tri": 29,
+       "caps3": 88,
+       "pairs": 367,
+       "pred_mb": 2525
+      }
+     ],
+     "ints": 9734
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N462.C8",
+     "kind": "chunks",
+     "bytes": 127414,
+     "sha256": "1e1a9f13ee6f726ff9500296d8aa3168cf911a9985b46084e962712c5a9d692a",
+     "chunks": [
+      {
+       "chunk": 8,
+       "box": [
+        17,
+        32,
+        1,
+        4
+       ],
+       "panels": 32,
+       "ints": 3457,
+       "claimed": 8026624597635,
+       "value": 32,
+       "B": 0,
+       "tri": 24,
+       "caps3": 35,
+       "pairs": 330,
+       "pred_mb": 2388
+      },
+      {
+       "chunk": 9,
+       "box": [
+        32,
+        64,
+        2,
+        4
+       ],
+       "panels": 24,
+       "ints": 2647,
+       "claimed": 4191807757432,
+       "value": 23,
+       "B": 0,
+       "tri": 9,
+       "caps3": 18,
+       "pairs": 263,
+       "pred_mb": 1955
+      },
+      {
+       "chunk": 10,
+       "box": [
+        33,
+        64,
+        2,
+        4
+       ],
+       "panels": 30,
+       "ints": 2466,
+       "claimed": 4075976064913,
+       "value": 30,
+       "B": 0,
+       "tri": 8,
+       "caps3": 7,
+       "pairs": 244,
+       "pred_mb": 1867
+      },
+      {
+       "chunk": 11,
+       "box": [
+        34,
+        64,
+        2,
+        4
+       ],
+       "panels": 50,
+       "ints": 3403,
+       "claimed": 3791175805705,
+       "value": 50,
+       "B": 0,
+       "tri": 18,
+       "caps3": 25,
+       "pairs": 301,
+       "pred_mb": 2267
+      }
+     ],
+     "ints": 11973
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N462.C12",
+     "kind": "chunks",
+     "bytes": 107373,
+     "sha256": "1808aaefcc95520f6ec04d197fdf69f8daaa15534dc0ebbdc4167d1e43899a4d",
+     "chunks": [
+      {
+       "chunk": 12,
+       "box": [
+        35,
+        64,
+        2,
+        4
+       ],
+       "panels": 60,
+       "ints": 3948,
+       "claimed": 3304550214089,
+       "value": 60,
+       "B": 0,
+       "tri": 31,
+       "caps3": 38,
+       "pairs": 334,
+       "pred_mb": 2485
+      },
+      {
+       "chunk": 13,
+       "box": [
+        8,
+        16,
+        3,
+        4
+       ],
+       "panels": 63,
+       "ints": 1994,
+       "claimed": 3335937809950,
+       "value": 43,
+       "B": 11,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 151,
+       "pred_mb": 1672
+      },
+      {
+       "chunk": 14,
+       "box": [
+        18,
+        32,
+        0,
+        4
+       ],
+       "panels": 19,
+       "ints": 1304,
+       "claimed": 1683578809589,
+       "value": 14,
+       "B": 0,
+       "tri": 10,
+       "caps3": 16,
+       "pairs": 112,
+       "pred_mb": 908
+      },
+      {
+       "chunk": 15,
+       "box": [
+        18,
+        32,
+        1,
+        4
+       ],
+       "panels": 53,
+       "ints": 3621,
+       "claimed": 7366250223444,
+       "value": 53,
+       "B": 0,
+       "tri": 10,
+       "caps3": 10,
+       "pairs": 341,
+       "pred_mb": 2607
+      }
+     ],
+     "ints": 10867
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N462.C16",
+     "kind": "chunks",
+     "bytes": 97009,
+     "sha256": "a67bd001b3ec4851059f095048101637d30bb3d048b4ed99812b40e8c12f381a",
+     "chunks": [
+      {
+       "chunk": 16,
+       "box": [
+        36,
+        64,
+        2,
+        4
+       ],
+       "panels": 78,
+       "ints": 4183,
+       "claimed": 2694633383449,
+       "value": 78,
+       "B": 0,
+       "tri": 16,
+       "caps3": 16,
+       "pairs": 360,
+       "pred_mb": 2792
+      },
+      {
+       "chunk": 17,
+       "box": [
+        37,
+        64,
+        2,
+        4
+       ],
+       "panels": 58,
+       "ints": 1788,
+       "claimed": 1878148055676,
+       "value": 58,
+       "B": 0,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 123,
+       "pred_mb": 1113
+      },
+      {
+       "chunk": 18,
+       "box": [
+        18,
+        32,
+        3,
+        4
+       ],
+       "panels": 45,
+       "ints": 2226,
+       "claimed": 692991968959,
+       "value": 29,
+       "B": 20,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 205,
+       "pred_mb": 2144
+      },
+      {
+       "chunk": 19,
+       "box": [
+        19,
+        32,
+        0,
+        4
+       ],
+       "panels": 44,
+       "ints": 2043,
+       "claimed": 1298623832856,
+       "value": 44,
+       "B": 1,
+       "tri": 13,
+       "caps3": 13,
+       "pairs": 163,
+       "pred_mb": 1333
+      }
+     ],
+     "ints": 10240
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N462.C20",
+     "kind": "chunks",
+     "bytes": 90275,
+     "sha256": "c625a2086d36ef556e6aacea839a374e4d663a3138b9c2b9ea64eb57d88867c6",
+     "chunks": [
+      {
+       "chunk": 20,
+       "box": [
+        38,
+        64,
+        1,
+        4
+       ],
+       "panels": 64,
+       "ints": 3354,
+       "claimed": 2941541558324,
+       "value": 64,
+       "B": 0,
+       "tri": 16,
+       "caps3": 16,
+       "pairs": 281,
+       "pred_mb": 2194
+      },
+      {
+       "chunk": 21,
+       "box": [
+        39,
+        64,
+        1,
+        4
+       ],
+       "panels": 51,
+       "ints": 1980,
+       "claimed": 2120287673286,
+       "value": 51,
+       "B": 0,
+       "tri": 2,
+       "caps3": 2,
+       "pairs": 155,
+       "pred_mb": 1313
+      },
+      {
+       "chunk": 22,
+       "box": [
+        19,
+        32,
+        1,
+        2
+       ],
+       "panels": 71,
+       "ints": 3182,
+       "claimed": 1667902670545,
+       "value": 56,
+       "B": 22,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 281,
+       "pred_mb": 2785
+      },
+      {
+       "chunk": 23,
+       "box": [
+        20,
+        32,
+        0,
+        2
+       ],
+       "panels": 72,
+       "ints": 1447,
+       "claimed": 2718051911330,
+       "value": 68,
+       "B": 0,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 68,
+       "pred_mb": 791
+      }
+     ],
+     "ints": 9963
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N462.C24",
+     "kind": "chunks",
+     "bytes": 76039,
+     "sha256": "e8e001583f89631d7bd3ac532e7e2b0a30159cfa35ded635cb7f71ae4075eb4e",
+     "chunks": [
+      {
+       "chunk": 24,
+       "box": [
+        21,
+        32,
+        0,
+        2
+       ],
+       "panels": 49,
+       "ints": 2957,
+       "claimed": 468045853598,
+       "value": 40,
+       "B": 28,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 284,
+       "pred_mb": 2815
+      },
+      {
+       "chunk": 25,
+       "box": [
+        20,
+        32,
+        2,
+        4
+       ],
+       "panels": 26,
+       "ints": 2580,
+       "claimed": 496750263251,
+       "value": 22,
+       "B": 19,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 275,
+       "pred_mb": 2483
+      },
+      {
+       "chunk": 26,
+       "box": [
+        21,
+        32,
+        2,
+        4
+       ],
+       "panels": 17,
+       "ints": 1430,
+       "claimed": 80274471549,
+       "value": 10,
+       "B": 10,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 150,
+       "pred_mb": 1426
+      },
+      {
+       "chunk": 27,
+       "box": [
+        10,
+        16,
+        3,
+        4
+       ],
+       "panels": 2,
+       "ints": 20,
+       "claimed": -2048,
+       "value": 0,
+       "B": 0,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 0,
+       "pred_mb": 101
+      }
+     ],
+     "ints": 6987
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N462.C28",
+     "kind": "chunks",
+     "bytes": 2631,
+     "sha256": "f2a750f58ecec431403077d37e08b43e6b180e842283040783d83ed329eb4d9b",
+     "chunks": [
+      {
+       "chunk": 28,
+       "box": [
+        11,
+        16,
+        0,
+        1
+       ],
+       "panels": 21,
+       "ints": 210,
+       "claimed": -21504,
+       "value": 0,
+       "B": 0,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 0,
+       "pred_mb": 287
+      },
+      {
+       "chunk": 29,
+       "box": [
+        3,
+        4,
+        0,
+        1
+       ],
+       "panels": 32,
+       "ints": 320,
+       "claimed": -32768,
+       "value": 0,
+       "B": 0,
+       "tri": 0,
+       "caps3": 0,
+       "pairs": 0,
+       "pred_mb": 395
+      }
+     ],
+     "ints": 530
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N462.Node",
+     "kind": "node",
+     "bytes": 2264,
+     "sha256": "3fe9734544c93d743ebdf595410760c9beb1335b72c8f12d2d78cfc0cf8df6a0",
+     "chunks": 30
+    },
+    {
+     "module": "Gen5Leaf.R_W_m6_c1_0_5_J1200_s1.N462.Glue",
+     "kind": "glue",
+     "bytes": 3359,
+     "sha256": "a4b0c8c290444de962c8d6ad53c09076001c89804d2b17042f8a6ca3dd32bea4"
+    }
+   ]
+  }
+ ]
+}

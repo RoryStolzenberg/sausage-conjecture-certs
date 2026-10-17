@@ -1,0 +1,77 @@
+{
+ "row": "R_W_m9_c2_2_5_J2400_s1",
+ "cls": "W_m9_c2-2-5",
+ "src": "v2",
+ "module": "Gen5Flr.R_W_m9_c2_2_5_J2400_s1",
+ "emitter_hash": "1b0d21abbaa5e136",
+ "fw_family": "J2400_s1_2s2_2s2",
+ "fw_module": "Gen5Fam.FW.J2400_s1_2s2_2s2",
+ "lens_modules": [
+  "Gen5Lens.F_J2400_11d5_11d5",
+  "Gen5Lens.F_J2400_11d5_2s2",
+  "Gen5Lens.F_J2400_2s2_2s2",
+  "Gen5Lens.F_J2400_51d25_11d5",
+  "Gen5Lens.F_J2400_51d25_2s2",
+  "Gen5Lens.F_J2400_51d25_51d25"
+ ],
+ "reg_module": null,
+ "gen": [
+  {
+   "m": 600,
+   "node": 324,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m9_c2_2_5_J2400_s1.N324",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m9_c2_2_5_J2400_s1.N324.Pts",
+    "Gen5Leaf.R_W_m9_c2_2_5_J2400_s1.N324.Glue"
+   ]
+  },
+  {
+   "m": 728,
+   "node": 452,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m9_c2_2_5_J2400_s1.N452",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m9_c2_2_5_J2400_s1.N452.Pts",
+    "Gen5Leaf.R_W_m9_c2_2_5_J2400_s1.N452.Glue"
+   ]
+  },
+  {
+   "m": 856,
+   "node": 580,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m9_c2_2_5_J2400_s1.N580",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m9_c2_2_5_J2400_s1.N580.Pts",
+    "Gen5Leaf.R_W_m9_c2_2_5_J2400_s1.N580.Glue"
+   ]
+  },
+  {
+   "m": 984,
+   "node": 708,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m9_c2_2_5_J2400_s1.N708",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m9_c2_2_5_J2400_s1.N708.Pts",
+    "Gen5Leaf.R_W_m9_c2_2_5_J2400_s1.N708.Glue"
+   ]
+  },
+  {
+   "m": 1112,
+   "node": 836,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m9_c2_2_5_J2400_s1.N836",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m9_c2_2_5_J2400_s1.N836.Pts",
+    "Gen5Leaf.R_W_m9_c2_2_5_J2400_s1.N836.Glue"
+   ]
+  },
+  {
+   "m": 1200,
+   "node": 924,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m9_c2_2_5_J2400_s1.N924",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m9_c2_2_5_J2400_s1.N924.Pts",
+    "Gen5Leaf.R_W_m9_c2_2_5_J2400_s1.N924.Glue"
+   ]
+  }
+ ],
+ "aux": 352,
+ "sidecar": "lean/cert-gen-census/v2_bulk/sidecars/R_W_m9_c2-2-5_J2400_s1.json",
+ "sidecar_sha256": "dd4469fae2a45febc68e23bf1538b35ae862a829a5fc028601479c82d6b26b24"
+}

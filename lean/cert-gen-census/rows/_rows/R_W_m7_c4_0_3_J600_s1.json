@@ -1,0 +1,35 @@
+{
+ "J": 600,
+ "K": 1,
+ "cells": 139432,
+ "charge": 61481308123,
+ "class": "W_m7_c4-0-3",
+ "data_modules": [
+  "lean/cert-gen-census/rows/Gen5Data/R_W_m7_c4_0_3_J600_s1.lean"
+ ],
+ "emitter_hash": "03d8c92019749eb9",
+ "engine_hash": "c86cbf7e81fa930e",
+ "fam": "CbarJ600_ed00e4dc",
+ "fam_module": "lean/cert-gen-census/rows/Gen5Fam/CbarJ600_ed00e4dc.lean",
+ "fam_sha256_table": "ed00e4dc7a6fb38596294b148b0da38723aba30c05841749d2f93d57e4e2c053",
+ "floor_cert": "lean/cert-gen-census/rows/Gen5Data/R_W_m7_c4_0_3_J600_s1.floor_cert.json",
+ "floor_type": "general",
+ "generator": "chain/gen5_census.py",
+ "grid": "J600_s1",
+ "groups": 1,
+ "ints_PS": 278263,
+ "kernel": "L0=11/5 R=2 a=117,160 mu=3/5,0 tau=1,1",
+ "lean_bytes": 4217283,
+ "margin_T": 0.0027875930803323476,
+ "mp_dps": 40,
+ "n": 232,
+ "name": "R_W_m7_c4_0_3_J600_s1",
+ "sidecar": "chain/gen5_out/rows/R_W_m7_c4-0-3_J600_s1.json",
+ "sidecar_sha256": "93e27a726c9765f9df862a4f811537622505bad380f64b1edaaa6b0c3798d7b4",
+ "source": "gen5",
+ "target": 2123168689420,
+ "thm_modules": [
+  "lean/cert-gen-census/rows/Gen5Thm/R_W_m7_c4_0_3_J600_s1.lean"
+ ],
+ "value": 2128812468338
+}

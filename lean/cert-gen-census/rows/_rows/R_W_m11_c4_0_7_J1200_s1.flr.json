@@ -1,0 +1,19 @@
+{
+ "row": "R_W_m11_c4_0_7_J1200_s1",
+ "cls": "W_m11_c4-0-7",
+ "src": "uni5",
+ "module": "Gen5Flr.R_W_m11_c4_0_7_J1200_s1",
+ "emitter_hash": "1b0d21abbaa5e136",
+ "fw_family": "J1200_s1_2s2_2s2",
+ "fw_module": "Gen5Fam.FW.J1200_s1_2s2_2s2",
+ "lens_modules": [
+  "Gen5Lens.F_J1200_2s2_2s2",
+  "Gen5Lens.F_J1200_51d25_2s2",
+  "Gen5Lens.F_J1200_51d25_51d25"
+ ],
+ "reg_module": null,
+ "gen": [],
+ "aux": 383,
+ "sidecar": "chain/uni5_out/emit/UniRow/R_W_m11_c4-0-7_J1200_s1.json",
+ "sidecar_sha256": "2b16af1bd0b981a33ca2bc96233f2298ae1179e12ed7865ce43e21ece55c4abe"
+}

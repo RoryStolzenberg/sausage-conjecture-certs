@@ -1,0 +1,280 @@
+import SausageLean.Census.FiveNorms
+import Gen5Disp.R_B3a_m6_c1_0_5_J1200_s1
+import Gen5Disp.R_B3a_m6_c1_1_4_J1200_s1
+import Gen5Disp.R_B3a_m6_c1_2_3_J600_s1
+import Gen5Disp.R_B3a_m6_c1_3_2_J2400_s1
+import Gen5Disp.R_B3a_m6_c1_4_1_J600_s1
+import Gen5Disp.R_B3a_m6_c1_5_0_J600_s1
+import Gen5Disp.R_B3a_m6_c2_0_4_J1200_s1
+import Gen5Disp.R_B3a_m6_c2_1_3_J1200_s1
+import Gen5Disp.R_B3a_m6_c2_2_2_J600_s1
+import Gen5Disp.R_B3a_m6_c2_3_1_J1200_s1
+import Gen5Disp.R_B3a_m6_c2_4_0_J600_s1
+import Gen5Disp.R_B3a_m6_c3_0_3_J1200_s1
+import Gen5Disp.R_B3a_m6_c3_1_2_J600_s1
+import Gen5Disp.R_B3a_m6_c3_2_1_J1200_s1
+import Gen5Disp.R_B3a_m6_c3_3_0_J600_s1
+import Gen5Disp.R_B3a_m6_c4_0_2_J600_s1
+import Gen5Disp.R_B3a_m6_c4_1_1_J1200_s1
+import Gen5Disp.R_B3a_m6_c4_2_0_J600_s1
+import Gen5Disp.R_B3a_m6_c5_0_1_J1200_s1
+import Gen5Disp.R_B3a_m6_c5_1_0_J600_s1
+import Gen5Disp.R_B3a_m6_c6_0_0_J600_s1
+import Gen5Disp.R_B3a_m7_c1_0_6_J1200_s1
+import Gen5Disp.R_B3a_m7_c1_1_5_J1200_s1
+import Gen5Disp.R_B3a_m7_c1_2_4_J2400_s1
+import Gen5Disp.R_B3a_m7_c1_3_3_J1200_s1
+import Gen5Disp.R_B3a_m7_c1_4_2_J600_s1
+import Gen5Disp.R_B3a_m7_c1_5_1_J600_s1
+import Gen5Disp.R_B3a_m7_c1_6_0_J600_s1
+import Gen5Disp.R_B3a_m7_c2_0_5_J1200_s1
+import Gen5Disp.R_B3a_m7_c2_1_4_J1200_s1
+import Gen5Disp.R_B3a_m7_c2_2_3_J2400_s1
+import Gen5Disp.R_B3a_m7_c2_3_2_J600_s1
+import Gen5Disp.R_B3a_m7_c2_4_1_J600_s1
+import Gen5Disp.R_B3a_m7_c2_5_0_J600_s1
+import Gen5Disp.R_B3a_m7_c3_0_4_J1200_s1
+import Gen5Disp.R_B3a_m7_c3_1_3_J2400_s1
+import Gen5Disp.R_B3a_m7_c3_2_2_J1200_s1
+import Gen5Disp.R_B3a_m7_c3_3_1_J600_s1
+import Gen5Disp.R_B3a_m7_c3_4_0_J600_s1
+import Gen5Disp.R_B3a_m7_c4_0_3_J4800_s2
+import Gen5Disp.R_B3a_m7_c4_1_2_J1200_s1
+import Gen5Disp.R_B3a_m7_c4_2_1_J600_s1
+import Gen5Disp.R_B3a_m7_c4_3_0_J600_s1
+import Gen5Disp.R_B3a_m7_c5_0_2_J1200_s1
+import Gen5Disp.R_B3a_m7_c5_1_1_J600_s1
+import Gen5Disp.R_B3a_m7_c5_2_0_J600_s1
+import Gen5Disp.R_B3a_m7_c6_0_1_J600_s1
+import Gen5Disp.R_B3a_m7_c6_1_0_J600_s1
+import Gen5Disp.R_B3a_m7_c7_0_0_J600_s1
+import Gen5Disp.R_B3a_m8_c1_0_7_J600_s1
+import Gen5Disp.R_B3a_m8_c1_1_6_J1200_s1
+import Gen5Disp.R_B3a_m8_c1_2_5_J1200_s1
+import Gen5Disp.R_B3a_m8_c1_3_4_J600_s1
+import Gen5Disp.R_B3a_m8_c1_4_3_J600_s1
+import Gen5Disp.R_B3a_m8_c1_5_2_J600_s1
+import Gen5Disp.R_B3a_m8_c1_6_1_J600_s1
+import Gen5Disp.R_B3a_m8_c1_7_0_J600_s1
+import Gen5Disp.R_B3a_m8_c2_0_6_J1200_s1
+import Gen5Disp.R_B3a_m8_c2_1_5_J2400_s1
+import Gen5Disp.R_B3a_m8_c2_2_4_J1200_s1
+import Gen5Disp.R_B3a_m8_c2_3_3_J600_s1
+import Gen5Disp.R_B3a_m8_c2_4_2_J600_s1
+import Gen5Disp.R_B3a_m8_c2_5_1_J600_s1
+import Gen5Disp.R_B3a_m8_c2_6_0_J600_s1
+import Gen5Disp.R_B3a_m8_c3_0_5_J2400_s1
+import Gen5Disp.R_B3a_m8_c3_1_4_J1200_s1
+import Gen5Disp.R_B3a_m8_c3_2_3_J600_s1
+import Gen5Disp.R_B3a_m8_c3_3_2_J600_s1
+import Gen5Disp.R_B3a_m8_c3_4_1_J600_s1
+import Gen5Disp.R_B3a_m8_c3_5_0_J600_s1
+import Gen5Disp.R_B3a_m8_c4_0_4_J1200_s1
+import Gen5Disp.R_B3a_m8_c4_1_3_J1200_s1
+import Gen5Disp.R_B3a_m8_c4_2_2_J600_s1
+import Gen5Disp.R_B3a_m8_c4_3_1_J600_s1
+import Gen5Disp.R_B3a_m8_c4_4_0_J600_s1
+import Gen5Disp.R_B3a_m8_c5_0_3_J1200_s1
+import Gen5Disp.R_B3a_m8_c5_1_2_J600_s1
+import Gen5Disp.R_B3a_m8_c5_2_1_J600_s1
+import Gen5Disp.R_B3a_m8_c5_3_0_J600_s1
+import Gen5Disp.R_B3a_m8_c6_0_2_J600_s1
+import Gen5Disp.R_B3a_m8_c6_1_1_J600_s1
+import Gen5Disp.R_B3a_m8_c6_2_0_J600_s1
+import Gen5Disp.R_B3a_m8_c7_0_1_J600_s1
+import Gen5Disp.R_B3a_m8_c7_1_0_J600_s1
+import Gen5Disp.R_B3a_m8_c8_0_0_J600_s1
+import Gen5Disp.R_B3a_m9_c1_0_8_J600_s1
+import Gen5Disp.R_B3a_m9_c1_1_7_J600_s1
+import Gen5Disp.R_B3a_m9_c1_2_6_J600_s1
+import Gen5Disp.R_B3a_m9_c1_3_5_J600_s1
+import Gen5Disp.R_B3a_m9_c1_4_4_J600_s1
+import Gen5Disp.R_B3a_m9_c1_5_3_J600_s1
+import Gen5Disp.R_B3a_m9_c1_6_2_J600_s1
+import Gen5Disp.R_B3a_m9_c1_7_1_J600_s1
+import Gen5Disp.R_B3a_m9_c1_8_0_J600_s1
+import Gen5Disp.R_B3a_m9_c2_0_7_J600_s1
+import Gen5Disp.R_B3a_m9_c2_1_6_J1200_s1
+import Gen5Disp.R_B3a_m9_c2_2_5_J600_s1
+import Gen5Disp.R_B3a_m9_c2_3_4_J600_s1
+import Gen5Disp.R_B3a_m9_c2_4_3_J600_s1
+import Gen5Disp.R_B3a_m9_c2_5_2_J600_s1
+import Gen5Disp.R_B3a_m9_c2_6_1_J600_s1
+import Gen5Disp.R_B3a_m9_c2_7_0_J600_s1
+import Gen5Disp.R_B3a_m9_c3_0_6_J1200_s1
+import Gen5Disp.R_B3a_m9_c3_1_5_J1200_s1
+import Gen5Disp.R_B3a_m9_c3_2_4_J600_s1
+import Gen5Disp.R_B3a_m9_c3_3_3_J600_s1
+import Gen5Disp.R_B3a_m9_c3_4_2_J600_s1
+import Gen5Disp.R_B3a_m9_c3_5_1_J600_s1
+import Gen5Disp.R_B3a_m9_c3_6_0_J600_s1
+import Gen5Disp.R_B3a_m9_c4_0_5_J1200_s1
+import Gen5Disp.R_B3a_m9_c4_1_4_J600_s1
+import Gen5Disp.R_B3a_m9_c4_2_3_J600_s1
+import Gen5Disp.R_B3a_m9_c4_3_2_J600_s1
+import Gen5Disp.R_B3a_m9_c4_4_1_J600_s1
+import Gen5Disp.R_B3a_m9_c4_5_0_J600_s1
+import Gen5Disp.R_B3a_m9_c5_0_4_J600_s1
+import Gen5Disp.R_B3a_m9_c5_1_3_J600_s1
+import Gen5Disp.R_B3a_m9_c5_2_2_J600_s1
+import Gen5Disp.R_B3a_m9_c5_3_1_J600_s1
+import Gen5Disp.R_B3a_m9_c5_4_0_J600_s1
+import Gen5Disp.R_B3a_m9_c6_0_3_J600_s1
+import Gen5Disp.R_B3a_m9_c6_1_2_J600_s1
+import Gen5Disp.R_B3a_m9_c6_2_1_J600_s1
+import Gen5Disp.R_B3a_m9_c6_3_0_J600_s1
+import Gen5Disp.R_B3a_m9_c7_0_2_J600_s1
+import Gen5Disp.R_B3a_m9_c7_1_1_J600_s1
+import Gen5Disp.R_B3a_m9_c7_2_0_J600_s1
+import Gen5Disp.R_B3a_m9_c8_0_1_J600_s1
+import Gen5Disp.R_B3a_m9_c8_1_0_J600_s1
+import Gen5Disp.R_B3a_m9_c9_0_0_J600_s1
+
+/-! Generated by cert-gen-census/censem_disp_emit.py (CONTENT-HASH 43396e6cf6782263): the 130 census row bounds of block B3a (lem:five-norms, rem:class-count), in the order of classTriples. Do not edit. -/
+
+set_option maxRecDepth 100000
+
+namespace Sausage.Census.Gen5Disp
+
+open Sausage.Census
+
+/-- The census classes of block B3a, in the order of classTriples. -/
+def classesB3a : List (ℕ × ℕ × ℕ × ℕ × ℕ) :=
+  [(1, 6, 1, 0, 5), (1, 6, 1, 1, 4), (1, 6, 1, 2, 3), (1, 6, 1, 3, 2), (1, 6, 1, 4, 1), (1, 6, 1, 5, 0), (1, 6, 2, 0, 4), (1, 6, 2, 1, 3), (1, 6, 2, 2, 2), (1, 6, 2, 3, 1), (1, 6, 2, 4, 0), (1, 6, 3, 0, 3), (1, 6, 3, 1, 2), (1, 6, 3, 2, 1), (1, 6, 3, 3, 0), (1, 6, 4, 0, 2), (1, 6, 4, 1, 1), (1, 6, 4, 2, 0), (1, 6, 5, 0, 1), (1, 6, 5, 1, 0), (1, 6, 6, 0, 0), (1, 7, 1, 0, 6), (1, 7, 1, 1, 5), (1, 7, 1, 2, 4), (1, 7, 1, 3, 3), (1, 7, 1, 4, 2), (1, 7, 1, 5, 1), (1, 7, 1, 6, 0), (1, 7, 2, 0, 5), (1, 7, 2, 1, 4), (1, 7, 2, 2, 3), (1, 7, 2, 3, 2), (1, 7, 2, 4, 1), (1, 7, 2, 5, 0), (1, 7, 3, 0, 4), (1, 7, 3, 1, 3), (1, 7, 3, 2, 2), (1, 7, 3, 3, 1), (1, 7, 3, 4, 0), (1, 7, 4, 0, 3), (1, 7, 4, 1, 2), (1, 7, 4, 2, 1), (1, 7, 4, 3, 0), (1, 7, 5, 0, 2), (1, 7, 5, 1, 1), (1, 7, 5, 2, 0), (1, 7, 6, 0, 1), (1, 7, 6, 1, 0), (1, 7, 7, 0, 0), (1, 8, 1, 0, 7), (1, 8, 1, 1, 6), (1, 8, 1, 2, 5), (1, 8, 1, 3, 4), (1, 8, 1, 4, 3), (1, 8, 1, 5, 2), (1, 8, 1, 6, 1), (1, 8, 1, 7, 0), (1, 8, 2, 0, 6), (1, 8, 2, 1, 5), (1, 8, 2, 2, 4), (1, 8, 2, 3, 3), (1, 8, 2, 4, 2), (1, 8, 2, 5, 1), (1, 8, 2, 6, 0), (1, 8, 3, 0, 5), (1, 8, 3, 1, 4), (1, 8, 3, 2, 3), (1, 8, 3, 3, 2), (1, 8, 3, 4, 1), (1, 8, 3, 5, 0), (1, 8, 4, 0, 4), (1, 8, 4, 1, 3), (1, 8, 4, 2, 2), (1, 8, 4, 3, 1), (1, 8, 4, 4, 0), (1, 8, 5, 0, 3), (1, 8, 5, 1, 2), (1, 8, 5, 2, 1), (1, 8, 5, 3, 0), (1, 8, 6, 0, 2), (1, 8, 6, 1, 1), (1, 8, 6, 2, 0), (1, 8, 7, 0, 1), (1, 8, 7, 1, 0), (1, 8, 8, 0, 0), (1, 9, 1, 0, 8), (1, 9, 1, 1, 7), (1, 9, 1, 2, 6), (1, 9, 1, 3, 5), (1, 9, 1, 4, 4), (1, 9, 1, 5, 3), (1, 9, 1, 6, 2), (1, 9, 1, 7, 1), (1, 9, 1, 8, 0), (1, 9, 2, 0, 7), (1, 9, 2, 1, 6), (1, 9, 2, 2, 5), (1, 9, 2, 3, 4), (1, 9, 2, 4, 3), (1, 9, 2, 5, 2), (1, 9, 2, 6, 1), (1, 9, 2, 7, 0), (1, 9, 3, 0, 6), (1, 9, 3, 1, 5), (1, 9, 3, 2, 4), (1, 9, 3, 3, 3), (1, 9, 3, 4, 2), (1, 9, 3, 5, 1), (1, 9, 3, 6, 0), (1, 9, 4, 0, 5), (1, 9, 4, 1, 4), (1, 9, 4, 2, 3), (1, 9, 4, 3, 2), (1, 9, 4, 4, 1), (1, 9, 4, 5, 0), (1, 9, 5, 0, 4), (1, 9, 5, 1, 3), (1, 9, 5, 2, 2), (1, 9, 5, 3, 1), (1, 9, 5, 4, 0), (1, 9, 6, 0, 3), (1, 9, 6, 1, 2), (1, 9, 6, 2, 1), (1, 9, 6, 3, 0), (1, 9, 7, 0, 2), (1, 9, 7, 1, 1), (1, 9, 7, 2, 0), (1, 9, 8, 0, 1), (1, 9, 8, 1, 0), (1, 9, 9, 0, 0)]
+
+/-- The row bounds of block B3a. -/
+theorem rowsB3a : ∀ e ∈ classesB3a,
+    RowBoundFor (blockOf e.1) ![e.2.2.1, e.2.2.2.1, e.2.2.2.2] :=
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m6_c1_0_5_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m6_c1_1_4_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m6_c1_2_3_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m6_c1_3_2_J2400_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m6_c1_4_1_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m6_c1_5_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m6_c2_0_4_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m6_c2_1_3_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m6_c2_2_2_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m6_c2_3_1_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m6_c2_4_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m6_c3_0_3_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m6_c3_1_2_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m6_c3_2_1_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m6_c3_3_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m6_c4_0_2_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m6_c4_1_1_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m6_c4_2_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m6_c5_0_1_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m6_c5_1_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m6_c6_0_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c1_0_6_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c1_1_5_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c1_2_4_J2400_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c1_3_3_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c1_4_2_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c1_5_1_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c1_6_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c2_0_5_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c2_1_4_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c2_2_3_J2400_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c2_3_2_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c2_4_1_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c2_5_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c3_0_4_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c3_1_3_J2400_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c3_2_2_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c3_3_1_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c3_4_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c4_0_3_J4800_s2.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c4_1_2_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c4_2_1_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c4_3_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c5_0_2_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c5_1_1_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c5_2_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c6_0_1_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c6_1_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m7_c7_0_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c1_0_7_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c1_1_6_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c1_2_5_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c1_3_4_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c1_4_3_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c1_5_2_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c1_6_1_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c1_7_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c2_0_6_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c2_1_5_J2400_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c2_2_4_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c2_3_3_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c2_4_2_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c2_5_1_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c2_6_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c3_0_5_J2400_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c3_1_4_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c3_2_3_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c3_3_2_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c3_4_1_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c3_5_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c4_0_4_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c4_1_3_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c4_2_2_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c4_3_1_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c4_4_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c5_0_3_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c5_1_2_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c5_2_1_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c5_3_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c6_0_2_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c6_1_1_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c6_2_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c7_0_1_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c7_1_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m8_c8_0_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c1_0_8_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c1_1_7_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c1_2_6_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c1_3_5_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c1_4_4_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c1_5_3_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c1_6_2_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c1_7_1_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c1_8_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c2_0_7_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c2_1_6_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c2_2_5_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c2_3_4_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c2_4_3_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c2_5_2_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c2_6_1_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c2_7_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c3_0_6_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c3_1_5_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c3_2_4_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c3_3_3_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c3_4_2_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c3_5_1_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c3_6_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c4_0_5_J1200_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c4_1_4_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c4_2_3_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c4_3_2_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c4_4_1_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c4_5_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c5_0_4_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c5_1_3_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c5_2_2_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c5_3_1_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c5_4_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c6_0_3_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c6_1_2_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c6_2_1_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c6_3_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c7_0_2_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c7_1_1_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c7_2_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c8_0_1_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c8_1_0_J600_s1.rowBound,
+  List.forall_mem_cons.2 ⟨Sausage.Census.Gen5Disp.R_B3a_m9_c9_0_0_J600_s1.rowBound,
+  List.forall_mem_nil _⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+
+end Sausage.Census.Gen5Disp

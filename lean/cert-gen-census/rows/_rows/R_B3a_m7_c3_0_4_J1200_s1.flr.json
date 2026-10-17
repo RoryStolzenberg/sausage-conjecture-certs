@@ -1,0 +1,74 @@
+{
+ "row": "R_B3a_m7_c3_0_4_J1200_s1",
+ "cls": "B3a_m7_c3-0-4",
+ "src": "v2",
+ "module": "Gen5Flr.R_B3a_m7_c3_0_4_J1200_s1",
+ "emitter_hash": "1b0d21abbaa5e136",
+ "fw_family": "J1200_s1_2s2_2s2",
+ "fw_module": "Gen5Fam.FW.J1200_s1_2s2_2s2",
+ "lens_modules": [
+  "Gen5Lens.F_J1200_21d10_21d10",
+  "Gen5Lens.F_J1200_21d10_2s2",
+  "Gen5Lens.F_J1200_2s2_2s2"
+ ],
+ "reg_module": null,
+ "gen": [
+  {
+   "m": 289,
+   "node": 151,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_B3a_m7_c3_0_4_J1200_s1.N151",
+   "leaf_modules": [
+    "Gen5Leaf.R_B3a_m7_c3_0_4_J1200_s1.N151.Pts",
+    "Gen5Leaf.R_B3a_m7_c3_0_4_J1200_s1.N151.Glue"
+   ]
+  },
+  {
+   "m": 353,
+   "node": 215,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_B3a_m7_c3_0_4_J1200_s1.N215",
+   "leaf_modules": [
+    "Gen5Leaf.R_B3a_m7_c3_0_4_J1200_s1.N215.Pts",
+    "Gen5Leaf.R_B3a_m7_c3_0_4_J1200_s1.N215.Glue"
+   ]
+  },
+  {
+   "m": 417,
+   "node": 279,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_B3a_m7_c3_0_4_J1200_s1.N279",
+   "leaf_modules": [
+    "Gen5Leaf.R_B3a_m7_c3_0_4_J1200_s1.N279.Pts",
+    "Gen5Leaf.R_B3a_m7_c3_0_4_J1200_s1.N279.Glue"
+   ]
+  },
+  {
+   "m": 481,
+   "node": 343,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_B3a_m7_c3_0_4_J1200_s1.N343",
+   "leaf_modules": [
+    "Gen5Leaf.R_B3a_m7_c3_0_4_J1200_s1.N343.Pts",
+    "Gen5Leaf.R_B3a_m7_c3_0_4_J1200_s1.N343.Glue"
+   ]
+  },
+  {
+   "m": 545,
+   "node": 407,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_B3a_m7_c3_0_4_J1200_s1.N407",
+   "leaf_modules": [
+    "Gen5Leaf.R_B3a_m7_c3_0_4_J1200_s1.N407.Pts",
+    "Gen5Leaf.R_B3a_m7_c3_0_4_J1200_s1.N407.Glue"
+   ]
+  },
+  {
+   "m": 600,
+   "node": 462,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_B3a_m7_c3_0_4_J1200_s1.N462",
+   "leaf_modules": [
+    "Gen5Leaf.R_B3a_m7_c3_0_4_J1200_s1.N462.Pts",
+    "Gen5Leaf.R_B3a_m7_c3_0_4_J1200_s1.N462.Glue"
+   ]
+  }
+ ],
+ "aux": 196,
+ "sidecar": "lean/cert-gen-census/v2_bulk/sidecars/R_B3a_m7_c3-0-4_J1200_s1.json",
+ "sidecar_sha256": "91fe80156d326090ff45d095aed60ede46355babbfccf1f1a3e071f820305768"
+}

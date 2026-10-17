@@ -1,0 +1,35 @@
+{
+ "J": 600,
+ "K": 1,
+ "cells": 139432,
+ "charge": 23427944193,
+ "class": "W_m9_c1-5-3",
+ "data_modules": [
+  "lean/cert-gen-census/rows/Gen5Data/R_W_m9_c1_5_3_J600_s1.lean"
+ ],
+ "emitter_hash": "03d8c92019749eb9",
+ "engine_hash": "c618b69a0b3134ca",
+ "fam": "CbarJ600_57667a16",
+ "fam_module": "lean/cert-gen-census/rows/Gen5Fam/CbarJ600_57667a16.lean",
+ "fam_sha256_table": "57667a16d4ded1fd65fa8d8ecea8d9c2bb391d264653b3075c499243bfaf6c53",
+ "floor_cert": null,
+ "floor_type": "A=empty",
+ "generator": "chain/uni5_engine.py",
+ "grid": "J600_s1",
+ "groups": 1,
+ "ints_PS": 278263,
+ "kernel": "L0=51/25 R=1 a=152 mu=3152519739159347/9007199254740992 tau=1",
+ "lean_bytes": 4197336,
+ "margin_T": 0.00030122036550892515,
+ "mp_dps": 30,
+ "n": 232,
+ "name": "R_W_m9_c1_5_3_J600_s1",
+ "sidecar": "chain/uni5_out/emit/UniRow/R_W_m9_c1-5-3_J600_s1.json",
+ "sidecar_sha256": "462c53559d9609cbcc70bcef8a7ff75d6f02a46240a962629f2cc37b22e9ef76",
+ "source": "uni5",
+ "target": 2085115325490,
+ "thm_modules": [
+  "lean/cert-gen-census/rows/Gen5Thm/R_W_m9_c1_5_3_J600_s1.lean"
+ ],
+ "value": 2085633237450
+}

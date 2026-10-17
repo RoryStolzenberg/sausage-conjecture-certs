@@ -1,0 +1,74 @@
+{
+ "row": "R_W_m9_c4_0_5_J1200_s1",
+ "cls": "W_m9_c4-0-5",
+ "src": "v2",
+ "module": "Gen5Flr.R_W_m9_c4_0_5_J1200_s1",
+ "emitter_hash": "1b0d21abbaa5e136",
+ "fw_family": "J1200_s1_2s2_2s2",
+ "fw_module": "Gen5Fam.FW.J1200_s1_2s2_2s2",
+ "lens_modules": [
+  "Gen5Lens.F_J1200_2s2_2s2",
+  "Gen5Lens.F_J1200_51d25_2s2",
+  "Gen5Lens.F_J1200_51d25_51d25"
+ ],
+ "reg_module": null,
+ "gen": [
+  {
+   "m": 296,
+   "node": 158,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m9_c4_0_5_J1200_s1.N158",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m9_c4_0_5_J1200_s1.N158.Pts",
+    "Gen5Leaf.R_W_m9_c4_0_5_J1200_s1.N158.Glue"
+   ]
+  },
+  {
+   "m": 360,
+   "node": 222,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m9_c4_0_5_J1200_s1.N222",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m9_c4_0_5_J1200_s1.N222.Pts",
+    "Gen5Leaf.R_W_m9_c4_0_5_J1200_s1.N222.Glue"
+   ]
+  },
+  {
+   "m": 424,
+   "node": 286,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m9_c4_0_5_J1200_s1.N286",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m9_c4_0_5_J1200_s1.N286.Pts",
+    "Gen5Leaf.R_W_m9_c4_0_5_J1200_s1.N286.Glue"
+   ]
+  },
+  {
+   "m": 488,
+   "node": 350,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m9_c4_0_5_J1200_s1.N350",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m9_c4_0_5_J1200_s1.N350.Pts",
+    "Gen5Leaf.R_W_m9_c4_0_5_J1200_s1.N350.Glue"
+   ]
+  },
+  {
+   "m": 552,
+   "node": 414,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m9_c4_0_5_J1200_s1.N414",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m9_c4_0_5_J1200_s1.N414.Pts",
+    "Gen5Leaf.R_W_m9_c4_0_5_J1200_s1.N414.Glue"
+   ]
+  },
+  {
+   "m": 600,
+   "node": 462,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m9_c4_0_5_J1200_s1.N462",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m9_c4_0_5_J1200_s1.N462.Pts",
+    "Gen5Leaf.R_W_m9_c4_0_5_J1200_s1.N462.Glue"
+   ]
+  }
+ ],
+ "aux": 188,
+ "sidecar": "lean/cert-gen-census/v2_bulk/sidecars/R_W_m9_c4-0-5_J1200_s1.json",
+ "sidecar_sha256": "96c4065010c214f01c7ff7832a12f2f48adf92a1fd6e46d01ffaff4f59b85c6c"
+}

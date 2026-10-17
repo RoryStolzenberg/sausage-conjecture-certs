@@ -1,0 +1,229 @@
+{
+ "row": "R_W_m8_c1_2_5_J4800_s2",
+ "cls": "W_m8_c1-2-5",
+ "src": "v2",
+ "module": "Gen5Flr.R_W_m8_c1_2_5_J4800_s2",
+ "emitter_hash": "1b0d21abbaa5e136",
+ "fw_family": "J4800_s2_2s2_2s2",
+ "fw_module": "Gen5Fam.FW.J4800_s2_2s2_2s2",
+ "lens_modules": [
+  "Gen5Lens.F_J4800_11d5_11d5",
+  "Gen5Lens.F_J4800_11d5_2s2",
+  "Gen5Lens.F_J4800_2s2_2s2",
+  "Gen5Lens.F_J4800_51d25_11d5",
+  "Gen5Lens.F_J4800_51d25_2s2"
+ ],
+ "reg_module": null,
+ "gen": [
+  {
+   "m": 966,
+   "node": 207,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N207",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N207.Pts",
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N207.Glue"
+   ]
+  },
+  {
+   "m": 1030,
+   "node": 239,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N239",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N239.Pts",
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N239.Glue"
+   ]
+  },
+  {
+   "m": 1094,
+   "node": 271,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N271",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N271.Pts",
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N271.Glue"
+   ]
+  },
+  {
+   "m": 1158,
+   "node": 303,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N303",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N303.Pts",
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N303.Glue"
+   ]
+  },
+  {
+   "m": 1222,
+   "node": 335,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N335",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N335.Pts",
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N335.Glue"
+   ]
+  },
+  {
+   "m": 1286,
+   "node": 367,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N367",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N367.Pts",
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N367.Glue"
+   ]
+  },
+  {
+   "m": 1350,
+   "node": 399,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N399",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N399.Pts",
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N399.Glue"
+   ]
+  },
+  {
+   "m": 1414,
+   "node": 431,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N431",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N431.Pts",
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N431.Glue"
+   ]
+  },
+  {
+   "m": 1478,
+   "node": 463,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N463",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N463.Pts",
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N463.Glue"
+   ]
+  },
+  {
+   "m": 1542,
+   "node": 495,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N495",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N495.Pts",
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N495.Glue"
+   ]
+  },
+  {
+   "m": 1606,
+   "node": 527,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N527",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N527.Pts",
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N527.Glue"
+   ]
+  },
+  {
+   "m": 1670,
+   "node": 559,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N559",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N559.Pts",
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N559.Glue"
+   ]
+  },
+  {
+   "m": 1734,
+   "node": 591,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N591",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N591.Pts",
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N591.Glue"
+   ]
+  },
+  {
+   "m": 1798,
+   "node": 623,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N623",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N623.Pts",
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N623.Glue"
+   ]
+  },
+  {
+   "m": 1862,
+   "node": 655,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N655",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N655.Pts",
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N655.Glue"
+   ]
+  },
+  {
+   "m": 1926,
+   "node": 687,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N687",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N687.Pts",
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N687.Glue"
+   ]
+  },
+  {
+   "m": 1990,
+   "node": 719,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N719",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N719.Pts",
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N719.Glue"
+   ]
+  },
+  {
+   "m": 2054,
+   "node": 751,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N751",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N751.Pts",
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N751.Glue"
+   ]
+  },
+  {
+   "m": 2118,
+   "node": 783,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N783",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N783.Pts",
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N783.Glue"
+   ]
+  },
+  {
+   "m": 2182,
+   "node": 815,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N815",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N815.Pts",
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N815.Glue"
+   ]
+  },
+  {
+   "m": 2246,
+   "node": 847,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N847",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N847.Pts",
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N847.Glue"
+   ]
+  },
+  {
+   "m": 2310,
+   "node": 879,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N879",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N879.Pts",
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N879.Glue"
+   ]
+  },
+  {
+   "m": 2374,
+   "node": 911,
+   "leaf_ns": "Sausage.Census.Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N911",
+   "leaf_modules": [
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N911.Pts",
+    "Gen5Leaf.R_W_m8_c1_2_5_J4800_s2.N911.Glue"
+   ]
+  }
+ ],
+ "aux": 223,
+ "sidecar": "lean/cert-gen-census/v2_bulk/sidecars/R_W_m8_c1-2-5_J4800_s2.json",
+ "sidecar_sha256": "e4c920342d59dc9f1d6ef41e98ca27f14aaeb620b858449a6c85e05083ae5a9e"
+}

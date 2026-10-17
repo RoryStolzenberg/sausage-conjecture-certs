@@ -1,0 +1,48 @@
+# gen5h2_emit_reg START emitter 9a79f56f351bdfe6 globs ['sidecars/R_*.json'] rows 10 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m6_c1_4_1_J600_s1 J=600 n=227 cells=136427 K=1 groups=1 modules=2 bytes=4134066 rebuild_cpu_s=0.5 write_cpu_s=0.3 maxrss_MB=58
+EMIT R_W_m6_c2_3_1_J600_s1 J=600 n=227 cells=136427 K=1 groups=1 modules=2 bytes=4134064 rebuild_cpu_s=0.4 write_cpu_s=0.3 maxrss_MB=58
+EMIT R_W_m6_c3_2_1_J600_s1 J=600 n=227 cells=136427 K=1 groups=1 modules=2 bytes=4134064 rebuild_cpu_s=0.4 write_cpu_s=0.1 maxrss_MB=58
+EMIT R_W_m6_c4_1_1_J600_s1 J=600 n=227 cells=136427 K=1 groups=1 modules=2 bytes=4134044 rebuild_cpu_s=0.1 write_cpu_s=0.1 maxrss_MB=58
+EMIT R_W_m6_c5_0_1_J600_s1 J=600 n=227 cells=136427 K=1 groups=1 modules=2 bytes=4134162 rebuild_cpu_s=0.3 write_cpu_s=0.2 maxrss_MB=58
+EMIT R_W_m7_c3_2_2_J600_s1 J=600 n=232 cells=139432 K=1 groups=1 modules=2 bytes=4217595 rebuild_cpu_s=0.4 write_cpu_s=0.2 maxrss_MB=66
+EMIT R_W_m7_c4_1_2_J600_s1 J=600 n=232 cells=139432 K=1 groups=1 modules=2 bytes=4217649 rebuild_cpu_s=0.1 write_cpu_s=0.1 maxrss_MB=66
+EMIT R_W_m7_c5_0_2_J600_s1 J=600 n=232 cells=139432 K=1 groups=1 modules=2 bytes=4217677 rebuild_cpu_s=0.2 write_cpu_s=0.2 maxrss_MB=66
+EMIT R_W_m8_c4_1_3_J600_s1 J=600 n=232 cells=139432 K=1 groups=1 modules=2 bytes=4207082 rebuild_cpu_s=0.2 write_cpu_s=0.1 maxrss_MB=66
+EMIT R_W_m8_c5_0_3_J600_s1 J=600 n=232 cells=139432 K=1 groups=1 modules=2 bytes=4207110 rebuild_cpu_s=0.2 write_cpu_s=0.1 maxrss_MB=66
+# gen5h2_emit_reg END emitted 10 refused 0 skipped 0
+# gen5h2_emit_reg START emitter a674343d1c659392 globs ['sidecars/R_*.json'] rows 10 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m6_c1_4_1_J600_s1 J=600 n=227 cells=136427 K=1 groups=1 modules=2 bytes=4134022 rebuild_cpu_s=0.5 write_cpu_s=0.1 maxrss_MB=56
+EMIT R_W_m6_c2_3_1_J600_s1 J=600 n=227 cells=136427 K=1 groups=1 modules=2 bytes=4134020 rebuild_cpu_s=0.2 write_cpu_s=0.1 maxrss_MB=56
+EMIT R_W_m6_c3_2_1_J600_s1 J=600 n=227 cells=136427 K=1 groups=1 modules=2 bytes=4134020 rebuild_cpu_s=0.2 write_cpu_s=0.1 maxrss_MB=57
+EMIT R_W_m6_c4_1_1_J600_s1 J=600 n=227 cells=136427 K=1 groups=1 modules=2 bytes=4134000 rebuild_cpu_s=0.1 write_cpu_s=0.1 maxrss_MB=57
+EMIT R_W_m6_c5_0_1_J600_s1 J=600 n=227 cells=136427 K=1 groups=1 modules=2 bytes=4134118 rebuild_cpu_s=0.1 write_cpu_s=0.1 maxrss_MB=57
+EMIT R_W_m7_c3_2_2_J600_s1 J=600 n=232 cells=139432 K=1 groups=1 modules=2 bytes=4217551 rebuild_cpu_s=0.1 write_cpu_s=0.1 maxrss_MB=65
+EMIT R_W_m7_c4_1_2_J600_s1 J=600 n=232 cells=139432 K=1 groups=1 modules=2 bytes=4217605 rebuild_cpu_s=0.1 write_cpu_s=0.1 maxrss_MB=65
+EMIT R_W_m7_c5_0_2_J600_s1 J=600 n=232 cells=139432 K=1 groups=1 modules=2 bytes=4217633 rebuild_cpu_s=0.1 write_cpu_s=0.1 maxrss_MB=65
+EMIT R_W_m8_c4_1_3_J600_s1 J=600 n=232 cells=139432 K=1 groups=1 modules=2 bytes=4207038 rebuild_cpu_s=0.1 write_cpu_s=0.1 maxrss_MB=65
+EMIT R_W_m8_c5_0_3_J600_s1 J=600 n=232 cells=139432 K=1 groups=1 modules=2 bytes=4207066 rebuild_cpu_s=0.1 write_cpu_s=0.1 maxrss_MB=65
+# gen5h2_emit_reg END emitted 10 refused 0 skipped 0
+# gen5h2_emit_reg START emitter 34115fe933848297 globs ['sidecars/R_*.json'] rows 10 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m6_c1_4_1_J600_s1 J=600 n=227 cells=136427 K=1 groups=1 modules=2 bytes=4134026 rebuild_cpu_s=0.2 write_cpu_s=0.3 maxrss_MB=56
+EMIT R_W_m6_c2_3_1_J600_s1 J=600 n=227 cells=136427 K=1 groups=1 modules=2 bytes=4134024 rebuild_cpu_s=0.2 write_cpu_s=0.1 maxrss_MB=56
+EMIT R_W_m6_c3_2_1_J600_s1 J=600 n=227 cells=136427 K=1 groups=1 modules=2 bytes=4134024 rebuild_cpu_s=0.1 write_cpu_s=0.2 maxrss_MB=57
+EMIT R_W_m6_c4_1_1_J600_s1 J=600 n=227 cells=136427 K=1 groups=1 modules=2 bytes=4134004 rebuild_cpu_s=0.2 write_cpu_s=0.3 maxrss_MB=57
+EMIT R_W_m6_c5_0_1_J600_s1 J=600 n=227 cells=136427 K=1 groups=1 modules=2 bytes=4134122 rebuild_cpu_s=0.4 write_cpu_s=0.2 maxrss_MB=57
+EMIT R_W_m7_c3_2_2_J600_s1 J=600 n=232 cells=139432 K=1 groups=1 modules=2 bytes=4217555 rebuild_cpu_s=0.3 write_cpu_s=0.3 maxrss_MB=65
+EMIT R_W_m7_c4_1_2_J600_s1 J=600 n=232 cells=139432 K=1 groups=1 modules=2 bytes=4217609 rebuild_cpu_s=0.2 write_cpu_s=0.1 maxrss_MB=65
+EMIT R_W_m7_c5_0_2_J600_s1 J=600 n=232 cells=139432 K=1 groups=1 modules=2 bytes=4217637 rebuild_cpu_s=0.2 write_cpu_s=0.1 maxrss_MB=65
+EMIT R_W_m8_c4_1_3_J600_s1 J=600 n=232 cells=139432 K=1 groups=1 modules=2 bytes=4207042 rebuild_cpu_s=0.1 write_cpu_s=0.1 maxrss_MB=65
+EMIT R_W_m8_c5_0_3_J600_s1 J=600 n=232 cells=139432 K=1 groups=1 modules=2 bytes=4207070 rebuild_cpu_s=0.1 write_cpu_s=0.1 maxrss_MB=65
+# gen5h2_emit_reg END emitted 10 refused 0 skipped 0
+# gen5h2_emit_reg START emitter 34115fe933848297 globs ['sidecars/R_*.json'] rows 10 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m6_c1_4_1_J600_s1 J=600 n=227 cells=136427 K=1 groups=1 modules=2 bytes=4134026 rebuild_cpu_s=0.2 write_cpu_s=0.1 maxrss_MB=57
+EMIT R_W_m6_c2_3_1_J600_s1 J=600 n=227 cells=136427 K=1 groups=1 modules=2 bytes=4134024 rebuild_cpu_s=0.1 write_cpu_s=0.1 maxrss_MB=57
+EMIT R_W_m6_c3_2_1_J600_s1 J=600 n=227 cells=136427 K=1 groups=1 modules=2 bytes=4134024 rebuild_cpu_s=0.3 write_cpu_s=0.1 maxrss_MB=58
+EMIT R_W_m6_c4_1_1_J600_s1 J=600 n=227 cells=136427 K=1 groups=1 modules=2 bytes=4134004 rebuild_cpu_s=0.1 write_cpu_s=0.0 maxrss_MB=58
+EMIT R_W_m6_c5_0_1_J600_s1 J=600 n=227 cells=136427 K=1 groups=1 modules=2 bytes=4134122 rebuild_cpu_s=0.2 write_cpu_s=0.1 maxrss_MB=58
+EMIT R_W_m7_c3_2_2_J600_s1 J=600 n=232 cells=139432 K=1 groups=1 modules=2 bytes=4217555 rebuild_cpu_s=0.2 write_cpu_s=0.1 maxrss_MB=66
+EMIT R_W_m7_c4_1_2_J600_s1 J=600 n=232 cells=139432 K=1 groups=1 modules=2 bytes=4217609 rebuild_cpu_s=0.2 write_cpu_s=0.1 maxrss_MB=66
+EMIT R_W_m7_c5_0_2_J600_s1 J=600 n=232 cells=139432 K=1 groups=1 modules=2 bytes=4217637 rebuild_cpu_s=0.2 write_cpu_s=0.1 maxrss_MB=66
+EMIT R_W_m8_c4_1_3_J600_s1 J=600 n=232 cells=139432 K=1 groups=1 modules=2 bytes=4207042 rebuild_cpu_s=0.2 write_cpu_s=0.2 maxrss_MB=66
+EMIT R_W_m8_c5_0_3_J600_s1 J=600 n=232 cells=139432 K=1 groups=1 modules=2 bytes=4207070 rebuild_cpu_s=0.3 write_cpu_s=0.1 maxrss_MB=66
+# gen5h2_emit_reg END emitted 10 refused 0 skipped 0

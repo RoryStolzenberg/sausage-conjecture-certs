@@ -1,0 +1,145 @@
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['lean/research/leancensusb2/v2_test_final/R_B3a_m6_c1-1-4_J1200_s1.json', 'lean/research/leancemit/sidecars/R_W_m8_c3-0-5_J4800_s2.json'] rows 2 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_B3a_m6_c1_1_4_J1200_s1 J=1200 n=463 cells=556063 K=2 groups=1 modules=4 bytes=17131569 rebuild_cpu_s=0.9 write_cpu_s=0.7 maxrss_MB=126
+EMIT R_W_m8_c3_0_5_J4800_s2 J=4800 n=925 cells=4440925 K=5 groups=8 modules=18 bytes=133947697 rebuild_cpu_s=6.4 write_cpu_s=5.7 maxrss_MB=235
+# gen5h2_emit_v2 END emitted 2 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['lean/cert-gen-census/v2_bulk/sidecars/R_B3a_m7_c2-1-4_J1200_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_B3a_m7_c2_1_4_J1200_s1 J=1200 n=463 cells=556063 K=2 groups=1 modules=4 bytes=17077746 rebuild_cpu_s=0.9 write_cpu_s=0.8 maxrss_MB=123
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_B3a_m6_c1-0-5_J1200_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_B3a_m6_c1_0_5_J1200_s1 J=1200 n=463 cells=556063 K=2 groups=1 modules=4 bytes=17131332 rebuild_cpu_s=0.9 write_cpu_s=0.9 maxrss_MB=119
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_B3a_m6_c1-2-3_J600_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_B3a_m6_c1_2_3_J600_s1 J=600 n=232 cells=139432 K=1 groups=1 modules=2 bytes=4230745 rebuild_cpu_s=0.3 write_cpu_s=0.1 maxrss_MB=64
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_B3a_m6_c2-0-4_J1200_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_B3a_m6_c2_0_4_J1200_s1 J=1200 n=463 cells=556063 K=2 groups=1 modules=4 bytes=17131630 rebuild_cpu_s=0.8 write_cpu_s=0.7 maxrss_MB=126
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_B3a_m6_c2-1-3_J1200_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_B3a_m6_c2_1_3_J1200_s1 J=1200 n=463 cells=556063 K=2 groups=1 modules=4 bytes=17131852 rebuild_cpu_s=1.0 write_cpu_s=0.8 maxrss_MB=120
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_B3a_m6_c2-2-2_J600_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_B3a_m6_c2_2_2_J600_s1 J=600 n=232 cells=139432 K=1 groups=1 modules=2 bytes=4230828 rebuild_cpu_s=0.3 write_cpu_s=0.2 maxrss_MB=61
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_B3a_m6_c3-0-3_J1200_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_B3a_m6_c3_0_3_J1200_s1 J=1200 n=463 cells=556063 K=2 groups=1 modules=4 bytes=17131996 rebuild_cpu_s=0.9 write_cpu_s=0.7 maxrss_MB=123
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_B3a_m6_c3-1-2_J600_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_B3a_m6_c3_1_2_J600_s1 J=600 n=232 cells=139432 K=1 groups=1 modules=2 bytes=4230867 rebuild_cpu_s=0.3 write_cpu_s=0.1 maxrss_MB=62
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_B3a_m6_c4-0-2_J600_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_B3a_m6_c4_0_2_J600_s1 J=600 n=232 cells=139432 K=1 groups=1 modules=2 bytes=4230785 rebuild_cpu_s=0.3 write_cpu_s=0.1 maxrss_MB=61
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_B3a_m7_c1-1-5_J1200_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_B3a_m7_c1_1_5_J1200_s1 J=1200 n=463 cells=556063 K=2 groups=1 modules=4 bytes=17077410 rebuild_cpu_s=0.8 write_cpu_s=0.6 maxrss_MB=123
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_B3a_m7_c2-0-5_J1200_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_B3a_m7_c2_0_5_J1200_s1 J=1200 n=463 cells=556063 K=2 groups=1 modules=4 bytes=17077471 rebuild_cpu_s=0.7 write_cpu_s=0.4 maxrss_MB=127
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m6_c1-3-2_J1200_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m6_c1_3_2_J1200_s1 J=1200 n=463 cells=556063 K=2 groups=1 modules=4 bytes=17124525 rebuild_cpu_s=0.9 write_cpu_s=1.4 maxrss_MB=125
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m6_c3-1-2_J1200_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m6_c3_1_2_J1200_s1 J=1200 n=463 cells=556063 K=2 groups=1 modules=4 bytes=17125149 rebuild_cpu_s=1.0 write_cpu_s=0.7 maxrss_MB=126
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m6_c4-0-2_J1200_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m6_c4_0_2_J1200_s1 J=1200 n=463 cells=556063 K=2 groups=1 modules=4 bytes=17123847 rebuild_cpu_s=0.8 write_cpu_s=0.7 maxrss_MB=122
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m7_c2-3-2_J1200_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m7_c2_3_2_J1200_s1 J=1200 n=463 cells=556063 K=2 groups=1 modules=4 bytes=17069960 rebuild_cpu_s=0.9 write_cpu_s=1.0 maxrss_MB=119
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m7_c4-0-3_J1200_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m7_c4_0_3_J1200_s1 J=1200 n=463 cells=556063 K=2 groups=1 modules=4 bytes=17070644 rebuild_cpu_s=0.8 write_cpu_s=0.7 maxrss_MB=123
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m8_c2-3-3_J1200_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m8_c2_3_3_J1200_s1 J=1200 n=463 cells=556063 K=2 groups=1 modules=4 bytes=17027671 rebuild_cpu_s=0.8 write_cpu_s=0.8 maxrss_MB=119
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m8_c3-2-3_J1200_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m8_c3_2_3_J1200_s1 J=1200 n=463 cells=556063 K=2 groups=1 modules=4 bytes=17027755 rebuild_cpu_s=0.9 write_cpu_s=0.7 maxrss_MB=119
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m8_c4-0-4_J1200_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m8_c4_0_4_J1200_s1 J=1200 n=463 cells=556063 K=2 groups=1 modules=4 bytes=17028328 rebuild_cpu_s=1.2 write_cpu_s=1.0 maxrss_MB=122
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_B3a_m7_c3-0-4_J1200_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_B3a_m7_c3_0_4_J1200_s1 J=1200 n=463 cells=556063 K=2 groups=1 modules=4 bytes=17078713 rebuild_cpu_s=1.1 write_cpu_s=1.2 maxrss_MB=127
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m6_c1-0-5_J1200_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m6_c1_0_5_J1200_s1 J=1200 n=463 cells=556063 K=2 groups=1 modules=4 bytes=17123365 rebuild_cpu_s=0.9 write_cpu_s=0.7 maxrss_MB=131
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m6_c2-2-2_J1200_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m6_c2_2_2_J1200_s1 J=1200 n=463 cells=556063 K=2 groups=1 modules=4 bytes=17124696 rebuild_cpu_s=0.9 write_cpu_s=1.2 maxrss_MB=125
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m6_c3-0-3_J2400_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m6_c3_0_3_J2400_s1 J=2400 n=925 cells=2220925 K=3 groups=4 modules=10 bytes=67745586 rebuild_cpu_s=3.6 write_cpu_s=3.5 maxrss_MB=195
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m7_c1-3-3_J1200_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m7_c1_3_3_J1200_s1 J=1200 n=463 cells=556063 K=2 groups=1 modules=4 bytes=17070304 rebuild_cpu_s=1.1 write_cpu_s=0.8 maxrss_MB=127
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m7_c2-2-3_J1200_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m7_c2_2_3_J1200_s1 J=1200 n=463 cells=556063 K=2 groups=1 modules=4 bytes=17070883 rebuild_cpu_s=0.9 write_cpu_s=0.7 maxrss_MB=134
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m7_c3-1-3_J1200_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m7_c3_1_3_J1200_s1 J=1200 n=463 cells=556063 K=2 groups=1 modules=4 bytes=17070642 rebuild_cpu_s=1.1 write_cpu_s=0.7 maxrss_MB=130
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m8_c1-3-4_J1200_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m8_c1_3_4_J1200_s1 J=1200 n=463 cells=556063 K=2 groups=1 modules=4 bytes=17027000 rebuild_cpu_s=1.0 write_cpu_s=1.9 maxrss_MB=131
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m8_c2-2-4_J2400_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m8_c2_2_4_J2400_s1 J=2400 n=925 cells=2220925 K=3 groups=4 modules=10 bytes=67358899 rebuild_cpu_s=3.6 write_cpu_s=3.4 maxrss_MB=162
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m8_c3-1-4_J1200_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m8_c3_1_4_J1200_s1 J=1200 n=463 cells=556063 K=2 groups=1 modules=4 bytes=17028800 rebuild_cpu_s=1.6 write_cpu_s=0.8 maxrss_MB=150
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m9_c2-2-5_J2400_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m9_c2_2_5_J2400_s1 J=2400 n=925 cells=2220925 K=3 groups=4 modules=10 bytes=67222207 rebuild_cpu_s=4.6 write_cpu_s=3.1 maxrss_MB=161
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m9_c3-1-5_J1200_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m9_c3_1_5_J1200_s1 J=1200 n=463 cells=556063 K=2 groups=1 modules=4 bytes=16994515 rebuild_cpu_s=1.1 write_cpu_s=0.8 maxrss_MB=141
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m9_c4-0-5_J1200_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m9_c4_0_5_J1200_s1 J=1200 n=463 cells=556063 K=2 groups=1 modules=4 bytes=16994145 rebuild_cpu_s=1.7 write_cpu_s=1.1 maxrss_MB=126
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m6_c1-2-3_J4800_s2.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m6_c1_2_3_J4800_s2 J=4800 n=925 cells=4440925 K=5 groups=8 modules=18 bytes=134718538 rebuild_cpu_s=8.5 write_cpu_s=6.7 maxrss_MB=211
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m6_c2-0-4_J4800_s2.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m6_c2_0_4_J4800_s2 J=4800 n=925 cells=4440925 K=5 groups=8 modules=18 bytes=134716873 rebuild_cpu_s=8.7 write_cpu_s=7.5 maxrss_MB=266
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m6_c2-1-3_J4800_s2.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m6_c2_1_3_J4800_s2 J=4800 n=925 cells=4440925 K=5 groups=8 modules=18 bytes=134719663 rebuild_cpu_s=6.8 write_cpu_s=6.0 maxrss_MB=225
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m7_c1-2-4_J4800_s2.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m7_c1_2_4_J4800_s2 J=4800 n=925 cells=4440925 K=5 groups=8 modules=18 bytes=134285869 rebuild_cpu_s=10.4 write_cpu_s=11.5 maxrss_MB=269
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m7_c2-0-5_J4800_s2.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m7_c2_0_5_J4800_s2 J=4800 n=925 cells=4440925 K=5 groups=8 modules=18 bytes=134283403 rebuild_cpu_s=9.8 write_cpu_s=7.0 maxrss_MB=344
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m7_c2-1-4_J4800_s2.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m7_c2_1_4_J4800_s2 J=4800 n=925 cells=4440925 K=5 groups=8 modules=18 bytes=134286878 rebuild_cpu_s=7.3 write_cpu_s=6.1 maxrss_MB=278
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m7_c3-0-4_J4800_s2.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m7_c3_0_4_J4800_s2 J=4800 n=925 cells=4440925 K=5 groups=8 modules=18 bytes=134286301 rebuild_cpu_s=3.2 write_cpu_s=3.8 maxrss_MB=232
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m8_c1-2-5_J4800_s2.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m8_c1_2_5_J4800_s2 J=4800 n=925 cells=4440925 K=5 groups=8 modules=18 bytes=133947006 rebuild_cpu_s=2.4 write_cpu_s=2.6 maxrss_MB=273
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m8_c2-0-6_J9600_s4.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m8_c2_0_6_J9600_s4 J=9600 n=925 cells=8880925 K=10 groups=16 modules=34 bytes=267470412 rebuild_cpu_s=9.0 write_cpu_s=14.4 maxrss_MB=364
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m8_c2-1-5_J4800_s2_15-60s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m8_c2_1_5_J4800_s2_15_60s1 J=4800 n=1449 cells=6956649 K=5 groups=13 modules=28 bytes=213114082 rebuild_cpu_s=13.6 write_cpu_s=9.8 maxrss_MB=398
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m9_c3-0-6_J2400_s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m9_c3_0_6_J2400_s1 J=2400 n=925 cells=2220925 K=3 groups=4 modules=10 bytes=67222499 rebuild_cpu_s=6.0 write_cpu_s=3.7 maxrss_MB=196
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m6_c1-1-4_J4800_s2_15-60s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m6_c1_1_4_J4800_s2_15_60s1 J=4800 n=1449 cells=6956649 K=5 groups=13 modules=28 bytes=214624643 rebuild_cpu_s=12.9 write_cpu_s=15.3 maxrss_MB=499
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m8_c1-1-6_J9600_s4_15-60s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m8_c1_1_6_J9600_s4_15_60s1 J=9600 n=2497 cells=23973697 K=10 groups=44 modules=90 bytes=741741390 rebuild_cpu_s=23.8 write_cpu_s=49.4 maxrss_MB=907
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m9_c2-1-6_J9600_s4.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m9_c2_1_6_J9600_s4 J=9600 n=925 cells=8880925 K=10 groups=16 modules=34 bytes=266929315 rebuild_cpu_s=6.0 write_cpu_s=7.9 maxrss_MB=300
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
+# gen5h2_emit_v2 START emitter 0a936fe6040f369e globs ['/home/rory/Documents/GitHub/sandbox-2026/math/lean/cert-gen-census/v2_bulk/sidecars/R_W_m7_c1-1-5_J9600_s4_15-60s1.json'] rows 1 CHUNK 1000 CELLS_PER_MODULE 560000 SEG 4801 out lean/cert-gen-census/rows
+EMIT R_W_m7_c1_1_5_J9600_s4_15_60s1 J=9600 n=2497 cells=23973697 K=10 groups=44 modules=90 bytes=744454030 rebuild_cpu_s=25.1 write_cpu_s=21.1 maxrss_MB=2683
+# gen5h2_emit_v2 END emitted 1 refused 0 skipped 0
