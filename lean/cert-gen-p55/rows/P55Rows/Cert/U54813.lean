@@ -1,0 +1,131 @@
+import SausageLean.Small.P55Check
+import SausageLean.Small.P55PartsDefs
+import SausageLean.Small.IntLit
+import P55Tab.Grid
+import P55Rows.GridData
+import P55Rows.Cert.U51284
+import P55Rows.Cert.U51283
+import P55Rows.Cert.U51282
+import P55Rows.Cert.U51281
+import P55Rows.Cert.U51280
+import P55Rows.Cert.U51279
+import P55Rows.Cert.U51278
+import P55Rows.Cert.U51277
+import P55Rows.Cert.U51276
+import P55Rows.Cert.U51275
+import P55Rows.Cert.U51274
+import P55Rows.Cert.U51273
+import P55Rows.Cert.U51272
+import P55Rows.Cert.U51271
+import P55Rows.Cert.U51270
+import P55Rows.Cert.U51269
+import P55Rows.Cert.U51268
+import P55Rows.Cert.U51267
+import P55Rows.Cert.U51266
+import P55Rows.Cert.U51265
+import P55Rows.Cert.U51264
+import P55Rows.Cert.U51263
+import P55Rows.Cert.U51262
+import P55Rows.Cert.U51261
+import P55Rows.Cert.U51260
+import P55Rows.Cert.U51259
+import P55Rows.Cert.U51258
+import P55Rows.Cert.U51257
+import P55Rows.Cert.U51256
+import P55Rows.Cert.U51255
+import P55Rows.Cert.U51254
+import P55Rows.Cert.U51253
+import P55Rows.Cert.U51252
+import P55Rows.Cert.U51251
+import P55Rows.Cert.U51250
+
+/-!
+# (5,5) certificate: unit U54813, data and kernel checks
+
+STATUS: GENERATED-ARTIFACT (regenerate with `python3 -u lean/cert-gen-p55/p55gen_v2.py`, do not edit) — lanes p55gen and p55prep, 2026-10-14. Generator content hash `63799a920f9100ec` (sha256 of `p55gen_v2.py`, `p55oracle.lean`, `p55tree.py` and the engine files they load, and the settings below; 16-hex prefix); inputs hash `6c096eb54e5c22d5` (the project modules the certificate's checks import, and the shipped rate table). Settings: floor tau 1 (scale 2^48), point-value grid family U, 5 nodes per node-run theorem, selection split rule cost1. Shared grid data `GridData.lean` sha256 `bb36de3644510f6c` (16-hex prefix).
+
+Cover unit U54813 of the `(5,5)` box tree (`lem:small` at `(5,5)` via `cor:five-from-four`): 1 point-value boxes (`lem:layer-box` `it:lb-table`), 0 region boxes (`lem:region3`, `it:lb-box`), 0 EMPTY and 0 SYMM inline leaves, 35 child units. Every check is decided by the kernel on the shipped data; `cover` walks the unit's tree. Floor 1 at scale 2^48.
+-/
+
+-- `decide +kernel` over a node run runs past the default heartbeat budget.
+set_option maxHeartbeats 0
+
+namespace Sausage.Small.P55.Rows.U54813
+
+open Sausage.Cert Sausage.Cert.DI Sausage.Small.K4 Sausage.Small.P55 Sausage.Small.P55.Rows.Data
+
+noncomputable def box18329 : List Int := Sausage.Small.P55.Rows.U51284.root
+noncomputable def box18341 : List Int := Sausage.Small.P55.Rows.U51283.root
+noncomputable def box18342 : List Int := Sausage.Small.P55.Rows.U51282.root
+noncomputable def box18373 : List Int := Sausage.Small.P55.Rows.U51281.root
+noncomputable def box18374 : List Int := Sausage.Small.P55.Rows.U51280.root
+noncomputable def box18393 : List Int := Sausage.Small.P55.Rows.U51279.root
+noncomputable def box18394 : List Int := Sausage.Small.P55.Rows.U51278.root
+noncomputable def box18423 : List Int := Sausage.Small.P55.Rows.U51277.root
+noncomputable def box18424 : List Int := Sausage.Small.P55.Rows.U51276.root
+noncomputable def box18441 : List Int := Sausage.Small.P55.Rows.U51275.root
+noncomputable def box18442 : List Int := Sausage.Small.P55.Rows.U51274.root
+noncomputable def box18463 : List Int := Sausage.Small.P55.Rows.U51273.root
+noncomputable def box18464 : List Int := Sausage.Small.P55.Rows.U51272.root
+noncomputable def box18462 : List Int := Sausage.Small.P55.Rows.U51271.root
+noncomputable def box18521 : List Int := Sausage.Small.P55.Rows.U51270.root
+noncomputable def box18541 : List Int := Sausage.Small.P55.Rows.U51269.root
+noncomputable def box18542 : List Int := Sausage.Small.P55.Rows.U51268.root
+noncomputable def box18571 : List Int := Sausage.Small.P55.Rows.U51267.root
+noncomputable def box18599 : List Int := Sausage.Small.P55.Rows.U51266.root
+noncomputable def box18600 : List Int := Sausage.Small.P55.Rows.U51265.root
+noncomputable def box18639 : List Int := Sausage.Small.P55.Rows.U51264.root
+noncomputable def box18643 : List Int := Sausage.Small.P55.Rows.U51263.root
+-- point-value box 18644: grid U_10 (11 nodes per cell); lower end 24635486008185, charge 24202080215700, margin over the floor 433405792484 (units 2^-48)
+int_list_def box18644 := "203431605571274 245984612660791 245984612660791 288537619750309 437473144563620 480026151653138 245984612660791 288537619750309 288537619750309 331090626839826 448111396335999 490664403425517"
+int_list_def geo18644 := "281474976710656 0 0 0 211106232533248 186178197165733 0 0 180659331206546 41104938184235 211897976911386 0 180659331206546 -161468026354496 -142555014161160 14018308206168 211106232533245 211106232533249 180659331206544 180659331206546 180659331206544 180659331206546 162682859428071 162682859428075 28693437799634 28693437799637 -14944342259182 -14944342259180 203431605569862 245984612659433 245984612659433 268685533281370 413396492381234 457091231690818 0 0 0 0 0 0"
+int_pair_list_def cS18644_0 := "114795506134 114857945701 1008668126477 1008711808016 3560714291291 3560762798047 8912614807268 8912668889039 27785602534578 27785666925089 56785562181745 56785571595977 80476918617559 80476928797112 107947261734863 107947272778771 147580814049336 147580826288762 218625817050764 218625817050789 281474976710656 281474976710656"
+int_pair_list_def cA18644_0 := "140737401884941 140737574827320 120013418435234 120013558809516 99535239045831 99535394313926 77998624576527 77998797116470 45518262093151 45518466942537 30821831757601 30821878828750 23196607308645 23196658206396 15298127563708 15298182783230 6012028567842 6012089764952 -50 50 0 0"
+int_pair_list_def cB18644_0 := "114787494790 114865955439 -17670402 43681539 -19418196 48506756 -21458803 54081771 -25356125 64390511 -9414232 9414232 -10179553 10179553 -11043908 11043908 -12239426 12239426 -25 25 0 0"
+int_pair_list_def cS18644_1 := "64116626123458 64116658539548 75817184272211 75817208786060 88247839298500 88247867152946 102700319874797 102700351629501 129745014604953 129745053808624 149826329122595 149826338778327 162662722266443 162662732732866 177798123851100 177798135233108 200237411573007 200237424221404 244255946849925 244255946849937 281474976710656 281474976710656"
+int_pair_list_def cA18644_1 := "140737431908030 140737544803438 134026929222742 134027033093550 126245936626655 126246054363317 116055407790581 116055541716087 92251885263040 92252050107070 62143626571953 62143674850601 32068878690954 32068931023054 18579977509316 18579988891339 7645901867679 7645914516092 0 0 0 0"
+int_pair_list_def cB18644_1 := "64116618112514 64116666549680 52748762073625 52748804868512 41403540708645 41403589239016 29202909814226 29202965040965 9684861875510 9684929891414 -9655732 9655732 -10466423 10466423 0 0 0 0 0 0 0 0"
+int_pair_list_def cS18644_2 := "77644213237545 77644245602447 90560786245561 90560811157666 104171464711540 104171493386274 119824033913644 119824066981373 147860739504877 147860780962684 166633311174482 166633321259776 180446787102821 180446798079498 196690414195401 196690426178811 220734303204897 220734316580752 268659911811075 268659911811082 281474976710656 281474976710656"
+int_pair_list_def cA18644_2 := "140737431959374 140737544752406 132580155068738 132580260644569 123302201666691 123302322915195 111388225240257 111388364787131 83668130827919 83668305322477 48341879720630 48341930147089 31910355885198 31910366861885 21623241718158 21623253701580 8971688063918 8971701439785 0 0 0 0"
+int_pair_list_def cB18644_2 := "77644205226445 77644253612423 64948706469427 64948749965407 52051790209533 52051840183947 37837579200436 37837636738639 13798903588794 13798975572919 -10085294 10085294 0 0 0 0 0 0 0 0 0 0"
+int_pair_list_def cS18644_3 := "98416146463646 98416178829217 114369896479397 114369922118572 130926018712720 130926048884991 149596319112791 149596354577603 181747740585521 181747786158435 200078053098337 200078053098352 211225804315724 211225804315735 223816030546704 223816030546709 241229939953203 241229939953208 268659911811075 268659911811082 281474976710656 281474976710656"
+int_pair_list_def cA18644_3 := "140737431959364 140737544753740 132376820647803 132376929131897 122578585685302 122578712923942 109543415225907 109543564361104 77527938641479 77528129596479 32796099089290 32796099089357 4495439998894 4495439998913 0 0 0 0 0 0 0 0"
+int_pair_list_def cB18644_3 := "98416138451883 98416186838532 82574299024320 82574343732077 66374931096482 66374983566787 48397585108738 48397646642076 17677163756847 17677242599487 -15 15 0 0 0 0 0 0 0 0 0 0"
+noncomputable def cS18644 : Four (List (Int × Int)) := ⟨cS18644_0, cS18644_1, cS18644_2, cS18644_3⟩
+noncomputable def cA18644 : Four (List (Int × Int)) := ⟨cA18644_0, cA18644_1, cA18644_2, cA18644_3⟩
+noncomputable def cB18644 : Four (List (Int × Int)) := ⟨cB18644_0, cB18644_1, cB18644_2, cB18644_3⟩
+theorem gram18644 : gramInsideL 48 geo18644 = true := by decide +kernel
+theorem pv18644 : pv55ChkL 48 Sausage.Small.P55.Tab.tab box18644 geo18644 cS18644 cA18644 cB18644 Wp10 Wm10 W2p10 W2m10 W3p10 W3m10 (1) = true := by decide +kernel
+theorem n18644_0_0 : nodeRunPsiXL (fun _ : Unit => regionLayers 48 24) 48 geo18644 0 mus10 auxU10 cS18644_0 cA18644_0 cB18644_0 0 5 = true := by decide +kernel
+theorem n18644_0_1 : nodeRunPsiXL (fun _ : Unit => regionLayers 48 24) 48 geo18644 0 mus10 auxU10 cS18644_0 cA18644_0 cB18644_0 5 5 = true := by decide +kernel
+theorem n18644_0_2 : nodeRunPsiXL (fun _ : Unit => regionLayers 48 24) 48 geo18644 0 mus10 auxU10 cS18644_0 cA18644_0 cB18644_0 10 1 = true := by decide +kernel
+theorem n18644_1_0 : nodeRunPsiXL (fun _ : Unit => regionLayers 48 24) 48 geo18644 1 mus10 auxU10 cS18644_1 cA18644_1 cB18644_1 0 5 = true := by decide +kernel
+theorem n18644_1_1 : nodeRunPsiXL (fun _ : Unit => regionLayers 48 24) 48 geo18644 1 mus10 auxU10 cS18644_1 cA18644_1 cB18644_1 5 5 = true := by decide +kernel
+theorem n18644_1_2 : nodeRunPsiXL (fun _ : Unit => regionLayers 48 24) 48 geo18644 1 mus10 auxU10 cS18644_1 cA18644_1 cB18644_1 10 1 = true := by decide +kernel
+theorem n18644_2_0 : nodeRunPsiXL (fun _ : Unit => regionLayers 48 24) 48 geo18644 2 mus10 auxU10 cS18644_2 cA18644_2 cB18644_2 0 5 = true := by decide +kernel
+theorem n18644_2_1 : nodeRunPsiXL (fun _ : Unit => regionLayers 48 24) 48 geo18644 2 mus10 auxU10 cS18644_2 cA18644_2 cB18644_2 5 5 = true := by decide +kernel
+theorem n18644_2_2 : nodeRunPsiXL (fun _ : Unit => regionLayers 48 24) 48 geo18644 2 mus10 auxU10 cS18644_2 cA18644_2 cB18644_2 10 1 = true := by decide +kernel
+theorem n18644_3_0 : nodeRunPsiXL (fun _ : Unit => regionLayers 48 24) 48 geo18644 3 mus10 auxU10 cS18644_3 cA18644_3 cB18644_3 0 5 = true := by decide +kernel
+theorem n18644_3_1 : nodeRunPsiXL (fun _ : Unit => regionLayers 48 24) 48 geo18644 3 mus10 auxU10 cS18644_3 cA18644_3 cB18644_3 5 5 = true := by decide +kernel
+theorem n18644_3_2 : nodeRunPsiXL (fun _ : Unit => regionLayers 48 24) 48 geo18644 3 mus10 auxU10 cS18644_3 cA18644_3 cB18644_3 10 1 = true := by decide +kernel
+
+noncomputable def box18638 : List Int := Sausage.Small.P55.Rows.U51262.root
+noncomputable def box18636 : List Int := Sausage.Small.P55.Rows.U51261.root
+noncomputable def box18749 : List Int := Sausage.Small.P55.Rows.U51260.root
+noncomputable def box18750 : List Int := Sausage.Small.P55.Rows.U51259.root
+noncomputable def box18835 : List Int := Sausage.Small.P55.Rows.U51258.root
+noncomputable def box18863 : List Int := Sausage.Small.P55.Rows.U51257.root
+noncomputable def box18864 : List Int := Sausage.Small.P55.Rows.U51256.root
+noncomputable def box18889 : List Int := Sausage.Small.P55.Rows.U51255.root
+noncomputable def box18890 : List Int := Sausage.Small.P55.Rows.U51254.root
+noncomputable def box18933 : List Int := Sausage.Small.P55.Rows.U51253.root
+noncomputable def box18934 : List Int := Sausage.Small.P55.Rows.U51252.root
+noncomputable def box18971 : List Int := Sausage.Small.P55.Rows.U51251.root
+noncomputable def box18972 : List Int := Sausage.Small.P55.Rows.U51250.root
+
+int_list_def tree := "0 4 437473144563620 0 3 331090626839826 0 5 490664403425517 0 4 426834892791240 1 0 0 245984612660791 1 1 0 4 426834892791240 0 0 245984612660791 1 1 0 0 245984612660791 1 1 0 5 490664403425517 0 4 426834892791240 0 3 352367130384585 0 0 245984612660791 1 1 0 0 245984612660791 1 1 0 3 352367130384585 0 0 245984612660791 1 1 1 0 4 426834892791240 0 3 352367130384585 1 0 0 245984612660791 1 1 0 3 352367130384585 1 0 0 245984612660791 1 1 0 3 331090626839826 0 5 490664403425517 0 4 448111396335999 0 0 245984612660791 0 1 245984612660791 1 0 2 245984612660791 1 1 1 1 0 4 448111396335999 1 1 0 5 490664403425517 0 4 448111396335999 0 3 352367130384585 1 0 0 245984612660791 1 1 0 3 352367130384585 1 1 0 4 448111396335999 0 3 352367130384585 1 1 0 3 352367130384585 1 1"
+int_list_def root := "203431605571274 203431605571274 203431605571274 288537619750309 416196641018861 480026151653138 288537619750309 288537619750309 288537619750309 373643633929344 458749648108379 501302655197897"
+noncomputable def ks : List (List Int) := [box18329, box18341, box18342, box18373, box18374, box18393, box18394, box18423, box18424, box18441, box18442, box18463, box18464, box18462, box18521, box18541, box18542, box18571, box18599, box18600, box18639, box18643, box18644, box18638, box18636, box18749, box18750, box18835, box18863, box18864, box18889, box18890, box18933, box18934, box18971, box18972]
+theorem cover : k4CoverOkL 48 tree root ks = true := by decide +kernel
+
+end Sausage.Small.P55.Rows.U54813
