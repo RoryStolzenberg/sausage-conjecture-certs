@@ -1,0 +1,15 @@
+# generator lean/research/p55certs/logs_archive.py   CONTENT-HASH 8c0c8b00305ee12a
+# shard	members	first	last	raw_bytes	xz_bytes   (members relative to lean/cert-gen-p55/rows/logs; C-sorted, contiguous; together exactly the 440417 files)
+logs-000	106342	U0.cert.build.out	U21960.p55row.log	3999959295	10409600
+logs-001	104044	U21960.sem.build.out	U33666.cert.time.log	3999999168	10885424
+logs-002	100961	U33666.deps.out	U45023.emit.out	3999950961	10458208
+logs-003	69165	U45023.laptopw.verify.out	U52804.sem.time.log	3999279698	10682632
+logs-004	8950	U52805.cert.build.out	U53811.p55row.log	3999380143	12161172
+logs-005	9900	U53811.sem.build.out	U54926.cert.time.log	3892383759	12846628
+logs-006	116	U54926.deps.out	U54939.p55row.log	3954096022	24873888
+logs-007	170	U54939.sem.build.out	U54958.sem.time.log	3901127957	23379412
+logs-008	18	U54959.cert.build.out	U54960.cert.time.log	3047863243	22879204
+logs-009	4	U54960.deps.out	U54960.p55row.log	2902067732	22169352
+logs-010	28068	U54960.sem.build.out	U8654.cert.time.log	3999911468	25275872
+logs-011	12675	U8654.deps.out	top.build.out	3392408415	24088456
+logs-012	4	top.deps.out	top.time.log	2902076007	22204912
