@@ -1,0 +1,13 @@
+GENERATED-ARTIFACT (regenerate, do not edit) -- trkcert leaves for the Lean kernel checker (lane leandeep)
+generator: lean/cert-gen-trk/trk_leaves.py  CONTENT-HASH sha256[:16] = 11c00a73cb33b4ba (this file + chain/trkcert_cert.py, imported read-only; trkcert's own hash 0e73f290a1bd53f2)
+HELD: everything trkcert held (T = 15/8, l in [1, 1.134], g in [0,1]^6, caps TCAP = 3 and box cap ratio 1.25, root grid 4 x 2^6, quads 4/8/16, WMIN 2^-24); Lemma U DISABLED
+COLUMNS: root status n route lb_record nmin  then 7 intervals lo hi as exact dyadics num:k (value = num / 2^k): l g23 g24 g25 g34 g35 g45
+status 1 = G > 0 certified at n with route (0 fixed cap, 1 box cap); status 3 = Gram-infeasible (3x3 minor); status 0 = FAIL (none in the record)
+ROOT 0 leaves[FAIL,G>0,U,infeas]=[0, 4096, 0, 0] evals=8191 min lb=3.083e-06
+L 0 1 4 0 3.129166e-04 4 1135329318562431:50 572379365141119:49 0:0 1:3 0:0 1:3 1:3 1:2 1:3 1:2 0:0 1:2 0:0 1:2
+L 0 1 4 0 1.269712e-03 4 1135329318562431:50 572379365141119:49 0:0 1:3 1:2 3:3 1:3 1:2 1:3 1:2 0:0 1:2 0:0 1:2
+L 0 1 4 0 1.053099e-03 4 1135329318562431:50 572379365141119:49 0:0 1:3 1:2 3:3 3:3 1:1 1:3 1:2 0:0 1:2 0:0 1:2
+L 0 1 4 0 3.661999e-04 4 1135329318562431:50 572379365141119:49 1:2 3:3 1:2 3:3 3:3 1:1 1:3 1:2 0:0 1:2 0:0 1:2
+L 0 1 4 0 2.949482e-03 4 1135329318562431:50 572379365141119:49 0:0 1:3 0:0 1:3 1:3 1:2 3:3 1:1 0:0 1:2 0:0 1:2
+L 0 1 4 0 3.706490e-03 4 1135329318562431:50 572379365141119:49 0:0 1:3 1:2 3:3 1:3 1:2 3:3 1:1 0:0 1:2 0:0 1:2
+L 0 1 8 0 1.163783e-02 8 1135329318562431:50 572379365141119:49 1:2 3:3 0:0 1:3 1:3 1:2 1:3 1:2 0:0 1:2 0:0 1:2

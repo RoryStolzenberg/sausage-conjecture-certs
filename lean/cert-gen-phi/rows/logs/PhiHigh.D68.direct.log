@@ -1,0 +1,593 @@
+⚠ [8958/9019] Replayed SausageLean.Cert.Dyadic
+warning: SausageLean/Cert/Dyadic.lean:109:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SausageLean/Cert/Dyadic.lean:109:36: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SausageLean/Cert/Dyadic.lean:110:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SausageLean/Cert/Dyadic.lean:110:51: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SausageLean/Cert/Dyadic.lean:116:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SausageLean/Cert/Dyadic.lean:116:36: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SausageLean/Cert/Dyadic.lean:117:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SausageLean/Cert/Dyadic.lean:117:51: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [8964/9019] Replayed SausageLean.Cells
+warning: SausageLean/Cells.lean:193:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SausageLean/Cells.lean:211:37: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/Cells.lean:281:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+⚠ [8966/9019] Replayed SausageLean.Caps
+warning: SausageLean/Caps.lean:228:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SausageLean/Caps.lean:268:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/Caps.lean:316:31: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/Caps.lean:320:33: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/Caps.lean:423:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/Caps.lean:499:79: Variable name `hu` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hu
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/Caps.lean:500:5: Variable name `hv` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hv
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8967/9019] Replayed SausageLean.Claimants
+warning: SausageLean/Claimants.lean:287:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/Claimants.lean:409:71: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/Claimants.lean:447:42: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/Claimants.lean:624:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/Claimants.lean:628:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/Claimants.lean:650:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/Claimants.lean:671:66: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/Claimants.lean:784:8: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/Claimants.lean:836:5: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/Claimants.lean:975:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/Claimants.lean:963:41: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8968/9019] Replayed SausageLean.Floors
+warning: SausageLean/Floors.lean:347:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/Floors.lean:338:13: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/Floors.lean:462:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [8969/9019] Replayed SausageLean.Kernel
+warning: SausageLean/Kernel.lean:185:36: Variable name `hx0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/Kernel.lean:203:35: Variable name `hL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8970/9019] Replayed SausageLean.SpherePolar
+warning: SausageLean/SpherePolar.lean:96:33: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/SpherePolar.lean:171:35: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/SpherePolar.lean:171:56: Variable name `hr0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/SpherePolar.lean:171:70: Variable name `hrπ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hrπ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/SpherePolar.lean:176:41: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/SpherePolar.lean:191:39: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8973/9019] Replayed SausageLean.NearFar
+warning: SausageLean/NearFar.lean:329:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/NearFar.lean:303:54: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/NearFar.lean:336:50: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/NearFar.lean:336:79: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/NearFar.lean:420:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/NearFar.lean:425:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/NearFar.lean:439:45: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/NearFar.lean:439:74: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/NearFar.lean:782:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/NearFar.lean:897:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+⚠ [8974/9019] Replayed SausageLean.NearPart
+warning: SausageLean/NearPart.lean:109:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/NearPart.lean:574:12: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+⚠ [8976/9019] Replayed SausageLean.Deep.Facet
+warning: SausageLean/Deep/Facet.lean:210:62: Variable name `hρ0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hρ0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8978/9019] Replayed SausageLean.Deep.StarPolar
+warning: SausageLean/Deep/StarPolar.lean:168:5: Variable name `hS1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hS1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/Deep/StarPolar.lean:171:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [8979/9019] Replayed SausageLean.FW
+warning: SausageLean/FW.lean:156:55: Variable name `hη` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hη
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/FW.lean:174:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/FW.lean:178:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/FW.lean:194:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/FW.lean:198:30: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/FW.lean:246:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/FW.lean:332:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/FW.lean:334:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/FW.lean:386:52: Variable name `hη'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hη'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/FW.lean:387:5: Variable name `hw'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/FW.lean:425:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/FW.lean:503:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/FW.lean:537:12: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/FW.lean:572:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/FW.lean:568:55: Variable name `hE` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hE
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/FW.lean:714:13: Variable name `hγ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hγ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/FW.lean:714:26: Variable name `hsep` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hsep
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/FW.lean:744:13: Variable name `hγ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hγ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/FW.lean:744:26: Variable name `hsep` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hsep
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8982/9019] Replayed SausageLean.Deep.Tri
+warning: SausageLean/Deep/Tri.lean:9:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SausageLean/Deep/Tri.lean:13:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [8983/9019] Replayed SausageLean.Deep.Tri6
+warning: SausageLean/Deep/Tri6.lean:90:64: Variable name `hU` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hU
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/Deep/Tri6.lean:119:62: Variable name `hx'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8984/9019] Replayed SausageLean.Deep.NearSixSeven
+warning: SausageLean/Deep/NearSixSeven.lean:127:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [8985/9019] Replayed SausageLean.DeepHull
+warning: SausageLean/DeepHull.lean:87:8: declaration uses `sorry`
+⚠ [8986/9019] Replayed SausageLean.LevyDefs
+warning: SausageLean/LevyDefs.lean:156:8: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/LevyDefs.lean:158:8: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+⚠ [8992/9019] Replayed SausageLean.Levy
+warning: SausageLean/Levy.lean:60:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [8993/9019] Replayed SausageLean.EndCell
+warning: SausageLean/EndCell.lean:349:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+⚠ [8995/9019] Replayed SausageLean.Circle
+warning: SausageLean/Circle.lean:229:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/Circle.lean:253:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/Circle.lean:257:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+⚠ [8996/9019] Replayed SausageLean.PairKernel
+warning: SausageLean/PairKernel.lean:149:25: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8998/9019] Replayed SausageLean.KeyProp
+warning: SausageLean/KeyProp.lean:86:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/KeyProp.lean:88:6: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+⚠ [8999/9019] Replayed SausageLean.FarRay
+warning: SausageLean/FarRay.lean:622:2: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+⚠ [9000/9019] Replayed SausageLean.Peel
+warning: SausageLean/Peel.lean:236:8: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+warning: SausageLean/Peel.lean:369:25: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9001/9019] Replayed SausageLean.HighArity
+warning: SausageLean/HighArity.lean:311:5: Variable name `hβ0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hβ0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/HighArity.lean:311:26: Variable name `hβπ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hβπ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/HighArity.lean:623:2: `simp [aux_highar_hexpt, PiLp.inner_apply, Fin.sum_univ_two]` is a flexible tactic modifying `⊢`. Try `simp?` and use the suggested `simp only [...]`. Alternatively, use `suffices` to explicitly state the simplified form.
+
+Note: This linter can be disabled with `set_option linter.flexible false`
+info: SausageLean/HighArity.lean:624:2: `rw [show ((j : ℝ) - k) * π / 3 = j * π / 3 - k * π / 3 by ring, Real.cos_sub]`
+modifies the current goal, which was modified by the flexible tactic `simp` on line 623!
+warning: SausageLean/HighArity.lean:731:13: Variable name `hR` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hR
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/HighArity.lean:757:5: Variable name `hX` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hX
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9004/9019] Replayed SausageLean.Cert.Psi1Pieces
+warning: SausageLean/Cert/Psi1Pieces.lean:93:53: Variable name `h1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/Cert/Psi1Pieces.lean:138:44: Variable name `h1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/Cert/Psi1Pieces.lean:161:49: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: SausageLean/Cert/Psi1Pieces.lean:161:62: Variable name `hxp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hxp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ℹ [9006/9019] Replayed SausageLean.Cert1D.Psi1GenIntegrals
+info: SausageLean/Cert1D/Psi1GenIntegrals.lean:173:0: 'Sausage.Cert1D.integral_sin_pow_eq_Jsin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SausageLean/Cert1D/Psi1GenIntegrals.lean:174:0: 'Sausage.Cert1D.integral_J3n' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SausageLean/Cert1D/Psi1GenIntegrals.lean:175:0: 'Sausage.Cert1D.intervalIntegrable_gcap_sin_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SausageLean/Cert1D/Psi1GenIntegrals.lean:176:0: 'Sausage.Cert1D.intervalIntegrable_fcap_sin_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9007/9019] Replayed SausageLean.Cert1D.PhiClosed
+info: SausageLean/Cert1D/PhiClosed.lean:323:0: 'Sausage.Cert1D.capMeasure_eq_Jsin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SausageLean/Cert1D/PhiClosed.lean:324:0: 'Sausage.Cert1D.Jsin_pi_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SausageLean/Cert1D/PhiClosed.lean:325:0: 'Sausage.Cert1D.capClamp_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SausageLean/Cert1D/PhiClosed.lean:326:0: 'Sausage.Cert1D.capClamp_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SausageLean/Cert1D/PhiClosed.lean:327:0: 'Sausage.Cert1D.integral_J3n'' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SausageLean/Cert1D/PhiClosed.lean:328:0: 'Sausage.Cert1D.phi_integral_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SausageLean/Cert1D/PhiClosed.lean:329:0: 'Sausage.Cert1D.phi_integral_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SausageLean/Cert1D/PhiClosed.lean:330:0: 'Sausage.Cert1D.Rmax_le_of_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9012/9019] Replayed SausageLean.Cert.Psi1Tail
+warning: SausageLean/Cert/Psi1Tail.lean:14:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+⚠ [9013/9019] Replayed SausageLean.Cert.Psi1
+warning: SausageLean/Cert/Psi1.lean:179:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SausageLean/Cert/Psi1.lean:196:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+ℹ [9014/9019] Replayed SausageLean.Cert1D.Psi1GenClosedForm
+info: SausageLean/Cert1D/Psi1GenClosedForm.lean:192:0: 'Sausage.Cert1D.Psi1_eq_cfG' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9015/9019] Replayed SausageLean.Cert1D.Psi1GenTail
+warning: SausageLean/Cert1D/Psi1GenTail.lean:27:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: SausageLean/Cert1D/Psi1GenTail.lean:276:4: The `show` tactic should only be used to indicate intermediate goal states for readability.
+However, this tactic invocation changed the goal. Please use `change` instead for these purposes.
+
+Note: This linter can be disabled with `set_option linter.style.show false`
+info: SausageLean/Cert1D/Psi1GenTail.lean:329:0: 'Sausage.Cert1D.Psi1_ge_right_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SausageLean/Cert1D/Psi1GenTail.lean:330:0: 'Sausage.Cert1D.fcap_mul_sin_pow_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SausageLean/Cert1D/Psi1GenTail.lean:331:0: 'Sausage.Cert1D.gcap_mul_sin_pow_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SausageLean/Cert1D/Psi1GenTail.lean:332:0: 'Sausage.Cert1D.Psi1_tail_pos_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9016/9019] Replayed SausageLean.Cert1D.Psi1Gen
+warning: SausageLean/Cert1D/Psi1Gen.lean:142:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: SausageLean/Cert1D/Psi1Gen.lean:159:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: SausageLean/Cert1D/Psi1Gen.lean:288:0: Please, add a comment explaining the need for modifying the maxHeartbeat limit, as in
+set_option maxHeartbeats 0 in
+-- reason for change
+...
+
+Note: This linter can be disabled with `set_option linter.style.maxHeartbeats false`
+⚠ [9019/9019] Built PhiHigh.D68 (255s)
+warning: cert-gen-phi/rows/PhiHigh/D68.lean:4:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: cert-gen-phi/rows/PhiHigh/D68.lean:6:100: This line exceeds the 100 character limit, please shorten it!
+
+Note: This linter can be disabled with `set_option linter.style.longLine false`
+warning: cert-gen-phi/rows/PhiHigh/D68.lean:28:0: Unscoped option maxHeartbeats is not allowed:
+Please scope this to individual declarations, as in
+```
+set_option maxHeartbeats in
+-- comment explaining why this is necessary
+example : ... := ...
+```
+
+Note: This linter can be disabled with `set_option linter.style.setOption false`
+Build completed successfully (9019 jobs).
+PEAKANON rc=0 user=204.5s sys=19.5s wall=268.9s peak_anon_MB=2993
+UNIT PhiHigh.D68 rc=0 20261012-033851
